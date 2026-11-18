@@ -399,11 +399,13 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
                             {(recentPosts || []).map((post) => (
                                 <Link key={post.slug} href={`/blog/${post.slug}`} className="flex gap-4 group cursor-pointer">
                                     <div className="relative w-[70px] h-[70px] bg-zinc-100 flex-shrink-0 overflow-hidden">
-                                        <ArticleImage
-                                            data={post.cover}
-                                            sizes="70px"
-                                            className="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform"
-                                        />
+                                        {post.cover && (
+                                            <ArticleImage
+                                                data={post.cover}
+                                                sizes="70px"
+                                                className="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform"
+                                            />
+                                        )}
                                     </div>
                                     <div>
                                         <div className="text-[11px] font-label font-bold uppercase text-zinc-600 mb-1">{post.data}</div>

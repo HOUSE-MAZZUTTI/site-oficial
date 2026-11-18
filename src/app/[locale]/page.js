@@ -12,6 +12,7 @@ import InstagramSection from "@/app/components/InstagramSection";
 import FormDrawer from "@/app/components/FormDrawer";
 import FormGeral from "@/app/components/forms/FormGeral";
 import TypewriterText from '@/app/components/TypewriterText';
+import ScamAlertBanner from '@/app/components/ScamAlertBanner';
 import { track } from '@/components/analytics/Tracking';
 
 /**
@@ -191,6 +192,7 @@ export default function Home() {
 
             {/* HEADER */}
             <Header variant="dark" />
+            <ScamAlertBanner />
             <main>
                 {/* HERO SECTION */}
                 <section

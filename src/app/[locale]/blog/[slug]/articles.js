@@ -9,6 +9,118 @@
 // Regenerar após produzir imagens: node scripts/audit-assets.cjs
 
 export const articles = {
+  "alerta-golpe-nome-house-mazzutti": {
+    "slug": "alerta-golpe-nome-house-mazzutti",
+    "categoria": "Produtora — Comunicado",
+    "pilar": "Pilar 5",
+    "cluster": "produtora",
+    "titulo": "Estão usando o nome da House Mazzutti para enganar mulheres de 60 anos. Chega.",
+    "subtitulo": "Falso casting, promessa de cachê, pedido de Pix. Nenhuma dessas produções é nossa — e nós decidimos parar para dizer isso em voz alta.",
+    "metaTitle": "Alerta de golpe: uso indevido do nome House Mazzutti",
+    "metaDescription": "Golpistas usam o nome da House Mazzutti em falsos castings e campanhas, com pedido de Pix. Saiba como o golpe funciona e quais são nossos canais oficiais.",
+    "keywords": "golpe House Mazzutti, golpe do falso casting, falsa agência de modelos, golpe casting São Paulo, golpe casting Sorocaba, golpe mulheres acima de 50 anos, uso indevido de nome de empresa, estelionato agência de publicidade, Falso Holofote, House Mazzutti canais oficiais",
+    "data": "Novembro 2026",
+    "cover": null,
+    "interior": null,
+    "respostaDireta": "A House Mazzutti está tendo seu nome usado indevidamente por criminosos que oferecem falsos castings, campanhas publicitárias, sessões de fotos e cachês — sobretudo a mulheres acima de 50 anos em São Paulo e, agora, em Sorocaba — e depois pedem Pix, dados bancários ou cadastros pagos. A House Mazzutti não aborda pessoas na rua nem pela internet para agendar produções, não cobra para ninguém participar de casting e só se comunica pelos canais oficiais: site housemazzutti.com, WhatsApp +55 11 95234-7533, contato@housemazzutti.com e @housemazzutti. Se alguém usar nosso nome fora desses canais, é golpe: não pague, guarde os prints, registre boletim de ocorrência e fale conosco.",
+    "intro": "Existe uma campanha rodando em São Paulo com o nome da House Mazzutti. Ela tem convite, tem locação, tem até sessão de fotos. Só não tem a House Mazzutti. Há quase 60 dias, recebemos mensagens que nenhuma marca gostaria de receber: mulheres acima de 50, 60 anos — e suas filhas, seus responsáveis legais — perguntando se somos nós que estamos contratando, fotografando, filmando, marcando encontros em apartamentos, shoppings e lugares públicos. Não somos. Nunca fomos. E este texto existe para que você não precise descobrir isso do pior jeito.",
+    "sections": [
+      {
+        "h2": "O que está acontecendo — e por que decidimos falar agora",
+        "paragraphs": [
+          "Escrevo como diretor criativo, fotógrafo e escritor, formado em Publicidade e Propaganda, especialista em marketing pessoal e branding. Passei a vida construindo imagem — a de marcas, a de pessoas e a da House. Nunca imaginei precisar escrever um texto para proteger as pessoas da nossa própria imagem.",
+          "Em São Paulo, as denúncias que chegaram até nós já passam de cinco. Todas foram registradas formalmente. Recebemos fotos, prints, nomes de contas, endereços de encontros. Chegamos a ser orientados a comparecer a um desses locais e nos passar por uma das vítimas, para tentar um flagrante. Escolhemos não fazer isso — não é papel de uma produtora se colocar, nem colocar ninguém, em risco diante de uma quadrilha.",
+          "Durante esse tempo, optamos por notificar em vez de polemizar. Seguramos o assunto, acompanhamos cada caso e respondemos uma a uma as pessoas que nos procuraram. Mas o crime não parou: agora ele chegou a Sorocaba. Por isso, hoje paramos nossas atividades mais uma vez para concentrar nossas forças em uma única frente — interromper um esquema que vem prejudicando dezenas de pessoas. Estamos recorrendo à internet, à polícia e aos meios de comunicação. Este texto é parte disso."
+        ]
+      },
+      {
+        "h2": "Batizamos o golpe: Falso Holofote",
+        "paragraphs": [
+          "Publicidade sabe dar nome às coisas. Então demos um a esse crime, para que ele seja reconhecido antes de fazer a próxima vítima: Falso Holofote. O slogan escreve a si mesmo — “A única campanha em que o talento paga o cachê.”",
+          "É a sátira mais precisa que encontramos para quem vive de vender imagem que não existe. O golpista do Falso Holofote não tem marca, não tem set, não tem cliente. Tem um perfil bem montado, uma promessa de visibilidade e uma chave Pix. Ele não produz campanha — produz expectativa, e cobra por ela.",
+          "Se a sua próxima “oportunidade” vem com holofote prometido e conta bancária pedida, você já sabe o nome do roteiro."
+        ]
+      },
+      {
+        "h2": "Como o golpe funciona, passo a passo",
+        "paragraphs": [
+          "O crime é conhecido e já foi documentado pela imprensa e pela polícia em várias cidades. Ele começa na internet e se consolida presencialmente. O primeiro contato acontece por redes sociais, WhatsApp ou anúncios: um convite para casting, evento, campanha de uma marca reconhecida — cosméticos, moda, beleza —, quase sempre com cachê atraente e prazo curto para confirmar.",
+          "Depois vem a etapa que dá credibilidade: um encontro presencial em apartamento, sala comercial, shopping ou espaço público, com cadastro, ficha, sessão de fotos e, às vezes, até recepcionista, maquiadora e fotógrafo. É a encenação de uma produção profissional — e é justamente por parecer real que funciona.",
+          "Por fim, a cobrança. Pedem Pix para “taxa de cadastro”, “book”, “composite”, “reserva de vaga” ou “liberação do cachê”. Pedem agência, conta e dados bancários com a promessa de depositar um valor. Em casos já investigados, os dados e o rosto fotografado das vítimas foram usados para contratar empréstimos em nome delas.",
+          "Não é teoria. Em janeiro de 2026, a Polícia Civil de São Paulo prendeu cinco pessoas em um escritório em Pinheiros que simulava uma agência de publicidade para atrair mulheres idosas com uma falsa campanha de cosméticos — mais de 30 contratos fraudulentos apreendidos e prejuízo estimado acima de R$ 150 mil. Em setembro de 2026, em Juiz de Fora, a polícia prendeu suspeitos de uma falsa seleção de modelos que fazia vítimas entre 51 e 57 anos; uma delas perdeu cerca de R$ 9 mil, outra fez um empréstimo para pagar o que foi exigido. Não se trata de uma pessoa agindo sozinha. Trata-se de uma prática organizada, com método, que escolhe um alvo específico: mulheres maduras, muitas vezes realizando um desejo antigo de estar diante de uma câmera.",
+          "Do ponto de vista legal, o enquadramento costuma envolver estelionato (artigo 171 do Código Penal), inclusive na forma de fraude eletrônica, prevista no § 2º-A, com pena de quatro a oito anos de reclusão; falsa identidade (artigo 307); e associação criminosa (artigo 288). Usar o nome de uma empresa real para enganar alguém não é esperteza de mercado. É crime."
+        ]
+      },
+      {
+        "h2": "Como a House Mazzutti trabalha — e como não trabalha",
+        "paragraphs": [
+          "A House Mazzutti existe há dez anos. Nosso CNPJ nasceu em Minas Gerais, mudou-se para São Paulo e hoje sustenta duas frentes de negócio. Na Agência, fazemos marketing, assessoria e consultoria de marketing pessoal e branding para empresas e pessoas. Na Produtora, dirigimos campanhas, sets de publicidade e construímos audiovisual para marcas e pessoas. É uma casa construída sobre reputação — e reputação não se terceiriza para quem não conhecemos.",
+          "Nós não abordamos pessoas na rua. Não abordamos pessoas pela internet para agendar produções. Não cobramos para ninguém participar de casting, não pedimos Pix para cadastro e não pedimos dados bancários com promessa de depósito. Esse não é, nem nunca foi, o nosso perfil de trabalho.",
+          "Nosso casting é interno. Trabalhamos com indicações, relações construídas ao longo de anos e com pessoas sérias que se cadastram por iniciativa própria em nosso site ou em nossas redes sociais: modelos, criadores, artistas e profissionais de moda, beleza, audiovisual, publicidade, comunicação e marketing.",
+          "Nosso público recebe e-mails, newsletters e informações apenas quando se cadastrou em nossas plataformas. Se você nunca se cadastrou e recebeu uma proposta “da House Mazzutti”, desconfie.",
+          "Não temos qualquer relação com as pessoas que estão usando nosso nome para vender produtos, fechar publicidades, fazer fotos ou oferecer serviços de publicidade e comunicação. Não as conhecemos, não somos responsáveis por elas e nunca fomos."
+        ]
+      },
+      {
+        "h2": "Nossos únicos canais oficiais",
+        "paragraphs": [
+          "Nossos contatos são os mesmos em todos os lugares: no Google, no site, no Instagram e no LinkedIn. O link é sempre o mesmo. Qualquer número, perfil ou e-mail diferente destes não fala por nós.",
+          "Site: housemazzutti.com. WhatsApp e telefone: +55 11 95234-7533. E-mail: contato@housemazzutti.com. Instagram: @housemazzutti. LinkedIn: House Mazzutti. Na dúvida, pergunte por qualquer um deles antes de ir a qualquer encontro ou fazer qualquer pagamento — respondemos a todas as mensagens.",
+          "Se você já foi abordado, ou acha que foi, [fale com a gente](/contato). Ajudamos a verificar."
+        ]
+      },
+      {
+        "h2": "Se você foi abordado, faça isto",
+        "paragraphs": [
+          "Não pague nada. Nenhuma produção séria cobra do talento para trabalhar. Cachê se recebe; não se paga para desbloquear.",
+          "Não envie senha, código de verificação, foto de documento ou dados bancários a quem prometeu depositar um valor. E não vá sozinho a encontros em apartamentos ou locais que você não consegue verificar.",
+          "Guarde tudo: prints de conversas, números, perfis, comprovantes, endereços. Registre boletim de ocorrência — em São Paulo, é possível fazer pela Delegacia Eletrônica da Polícia Civil. Em caso de risco imediato, ligue 190.",
+          "Se já fez um Pix, procure seu banco imediatamente e peça a abertura do MED, o Mecanismo Especial de Devolução do Banco Central. Quanto mais rápido, maior a chance de bloqueio dos valores.",
+          "Tem mãe, tia, avó ou amiga que sonha com uma campanha? Envie este texto a ela. O golpe aposta no silêncio e na vergonha. A informação é o que quebra o roteiro."
+        ]
+      },
+      {
+        "h2": "Sobre quem está denunciando",
+        "paragraphs": [
+          "Temos os prints, as fotos e os relatos que nos foram enviados. Eles estão guardados e à disposição das autoridades. Os nomes e os telefones das pessoas que denunciaram estão resguardados — não serão expostos aqui nem em nenhum outro lugar.",
+          "Nossa preocupação não é só com a nossa marca. É com a segurança de quem teve coragem de nos procurar. Cada uma dessas pessoas fez o que o golpe mais teme: perguntou antes de pagar."
+        ]
+      },
+      {
+        "h2": "O que este caso precisa mudar no nosso mercado",
+        "paragraphs": [
+          "Seria fácil tratar isso como um problema de reputação e resolver com uma nota. Não é. O Falso Holofote prejudica uma cadeia inteira: o profissional que tem o nome usado, o talento que perde dinheiro e confiança, a marca verdadeira que vê sua imagem associada a fraude, o cliente que passa a desconfiar de toda produção, e cada fotógrafo, maquiador, produtor e diretor que vive de um mercado construído sobre credibilidade.",
+          "Como produtora e agência de publicidade, a House Mazzutti repudia essa prática e se compromete a ajudar a desmascará-la. Queremos transformar um episódio que nos atingiu em uma oportunidade de educar: que nenhuma produção séria cobre do talento, que todo convite possa ser verificado em canal oficial e que isso deixe de ser exceção para virar prática do nosso segmento.",
+          "Convido agências, produtoras, fotógrafos, marcas e profissionais a fazerem o mesmo: publicar seus canais oficiais, dizer com clareza como fazem casting e nunca normalizar a cobrança para participar. Imagem se constrói com verdade. Quem vende holofote falso só sobrevive enquanto o mercado fica calado."
+        ]
+      }
+    ],
+    "citacao": "Nenhuma produção séria cobra do talento para trabalhar. Cachê se recebe — não se paga para desbloquear.",
+    "faq": [
+      {
+        "q": "A House Mazzutti está fazendo casting ou contratando pessoas por mensagem?",
+        "a": "Não. A House Mazzutti não aborda pessoas na rua nem pela internet para agendar produções. Nosso casting é interno, feito por indicação, relações de trabalho e cadastros que as próprias pessoas fazem em nosso site ou redes sociais. Qualquer convite fora dos canais oficiais que use nosso nome é golpe."
+      },
+      {
+        "q": "A House Mazzutti cobra taxa de cadastro, book ou Pix para participar de casting?",
+        "a": "Nunca. Não cobramos nenhum valor para participação em casting, cadastro, book ou reserva de vaga, e não pedimos dados bancários com promessa de depósito. Pedido de pagamento em nome da House Mazzutti é sinal claro de fraude."
+      },
+      {
+        "q": "Quais são os canais oficiais da House Mazzutti?",
+        "a": "Site housemazzutti.com, WhatsApp e telefone +55 11 95234-7533, e-mail contato@housemazzutti.com, Instagram @housemazzutti e LinkedIn House Mazzutti. São os mesmos no Google, no site e nas redes. Qualquer outro número, perfil ou e-mail não fala pela House."
+      },
+      {
+        "q": "O que é o golpe do Falso Holofote?",
+        "a": "É o nome que a House Mazzutti deu ao golpe do falso casting: criminosos usam o nome de agências e marcas reais para oferecer campanhas, fotos e cachês, encenam uma produção em apartamentos, shoppings ou salas comerciais e depois pedem Pix, dados bancários ou cadastros pagos. O slogan resume: a única campanha em que o talento paga o cachê."
+      },
+      {
+        "q": "Fui vítima. O que devo fazer?",
+        "a": "Não faça novos pagamentos, guarde todos os prints e comprovantes, registre boletim de ocorrência (em São Paulo, pela Delegacia Eletrônica da Polícia Civil) e, se já fez um Pix, peça ao seu banco a abertura do MED, o Mecanismo Especial de Devolução. Em caso de risco imediato, ligue 190. Se o golpista usou o nome da House Mazzutti, fale conosco pelos canais oficiais — seus dados serão mantidos em sigilo."
+      }
+    ],
+    "conclusao": "Passei dez anos ensinando que imagem é a primeira promessa que uma marca faz. Os golpistas entenderam isso — e estão vendendo a nossa sem entregar nada. Não vamos devolver na mesma moeda. Vamos devolver com o que sempre fizemos: verdade, clareza e direção. Se uma proposta usar o nome da House Mazzutti, pergunte para nós primeiro. A resposta é rápida. O holofote verdadeiro nunca pede Pix.",
+    "cta": { "eyebrow": "Recebeu uma proposta em nosso nome?", "headline": "Confirme antes de pagar ou comparecer.", "label": "FALAR COM A HOUSE", "href": "/contato", "lead_type": "alerta_golpe" }
+  },
   "produtora-de-moda-sp": {
     "slug": "produtora-de-moda-sp",
     "categoria": "Produtora — Moda",
