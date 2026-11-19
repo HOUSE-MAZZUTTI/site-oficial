@@ -14,7 +14,7 @@ export const articles = {
     "categoria": "Produtora — Comunicado",
     "pilar": "Pilar 5",
     "cluster": "produtora",
-    "titulo": "Estão usando o nome da House Mazzutti para enganar mulheres de 60 anos. Chega.",
+    "titulo": "Falsa produtora promete cachê em nome da House Mazzutti — e usa seus dados para estelionato",
     "subtitulo": "Falso casting, promessa de cachê, pedido de Pix. Nenhuma dessas produções é nossa — e nós decidimos parar para dizer isso em voz alta.",
     "metaTitle": "Alerta de golpe: uso indevido do nome House Mazzutti",
     "metaDescription": "Golpistas usam o nome da House Mazzutti em falsos castings e campanhas, com pedido de Pix. Saiba como o golpe funciona e quais são nossos canais oficiais.",
