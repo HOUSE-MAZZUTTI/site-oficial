@@ -1,5 +1,6 @@
 // Helpers para construir Metadata canônica + hreflang em cada rota.
-// Versão canônica do site: /pt. Outros idiomas adicionados aqui quando existirem.
+// Versão canônica do site: /pt. Site só em PT (decisão do Diretor, 07/12/2026):
+// /en e /es fazem 301 para /pt no middleware e ficam fora do hreflang.
 
 import { brand } from '@/config/site'
 
@@ -14,8 +15,6 @@ export function buildAlternates(path = '', locale = DEFAULT_LOCALE) {
     canonical: `${SITE_URL}/${locale}${seg}`,
     languages: {
       'pt-BR': `${SITE_URL}/pt${seg}`,
-      'en': `${SITE_URL}/en${seg}`,
-      'es': `${SITE_URL}/es${seg}`,
       'x-default': `${SITE_URL}/pt${seg}`,
     },
   }
