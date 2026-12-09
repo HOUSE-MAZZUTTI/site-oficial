@@ -1,8 +1,7 @@
-import fs from 'node:fs'
-import path from 'node:path'
 import {createClient} from '@/lib/supabase/server'
 import {articles as blogArticles} from '@/app/[locale]/blog/[slug]/articles'
 import {policySlugs} from '@/lib/policies/content'
+import {PORTFOLIO_SLUGS} from '@/data/portfolio-slugs'
 
 const BASE = 'https://housemazzutti.com'
 const L = '/pt'
@@ -17,27 +16,10 @@ const DELISTED_PORTFOLIO = new Set([
   'mileide-mihaile',
 ])
 
+// Lista estática (ver src/data/portfolio-slugs.js): em produção (standalone) a pasta
+// src/ não existe, então ler o disco aqui devolvia [] e as obras sumiam do sitemap.
 function listPortfolioSlugs(unit) {
-  const dir = path.join(
-    process.cwd(),
-    'src',
-    'app',
-    '[locale]',
-    `portfolio-${unit}`,
-  )
-  try {
-    return fs
-      .readdirSync(dir, {withFileTypes: true})
-      .filter(
-        (d) =>
-          d.isDirectory() &&
-          d.name !== '[slug]' &&
-          !DELISTED_PORTFOLIO.has(d.name),
-      )
-      .map((d) => d.name)
-  } catch {
-    return []
-  }
+  return (PORTFOLIO_SLUGS[unit] ?? []).filter((slug) => !DELISTED_PORTFOLIO.has(slug))
 }
 
 export default async function sitemap() {
@@ -153,5 +135,23 @@ export default async function sitemap() {
     // Build sem credenciais — ignora.
   }
 
-  return [...staticPages, ...rawPages, ...blogPosts, ...portfolioPages, ...policyPages, ...academyProducts]
+  // Produtos da loja (/pt/loja/[slug]) — mesma fonte da página (store_products ativos).
+  let storeProducts = []
+  try {
+    const supabase = await createClient()
+    const {data} = await supabase
+      .from('store_products')
+      .select('slug')
+      .eq('active', true)
+    storeProducts = (data ?? []).map((p) => ({
+      url: `${BASE}${L}/loja/${p.slug}/`,
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.6,
+    }))
+  } catch {
+    // Build sem credenciais ou tabela indisponível — ignora.
+  }
+
+  return [...staticPages, ...rawPages, ...blogPosts, ...portfolioPages, ...policyPages, ...academyProducts, ...storeProducts]
 }
