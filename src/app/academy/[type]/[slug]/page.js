@@ -3,12 +3,14 @@ import Link from 'next/link'
 import Header from '@/app/components/Header'
 import { getProductBySlug, formatPriceBRL } from '@/lib/academy/queries'
 import { createClient } from '@/lib/supabase/server'
+import { ebookLanding } from '@/lib/seo/ebook-landings'
 
 export async function generateMetadata({ params }) {
   const { type, slug } = await params
   const product = await getProductBySlug(slug)
   if (!product) return { title: 'Produto — House Mazzutti Academy' }
-  const canonicalUrl = `https://housemazzutti.com/academy/${type}/${slug}/`
+  const canonicalUrl =
+    (type === 'ebook' && ebookLanding(slug)) || `https://housemazzutti.com/academy/${type}/${slug}/`
   return {
     title: `${product.seo_title || product.title} — House Mazzutti Academy`,
     description: product.seo_description || product.short_description || product.subtitle || '',

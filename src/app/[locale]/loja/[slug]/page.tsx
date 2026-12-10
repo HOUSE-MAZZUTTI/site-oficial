@@ -21,6 +21,7 @@ import type { Metadata } from 'next'
 import { WaitlistForm } from '@/components/academy/WaitlistForm'
 import { DirectCheckoutButton } from '@/components/ecommerce/DirectCheckoutButton'
 import { ProductViewTracker } from '@/components/ecommerce/ProductViewTracker'
+import { ebookLanding } from '@/lib/seo/ebook-landings'
 
 type ServicePackage = {
   id: string
@@ -61,7 +62,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     .eq('active', true)
     .maybeSingle()
   if (!p) return { title: 'Produto não encontrado' }
-  const canonical = `https://housemazzutti.com/pt/loja/${slug}/`
+  // Ebook da Academy: canonical na landing completa (/pt/academy/<slug>/).
+  const canonical = ebookLanding(slug) ?? `https://housemazzutti.com/pt/loja/${slug}/`
   const metaDescription = p.seo_description || (p.description ? p.description.slice(0, 160) : null)
   return {
     title: p.seo_title ?? `${p.name} — House Mazzutti`,
