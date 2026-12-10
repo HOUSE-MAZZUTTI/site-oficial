@@ -218,7 +218,7 @@ export default function ComunidadePage() {
                         const frentesData = t.raw('frentes');
                         const frentesActions = [
                             { type: "link", href: "/login" },
-                            { type: "link", href: "/politicas/afiliados" },
+                            { type: "link", href: "/comunidade/afiliados" },
                             { type: "talents-form", location: "comunidade_parceiros" },
                             { type: "talents-form", location: "comunidade_vagas" },
                         ];

@@ -31,9 +31,8 @@ const ACADEMY_I18N_REDIRECTS: Record<string, string> = {
   '/academy/preco-da-relevancia': '/pt/academy/preco-da-relevancia/',
   '/academy/briefing-mal-passado': '/pt/academy/briefing-mal-passado/',
   '/academy/inside-out': '/pt/academy/inside-out/',
-  // casos-da-producao virou briefing-mal-passado (mesmo Vol. 03) → consolida
-  '/academy/casos-da-producao': '/pt/academy/briefing-mal-passado/',
-  '/pt/academy/casos-da-producao': '/pt/academy/briefing-mal-passado/',
+  // Landing "Inside Out" (casos-da-producao) → adiciona locale
+  '/academy/casos-da-producao': '/pt/academy/casos-da-producao/',
   '/checkout/casos-da-producao': '/pt/checkout/casos-da-producao/',
 }
 
@@ -67,23 +66,6 @@ export async function middleware(request: NextRequest) {
     return NextResponse.redirect(new URL(academyTarget, request.url), { status: 301 })
   }
 
-  // Site só em PT (decisão do Diretor, 07/12/2026): /en/* e /es/* → /pt/* (301).
-  const foreign = pathname.match(/^\/(en|es)(\/.*)?$/)
-  if (foreign) {
-    const url = request.nextUrl.clone()
-    url.pathname = `/pt${foreign[2] && foreign[2] !== '/' ? foreign[2] : '/'}`
-    return NextResponse.redirect(url, { status: 301 })
-  }
-
-  // Produtos/workshops da Academy vivem SEM locale (/academy/ebook/..., /academy/workshop-*).
-  // O Google achou versões /pt/... que dão 404 → 301 para a rota sem prefixo.
-  const academyNoLocale = pathname.match(/^\/pt(\/academy\/(?:ebook|bundle|curso|workshop-[^/]+)(?:\/.*)?)$/)
-  if (academyNoLocale) {
-    const url = request.nextUrl.clone()
-    url.pathname = academyNoLocale[1]
-    return NextResponse.redirect(url, { status: 301 })
-  }
-
   // Rotas sem i18n: só Supabase auth
   if (NON_I18N.some((prefix) => pathname.startsWith(prefix))) {
     return await updateSession(request)
@@ -92,14 +74,7 @@ export async function middleware(request: NextRequest) {
   // next-intl: detecta locale, redireciona / → /pt/, etc.
   const intlResponse = intlMiddleware(request)
 
-  // Redirect do intl (ex: / → /pt/, /blog/ → /pt/blog/): o next-intl devolve 307
-  // (temporário) e o Google mantém a URL sem prefixo no índice. Força 308 (permanente).
-  if (intlResponse && (intlResponse.status === 307 || intlResponse.status === 302)) {
-    const location = intlResponse.headers.get('location')
-    if (location) return NextResponse.redirect(new URL(location, request.url), { status: 308 })
-  }
-
-  // Outros status do intl (rewrite etc.) — retorna direto
+  // Redirect/rewrite do intl (ex: / → /pt/) — retorna direto
   if (intlResponse && intlResponse.status !== 200) return intlResponse
 
   // Rotas [locale] que precisam da sessão Supabase (auth + refresh de token).
