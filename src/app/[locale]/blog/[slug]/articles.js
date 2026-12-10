@@ -8257,9 +8257,9 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'House Mazzutti',
     ],
     cover: {
-      src: '/images/blog/campanha-moda-estrutura/brief-ao-master-campanha-moda-toli-house-mazzutti.webp',
-      alt: 'Do brief ao master — conceito da campanha Tempo da Toli, montagem da cenografia em voil e foto final da campanha de moda por Ita Mazzutti, produção House Mazzutti',
-      caption: 'Brief · cenografia · master — campanha Tempo, Toli · Foto final: Ita Mazzutti',
+      src: '/images/blog/campanha-moda-estrutura/bastidor-e-resultado-campanha-moda-toli-house-mazzutti.webp',
+      alt: 'Bastidor do set com a equipe da House Mazzutti e foto final da campanha de moda da Toli por Ita Mazzutti',
+      caption: 'Bastidor e resultado final · campanha Toli · Foto final: Ita Mazzutti',
     },
     interior: [
       {
