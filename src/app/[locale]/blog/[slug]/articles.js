@@ -8256,8 +8256,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'narrativa de marca',
       'House Mazzutti',
     ],
-    cover: null,
-    interior: [],
+    cover: {
+      src: '/images/blog/campanha-moda-estrutura/brief-ao-master-campanha-moda-toli-house-mazzutti.webp',
+      alt: 'Do brief ao master — conceito da campanha Tempo da Toli, montagem da cenografia em voil e foto final da campanha de moda por Ita Mazzutti, produção House Mazzutti',
+      caption: 'Brief · cenografia · master — campanha Tempo, Toli · Foto final: Ita Mazzutti',
+    },
+    interior: [
+      {
+        src: '/images/blog/campanha-moda-estrutura/callsheet-moodboard-pre-producao-campanha-house-mazzutti.webp',
+        alt: 'Callsheet e moodboards impressos na parede do estúdio durante a pré-produção de um ensaio da House Mazzutti',
+        caption: 'Pré-produção · callsheet e moodboards',
+      },
+      {
+        src: '/images/blog/campanha-moda-estrutura/set-fotografia-monitor-campanha-moda-house-mazzutti.webp',
+        alt: 'Fotógrafo no set da campanha Tempo com a imagem final em preto e branco no monitor — produção House Mazzutti',
+        caption: 'Set · a imagem conferida em tempo real · Fotografia: Ita Mazzutti',
+      },
+    ],
     citacao: 'A câmera é o momento menos decisivo de uma campanha. Ela apenas registra decisões que já foram tomadas.',
     intro: 'Uma campanha de moda bem-feita parece leve. Parece que a equipe chegou, montou a luz, fotografou o que já estava ali e foi embora. Essa leveza é o produto final de um processo que começa semanas antes da primeira diária e termina semanas depois da última. Este texto não é um tutorial — é uma janela. Vou mostrar como a House Mazzutti estrutura uma campanha de moda, do primeiro café com o cliente até a entrega do master, e por que quase tudo o que decide o resultado acontece longe do set.',
     sections: [
