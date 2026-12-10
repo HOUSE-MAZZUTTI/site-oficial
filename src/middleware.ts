@@ -38,6 +38,64 @@ const ACADEMY_I18N_REDIRECTS: Record<string, string> = {
   '/checkout/casos-da-producao': '/pt/checkout/casos-da-producao/',
 }
 
+// Legado WordPress/WooCommerce (404 no Search Console, lista de 03/12/2026).
+// Chave = caminho sem barra final; vale com ou sem o prefixo /pt (o 308 da raiz
+// já empurrou várias dessas URLs para /pt/...).
+const LEGACY_301: Record<string, string> = {
+  '/home': '/pt/',
+  '/historia': '/pt/sobre/',
+  '/house-brand': '/pt/sobre/',
+  '/shop': '/pt/loja/',
+  '/product-category/cursos': '/pt/academy/',
+  '/comunidade/afiliados': '/pt/politicas/afiliados/',
+  '/portfolio-bolsas-sapatos': '/pt/portfolio/',
+  '/leif-sinclair-em-editorial-fotografico-inedito-por-ita-mazzutti-e-lucas-brando': '/pt/portfolio-studio/leif-sinclar/',
+  '/leif-sinclair-em-ensaio-inedito-produzido-pela-house-mazzutti-3': '/pt/portfolio-studio/leif-sinclar/',
+  '/larissa-manoela-premiacao-look-fotografo-video-cobertura-evento': '/pt/blog/campanha-larissa-manoela-jequiti/',
+}
+
+// Conteúdo antigo sem equivalente no site atual → 410 (removido de vez).
+const LEGACY_410 = new Set<string>([
+  '/gianne-albertoni-revela-muito-charme-estilo-e-beleza-em-mais-um-ensaio-inedito-e-totalmente-ousado-na-house-mazzutti',
+  '/blog/fashion-film-beatriz-kubota',
+  '/blog/exposicao-fragmentos-ita-mazzutti',
+  '/ita-mazzutti-fotografo-moda-brasileir-foto',
+  '/inscricao-confirmada',
+])
+
+function legacyResponse(request: NextRequest, pathname: string): NextResponse | null {
+  const clean = pathname.replace(/\/+$/, '') || '/'
+
+  // Locale duplicado (/pt/pt/..., /es/es/..., /en/pt/...) → /pt/...
+  const dup = clean.match(/^\/(?:pt|en|es)\/(?:pt|en|es)(\/.*)?$/)
+  if (dup) {
+    const url = request.nextUrl.clone()
+    url.pathname = `/pt${dup[1] ? `${dup[1]}/` : '/'}`
+    return NextResponse.redirect(url, { status: 301 })
+  }
+
+  const key = clean.replace(/^\/pt(?=\/)/, '')
+
+  // Feeds RSS do WordPress → 410
+  if (/\/feed$/.test(key) && key !== '/feed') return gone()
+  if (LEGACY_410.has(key)) return gone()
+
+  const target =
+    LEGACY_301[key] ??
+    (/^\/my-account(\/.*)?$/.test(key) ? '/pt/minha-conta/' : undefined) ??
+    (/^\/blog\/(page\/)?\d+$/.test(key) ? '/pt/blog/' : undefined)
+  if (target) return NextResponse.redirect(new URL(target, request.url), { status: 301 })
+
+  return null
+}
+
+function gone(): NextResponse {
+  return new NextResponse('410 — Esta página foi removida.', {
+    status: 410,
+    headers: { 'Content-Type': 'text/plain; charset=utf-8', 'X-Robots-Tag': 'noindex' },
+  })
+}
+
 export async function middleware(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl
 
@@ -60,6 +118,10 @@ export async function middleware(request: NextRequest) {
       : '/pt/blog/'
     return NextResponse.redirect(new URL(dest, request.url), { status: 301 })
   }
+
+  // Legado WordPress (301 com equivalente / 410 sem) e locale duplicado.
+  const legacy = legacyResponse(request, pathname)
+  if (legacy) return legacy
 
   // Academy: páginas de conteúdo sem locale → /pt/academy (consolidação SEO).
   // Roda ANTES do short-circuit NON_I18N para garantir o 301 (ver nota acima).
