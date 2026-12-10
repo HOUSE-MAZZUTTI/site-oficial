@@ -7,7 +7,7 @@ export async function generateMetadata({params}) {
   const base = pageMetadata({
     path: '/portfolio-produtora/tf',
     locale,
-    title: 'Transformando Faces · Beleza — Fashion Film | House Mazzutti São Paulo',
+    title: 'Transformando Faces — Fashion Film de Beleza | House Mazzutti',
     description: 'Transformando Faces · Beleza — campanha de beleza com direção criativa e produção da House Mazzutti, produtora em São Paulo. Assista ao filme completo.',
   })
   const image = 'https://housemazzutti.com/images/produtora/institucional/tf/1.webp'
