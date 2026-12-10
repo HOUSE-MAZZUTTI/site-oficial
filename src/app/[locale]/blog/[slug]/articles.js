@@ -2680,7 +2680,7 @@ export const articles = {
     "cover": {
       "src": "/images/blog/quanto-custa-book/book-modelo-investimento-sao-paulo-house-mazzutti.webp",
       "fallback": "/images/blog/book-para-modelos/book-editorial-modelos-direcao-imagem-house-mazzutti.webp",
-      "alt": "Book fotográfico profissional para modelo em São Paulo — investimento e direção de imagem House Mazzutti",
+      "alt": "Book de modelo em São Paulo — dois retratos em preto e branco de sessão com direção de imagem no Studio House Mazzutti",
       "caption": "Book editorial · Studio HMZT São Paulo"
     },
     "interior": [
@@ -8960,7 +8960,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   cover: {
     "src": "/images/blog/quanto-custa-book/book-modelo-investimento-sao-paulo-house-mazzutti.webp",
     "fallback": "/images/blog/book-para-modelos/book-editorial-modelos-direcao-imagem-house-mazzutti.webp",
-    "alt": "Book fotográfico profissional para modelo em São Paulo — investimento e direção de imagem House Mazzutti",
+    "alt": "Book de modelo em São Paulo — dois retratos em preto e branco de sessão com direção de imagem no Studio House Mazzutti",
     "caption": "Book editorial · Studio HMZT São Paulo"
   },
   interior: [
