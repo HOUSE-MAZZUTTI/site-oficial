@@ -2686,6 +2686,7 @@ export const articles = {
     "interior": [
       {
         "src": "/images/blog/quanto-custa-book/book-editorial-direcao-imagem-sao-paulo-house-mazzutti-v2.webp",
+        "fit": "contain",
         "fallback": "/images/blog/book-para-modelos/book-fotografico-profissional-mood-editorial-house-mazzutti.webp",
         "alt": "Callsheet de ensaio no Studio House Mazzutti — planejamento de looks, moods, fotos, vídeos e prazo de entrega de um book",
         "caption": "Callsheet · o planejamento que define o investimento"
@@ -8966,6 +8967,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   interior: [
     {
       "src": "/images/blog/quanto-custa-book/book-editorial-direcao-imagem-sao-paulo-house-mazzutti-v2.webp",
+        "fit": "contain",
       "fallback": "/images/blog/book-para-modelos/book-fotografico-profissional-mood-editorial-house-mazzutti.webp",
       "alt": "Callsheet de ensaio no Studio House Mazzutti — planejamento de looks, moods, fotos, vídeos e prazo de entrega de um book",
       "caption": "Callsheet · o planejamento que define o investimento"

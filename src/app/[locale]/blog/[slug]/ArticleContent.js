@@ -218,14 +218,14 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
                                         <div className="relative aspect-[3/4] md:aspect-[2/3] bg-zinc-100 overflow-hidden">
                                             <ArticleImage
                                                 data={article.interior[0]}
-                                                className="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700"
+                                                className={`w-full h-full ${article.interior[0].fit === 'contain' ? 'object-contain' : 'object-cover grayscale-[20%] hover:grayscale-0'} transition-all duration-700`}
                                                 sizes="(max-width: 768px) 100vw, 50vw"
                                             />
                                         </div>
                                         <div className="relative aspect-[3/4] md:aspect-[2/3] bg-zinc-100 overflow-hidden">
                                             <ArticleImage
                                                 data={article.interior[1]}
-                                                className="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700"
+                                                className={`w-full h-full ${article.interior[1].fit === 'contain' ? 'object-contain' : 'object-cover grayscale-[20%] hover:grayscale-0'} transition-all duration-700`}
                                                 sizes="(max-width: 768px) 100vw, 50vw"
                                             />
                                         </div>
