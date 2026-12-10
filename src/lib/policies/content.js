@@ -652,7 +652,7 @@ export const policies = {
   'cadastro-creators': {
     slug: 'cadastro-creators',
     title: 'Cadastro de Creators e Talentos',
-    metaTitle: 'Cadastro de Creators, Artistas, Modelos e Influenciadores — House Mazzutti',
+    metaTitle: 'Cadastro de Creators, Modelos e Influenciadores | House Mazzutti',
     metaDescription: 'Termos do cadastro voluntário de creators, artistas, modelos e influenciadores na base da House Mazzutti.',
     updated,
     sections: [
