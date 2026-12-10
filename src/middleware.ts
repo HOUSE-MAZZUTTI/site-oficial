@@ -31,8 +31,9 @@ const ACADEMY_I18N_REDIRECTS: Record<string, string> = {
   '/academy/preco-da-relevancia': '/pt/academy/preco-da-relevancia/',
   '/academy/briefing-mal-passado': '/pt/academy/briefing-mal-passado/',
   '/academy/inside-out': '/pt/academy/inside-out/',
-  // Landing "Inside Out" (casos-da-producao) → adiciona locale
-  '/academy/casos-da-producao': '/pt/academy/casos-da-producao/',
+  // casos-da-producao virou briefing-mal-passado (mesmo Vol. 03) → consolida
+  '/academy/casos-da-producao': '/pt/academy/briefing-mal-passado/',
+  '/pt/academy/casos-da-producao': '/pt/academy/briefing-mal-passado/',
   '/checkout/casos-da-producao': '/pt/checkout/casos-da-producao/',
 }
 
@@ -64,6 +65,15 @@ export async function middleware(request: NextRequest) {
   const academyTarget = ACADEMY_I18N_REDIRECTS[pathname.replace(/\/+$/, '') || '/']
   if (academyTarget) {
     return NextResponse.redirect(new URL(academyTarget, request.url), { status: 301 })
+  }
+
+  // Produtos/workshops da Academy vivem SEM locale (/academy/ebook/..., /academy/workshop-*).
+  // O Google achou versões /pt/... que dão 404 → 301 para a rota sem prefixo.
+  const academyNoLocale = pathname.match(/^\/pt(\/academy\/(?:ebook|bundle|curso|workshop-[^/]+)(?:\/.*)?)$/)
+  if (academyNoLocale) {
+    const url = request.nextUrl.clone()
+    url.pathname = academyNoLocale[1]
+    return NextResponse.redirect(url, { status: 301 })
   }
 
   // Rotas sem i18n: só Supabase auth
