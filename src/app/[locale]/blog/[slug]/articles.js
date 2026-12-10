@@ -2772,22 +2772,22 @@ export const articles = {
     "keywords": "como se preparar ensaio fotográfico, preparação para sessão de fotos, o que levar ensaio, figurino ensaio fotográfico, dicas para ensaio fotográfico, House Mazzutti Studio São Paulo",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/preparar-ensaio/como-se-preparar-ensaio-fotografico-house-mazzutti.webp",
+      "src": "/images/blog/preparar-ensaio/preparacao-maquiagem-figurino-ensaio-house-mazzutti.webp",
       "fallback": "/images/blog/ensaio-autoridade/ensaio-pessoal-premium-autoridade-executiva-house-mazzutti.webp",
-      "alt": "Preparação para ensaio fotográfico profissional no Studio House Mazzutti São Paulo",
+      "alt": "Preparação para ensaio fotográfico — maquiagem e ajuste de figurino antes da sessão no Studio House Mazzutti São Paulo",
       "caption": "Preparação e direção · Studio HMZT"
     },
     "interior": [
       {
-        "src": "/images/blog/preparar-ensaio/figurino-ensaio-pessoal-direcao-imagem-house-mazzutti.webp",
+        "src": "/images/blog/preparar-ensaio/referencias-moodboard-ensaio-house-mazzutti.webp",
         "fallback": "/images/blog/ensaio-autoridade/retrato-corporativo-direcao-imagem-house-mazzutti.webp",
-        "alt": "Curadoria de figurino para ensaio pessoal com direção de imagem — Studio House Mazzutti",
+        "alt": "Seleção de referências e moodboard na preparação de ensaio pessoal — Studio House Mazzutti",
         "caption": "Curadoria de figurino · direção de looks"
       },
       {
-        "src": "/images/blog/preparar-ensaio/resultado-ensaio-autoridade-house-mazzutti.webp",
+        "src": "/images/blog/preparar-ensaio/set-preparado-ensaio-studio-house-mazzutti.webp",
         "fallback": "/images/blog/ensaio-autoridade/ensaio-fotografico-marca-pessoal-house-mazzutti.webp",
-        "alt": "Resultado de ensaio fotográfico de autoridade com direção criativa House Mazzutti São Paulo",
+        "alt": "Set de fundo infinito preparado para ensaio fotográfico no Studio House Mazzutti São Paulo",
         "caption": "Resultado final · ensaio premium"
       }
     ],
@@ -9082,22 +9082,22 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     'o que levar para ensaio fotográfico',
   ],
   cover: {
-    "src": "/images/blog/preparar-ensaio/como-se-preparar-ensaio-fotografico-house-mazzutti.webp",
+    "src": "/images/blog/preparar-ensaio/preparacao-maquiagem-figurino-ensaio-house-mazzutti.webp",
     "fallback": "/images/blog/ensaio-autoridade/ensaio-pessoal-premium-autoridade-executiva-house-mazzutti.webp",
-    "alt": "Preparação para ensaio fotográfico profissional no Studio House Mazzutti São Paulo",
+    "alt": "Preparação para ensaio fotográfico — maquiagem e ajuste de figurino antes da sessão no Studio House Mazzutti São Paulo",
     "caption": "Preparação e direção · Studio HMZT"
   },
   interior: [
     {
-      "src": "/images/blog/preparar-ensaio/figurino-ensaio-pessoal-direcao-imagem-house-mazzutti.webp",
+      "src": "/images/blog/preparar-ensaio/referencias-moodboard-ensaio-house-mazzutti.webp",
       "fallback": "/images/blog/ensaio-autoridade/retrato-corporativo-direcao-imagem-house-mazzutti.webp",
-      "alt": "Curadoria de figurino para ensaio pessoal com direção de imagem — Studio House Mazzutti",
+      "alt": "Seleção de referências e moodboard na preparação de ensaio pessoal — Studio House Mazzutti",
       "caption": "Curadoria de figurino · direção de looks"
     },
     {
-      "src": "/images/blog/preparar-ensaio/resultado-ensaio-autoridade-house-mazzutti.webp",
+      "src": "/images/blog/preparar-ensaio/set-preparado-ensaio-studio-house-mazzutti.webp",
       "fallback": "/images/blog/ensaio-autoridade/ensaio-fotografico-marca-pessoal-house-mazzutti.webp",
-      "alt": "Resultado de ensaio fotográfico de autoridade com direção criativa House Mazzutti São Paulo",
+      "alt": "Set de fundo infinito preparado para ensaio fotográfico no Studio House Mazzutti São Paulo",
       "caption": "Resultado final · ensaio premium"
     }
   ],
