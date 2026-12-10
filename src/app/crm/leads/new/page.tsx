@@ -9,8 +9,7 @@ const LEAD_TYPES: { value: string; label: string; segment: 'commercial' | 'talen
   { value: 'cliente_studio', label: 'Cliente Studio', segment: 'commercial' },
   { value: 'aluno_curso', label: 'Aluno de curso', segment: 'talents' },
   { value: 'afiliada', label: 'Afiliada', segment: 'talents' },
-  { value: 'agenciado_casting', label: 'Agenciado / Casting', segment: 'talents' },
-  { value: 'talento', label: 'Talento', segment: 'talents' },
+  { value: 'talento', label: 'Talento · casting por job', segment: 'talents' },
   { value: 'fornecedor', label: 'Fornecedor', segment: 'talents' },
   { value: 'parceiro', label: 'Parceiro', segment: 'talents' },
 ]

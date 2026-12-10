@@ -53,10 +53,10 @@ export default function FormModelo({ onClose, sourceUrl = '/comunidade/vagas', c
         phone: form.phone,
         city: form.city || null,
         segment: 'talents',
-        lead_type: 'agenciado_casting',
+        lead_type: 'talento',
         source: sourceUrl,
         details: {
-          business_unit: 'agencia',
+          business_unit: 'produtora',
           track: 'representacao',
           birth_date: form.birthDate || null,
           city: form.city || null,
