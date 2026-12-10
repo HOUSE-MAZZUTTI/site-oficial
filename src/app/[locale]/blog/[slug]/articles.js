@@ -3413,23 +3413,23 @@ export const articles = {
     "keywords": "diferença book ensaio fotográfico, book vs ensaio, quando fazer book, quando fazer ensaio, book modelo vs ensaio pessoal, House Mazzutti Studio",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/diferenca-book-ensaio/diferenca-book-ensaio-fotografico-house-mazzutti.webp",
+      "src": "/images/blog/diferenca-book-ensaio/book-versus-ensaio-capa-studio-house-mazzutti.webp",
       "fallback": "/images/blog/book-modelo-ativo/book-modelo-imagem-ativo-mercado-house-mazzutti.webp",
-      "alt": "Diferença entre book fotográfico e ensaio pessoal — Studio House Mazzutti São Paulo",
+      "alt": "Diferença entre book fotográfico e ensaio pessoal — à esquerda book de modelo, à direita ensaio de autoridade de uma médica, Studio House Mazzutti São Paulo",
       "caption": "Book vs Ensaio · Studio HMZT"
     },
     "interior": [
       {
-        "src": "/images/blog/diferenca-book-ensaio/book-editorial-versus-ensaio-autoridade-house-mazzutti.webp",
+        "src": "/images/blog/diferenca-book-ensaio/book-modelo-retrato-studio-house-mazzutti.webp",
         "fallback": "/images/blog/ensaio-lidera-percepcao/ensaio-pessoal-reposicionamento-marca-pessoal-house-mazzutti.webp",
-        "alt": "Book editorial para modelos e ensaio de autoridade para profissionais — Studio House Mazzutti",
-        "caption": "Dois instrumentos · dois objetivos"
+        "alt": "Book fotográfico de modelo em preto e branco — retrato para agências e casting, Studio House Mazzutti",
+        "caption": "Book · a modelo pronta para o mercado"
       },
       {
-        "src": "/images/blog/diferenca-book-ensaio/direcao-imagem-resultado-house-mazzutti.webp",
+        "src": "/images/blog/diferenca-book-ensaio/ensaio-autoridade-medica-studio-house-mazzutti.webp",
         "fallback": "/images/blog/ensaio-lidera-percepcao/retrato-premium-fine-art-house-mazzutti.webp",
-        "alt": "Resultado de direção de imagem em book e ensaio fotográfico no Studio HMZT",
-        "caption": "Direção de imagem · resultado final"
+        "alt": "Ensaio de autoridade para médica em preto e branco — imagem profissional com direção no Studio HMZT",
+        "caption": "Ensaio · a profissional e sua autoridade"
       }
     ],
     "respostaDireta": "Book é um portfólio comercial — serve para circular pelo mercado, chegar a agências, castings e marcas. Ensaio fotográfico é um instrumento de posicionamento pessoal — serve para construir percepção de autoridade, nutrir presença digital e comunicar marca pessoal. A diferença não está no número de fotos nem no tempo de sessão. Está na função: book circula por você; ensaio fala por você.",
@@ -8854,23 +8854,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     'retrato corporativo',
   ],
   cover: {
-    "src": "/images/blog/diferenca-book-ensaio/diferenca-book-ensaio-fotografico-house-mazzutti.webp",
+    "src": "/images/blog/diferenca-book-ensaio/book-versus-ensaio-capa-studio-house-mazzutti.webp",
     "fallback": "/images/blog/book-modelo-ativo/book-modelo-imagem-ativo-mercado-house-mazzutti.webp",
-    "alt": "Diferença entre book fotográfico e ensaio pessoal — Studio House Mazzutti São Paulo",
+    "alt": "Diferença entre book fotográfico e ensaio pessoal — à esquerda book de modelo, à direita ensaio de autoridade de uma médica, Studio House Mazzutti São Paulo",
     "caption": "Book vs Ensaio · Studio HMZT"
   },
   interior: [
     {
-      "src": "/images/blog/diferenca-book-ensaio/book-editorial-versus-ensaio-autoridade-house-mazzutti.webp",
+      "src": "/images/blog/diferenca-book-ensaio/book-modelo-retrato-studio-house-mazzutti.webp",
       "fallback": "/images/blog/ensaio-lidera-percepcao/ensaio-pessoal-reposicionamento-marca-pessoal-house-mazzutti.webp",
-      "alt": "Book editorial para modelos e ensaio de autoridade para profissionais — Studio House Mazzutti",
-      "caption": "Dois instrumentos · dois objetivos"
+      "alt": "Book fotográfico de modelo em preto e branco — retrato para agências e casting, Studio House Mazzutti",
+      "caption": "Book · a modelo pronta para o mercado"
     },
     {
-      "src": "/images/blog/diferenca-book-ensaio/direcao-imagem-resultado-house-mazzutti.webp",
+      "src": "/images/blog/diferenca-book-ensaio/ensaio-autoridade-medica-studio-house-mazzutti.webp",
       "fallback": "/images/blog/ensaio-lidera-percepcao/retrato-premium-fine-art-house-mazzutti.webp",
-      "alt": "Resultado de direção de imagem em book e ensaio fotográfico no Studio HMZT",
-      "caption": "Direção de imagem · resultado final"
+      "alt": "Ensaio de autoridade para médica em preto e branco — imagem profissional com direção no Studio HMZT",
+      "caption": "Ensaio · a profissional e sua autoridade"
     }
   ],
   citacao: 'Book não é um momento bonito registrado. É uma declaração de como você quer ser lido pelo mercado.',
