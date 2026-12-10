@@ -187,7 +187,7 @@ export default async function ProdutoPage({ params }: Props) {
             </Link>
             <nav style={{ display: 'flex', alignItems: 'center', gap: '32px' }}>
               <Link
-                href={`/${locale}/loja`}
+                href="/loja/"
                 className="font-label uppercase tracking-[0.25em] text-[8px] transition-colors duration-300"
                 style={{ color: 'rgba(255,255,255,0.3)' }}
               >
@@ -211,7 +211,7 @@ export default async function ProdutoPage({ params }: Props) {
           {/* Breadcrumb */}
           <div style={{ marginBottom: '48px', display: 'flex', gap: '8px', alignItems: 'center' }}>
             <Link
-              href={`/${locale}/loja`}
+              href="/loja/"
               className="font-label uppercase tracking-[0.2em] text-[8px] transition-colors"
               style={{ color: '#bbb' }}
             >

@@ -5,7 +5,7 @@ export async function generateMetadata({ params }) {
   return pageMetadata({
     path: '/agencia/web/',
     locale,
-    title: 'Desenvolvimento Web e Digital para Marcas — House Mazzutti Agência',
+    title: 'Desenvolvimento Web e Digital para Marcas | House Mazzutti',
     description: 'Sites, plataformas digitais e e-commerce para marcas com identidade. House Mazzutti Agência em São Paulo.',
     image: { src: `/opengraph-image?title=${encodeURIComponent('Desenvolvimento Web e Digital para Marcas')}&unit=${encodeURIComponent('Agência')}`, alt: 'Web e digital — House Mazzutti', width: 1200, height: 630 },
   })

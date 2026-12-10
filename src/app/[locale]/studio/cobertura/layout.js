@@ -5,7 +5,7 @@ export async function generateMetadata({ params }) {
   return pageMetadata({
     path: '/studio/cobertura/',
     locale,
-    title: 'Cobertura Fotográfica de Eventos em São Paulo — House Mazzutti Studio',
+    title: 'Cobertura Fotográfica de Eventos em São Paulo | House Mazzutti',
     description: 'Cobertura fotográfica editorial de desfiles, lançamentos e eventos de moda em São Paulo. Direção de Angelo Mazzutti, entrega curada.',
     image: { src: `/opengraph-image?title=${encodeURIComponent('Cobertura Fotográfica de Eventos em São Paulo')}&unit=${encodeURIComponent('Studio')}`, alt: 'Cobertura fotográfica editorial — House Mazzutti Studio', width: 1200, height: 630 },
   })

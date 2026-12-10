@@ -4734,7 +4734,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   'formacao-profissional-imagem-sao-paulo': {
     categoria: 'Academy — Inside Out',
     titulo: 'Formação profissional em imagem e produção em São Paulo',
-    metaTitle: 'Curso de direção de imagem e produção em SP | House Mazzutti Academy',
+    metaTitle: 'Curso de direção de imagem e produção em SP | House Mazzutti',
     metaDescription:
       'O Inside Out da House Mazzutti Academy é o programa presencial de formação em direção de imagem e produção audiovisual para profissionais do mercado criativo em São Paulo.',
     keywords: ['curso direção de imagem SP', 'formação produção audiovisual São Paulo', 'Inside Out House Mazzutti', 'curso fotografia profissional SP'],
@@ -5411,7 +5411,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   'ai-producao-audiovisual-o-que-mudou': {
     slug: 'ai-producao-audiovisual-o-que-mudou',
     titulo: 'IA na produção audiovisual: o que realmente mudou',
-    metaTitle: 'IA na produção audiovisual: o que mudou de verdade | House Mazzutti',
+    metaTitle: 'IA na produção audiovisual: o que mudou | House Mazzutti',
     metaDescription: 'A IA não barateou a produção audiovisual — deslocou o custo. O técnico ficou barato, a direção ficou cara. Leitura de Angelo Mazzutti sobre o novo jogo.',
     data: 'Setembro 2026',
     categoria: 'Produtora — Publicidade',
@@ -7975,7 +7975,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   'dupes-masstige-o-que-editorial-moda-espera': {
   slug: 'dupes-masstige-o-que-editorial-moda-espera',
   titulo: 'Dupes e masstige mudaram o editorial de moda',
-  metaTitle: 'Dupes e masstige: o que o editorial de moda espera agora | House Mazzutti',
+  metaTitle: 'Dupes e masstige no editorial de moda | House Mazzutti',
   metaDescription: 'Dupes e masstige democratizaram a estética de luxo. O que separa premium de acessível hoje não é imagem — é narrativa de marca. Uma leitura estratégica.',
   data: 'Outubro 2026',
   categoria: 'Agência — Branding',
@@ -8533,7 +8533,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   'gestao-redes-sociais-para-empresas': {
   slug: 'gestao-redes-sociais-para-empresas',
   titulo: 'Gestão de redes sociais para empresas: o guia definitivo',
-  metaTitle: 'Gestão de Redes Sociais para Empresas — Guia Completo | House Mazzutti',
+  metaTitle: 'Gestão de Redes Sociais para Empresas | House Mazzutti',
   metaDescription: 'O que realmente compõe a gestão de redes sociais para empresas: escopo, plataformas, métricas, custo e as perguntas certas antes de contratar.',
   data: 'Novembro 2026',
   categoria: 'Agência — Digital',
@@ -8697,7 +8697,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   'identidade-visual-o-que-e-quando-refazer-a-sua': {
   slug: 'identidade-visual-o-que-e-quando-refazer-a-sua',
   titulo: 'Identidade visual: o que é e quando refazer a sua',
-  metaTitle: 'Identidade Visual: O Que É e Quando Refazer a Sua | House Mazzutti',
+  metaTitle: 'Identidade Visual: o que é e quando refazer | House Mazzutti',
   metaDescription: 'Identidade visual não é logo. É o sistema que comunica sua marca antes da primeira palavra. Guia de decisão sobre quando refazer — e quando não.',
   data: 'Novembro 2026',
   categoria: 'Agência — Branding',
