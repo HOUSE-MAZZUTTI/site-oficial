@@ -2,6 +2,7 @@ import {createClient} from '@/lib/supabase/server'
 import {articles as blogArticles} from '@/app/[locale]/blog/[slug]/articles'
 import {policySlugs} from '@/lib/policies/content'
 import {PORTFOLIO_SLUGS} from '@/data/portfolio-slugs'
+import {ebookLanding} from '@/lib/seo/ebook-landings'
 
 const BASE = 'https://housemazzutti.com'
 const L = '/pt'
@@ -123,7 +124,10 @@ export default async function sitemap() {
       .from('academy_products')
       .select('slug, type, updated_at')
       .eq('status', 'published')
-    academyProducts = (data ?? []).map((p) => ({
+    academyProducts = (data ?? [])
+      // Ebook com landing própria: a versão /academy/ebook/<slug>/ tem canonical na landing.
+      .filter((p) => !(p.type === 'ebook' && ebookLanding(p.slug)))
+      .map((p) => ({
       // Produtos da Academy vivem em /academy/[type]/[slug] (não-i18n, canônica sem /pt).
       // /pt/academy/[type]/[slug] dá 404 — por isso sem o prefixo L.
       url: `${BASE}/academy/${p.type}/${p.slug}/`,
@@ -143,7 +147,10 @@ export default async function sitemap() {
       .from('store_products')
       .select('slug')
       .eq('active', true)
-    storeProducts = (data ?? []).map((p) => ({
+    storeProducts = (data ?? [])
+      // Ebook com landing própria: a versão /pt/loja/<slug>/ tem canonical na landing.
+      .filter((p) => !ebookLanding(p.slug))
+      .map((p) => ({
       url: `${BASE}${L}/loja/${p.slug}/`,
       lastModified: now,
       changeFrequency: 'weekly',
