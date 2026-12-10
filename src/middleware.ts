@@ -34,6 +34,7 @@ const ACADEMY_I18N_REDIRECTS: Record<string, string> = {
   // casos-da-producao virou briefing-mal-passado (mesmo Vol. 03) → consolida
   '/academy/casos-da-producao': '/pt/academy/briefing-mal-passado/',
   '/pt/academy/casos-da-producao': '/pt/academy/briefing-mal-passado/',
+  '/academy/ebook/casos-da-producao': '/academy/ebook/briefing-mal-passado/',
   '/checkout/casos-da-producao': '/pt/checkout/casos-da-producao/',
 }
 
@@ -84,7 +85,14 @@ export async function middleware(request: NextRequest) {
   // next-intl: detecta locale, redireciona / → /pt/, etc.
   const intlResponse = intlMiddleware(request)
 
-  // Redirect/rewrite do intl (ex: / → /pt/) — retorna direto
+  // Redirect do intl (ex: / → /pt/, /blog/ → /pt/blog/): o next-intl devolve 307
+  // (temporário) e o Google mantém a URL sem prefixo no índice. Força 308 (permanente).
+  if (intlResponse && (intlResponse.status === 307 || intlResponse.status === 302)) {
+    const location = intlResponse.headers.get('location')
+    if (location) return NextResponse.redirect(new URL(location, request.url), { status: 308 })
+  }
+
+  // Outros status do intl (rewrite etc.) — retorna direto
   if (intlResponse && intlResponse.status !== 200) return intlResponse
 
   // Rotas [locale] que precisam da sessão Supabase (auth + refresh de token).
