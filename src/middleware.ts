@@ -68,6 +68,14 @@ export async function middleware(request: NextRequest) {
     return NextResponse.redirect(new URL(academyTarget, request.url), { status: 301 })
   }
 
+  // Site só em PT (decisão do Diretor, 07/12/2026): /en/* e /es/* → /pt/* (301).
+  const foreign = pathname.match(/^\/(en|es)(\/.*)?$/)
+  if (foreign) {
+    const url = request.nextUrl.clone()
+    url.pathname = `/pt${foreign[2] && foreign[2] !== '/' ? foreign[2] : '/'}`
+    return NextResponse.redirect(url, { status: 301 })
+  }
+
   // Produtos/workshops da Academy vivem SEM locale (/academy/ebook/..., /academy/workshop-*).
   // O Google achou versões /pt/... que dão 404 → 301 para a rota sem prefixo.
   const academyNoLocale = pathname.match(/^\/pt(\/academy\/(?:ebook|bundle|curso|workshop-[^/]+)(?:\/.*)?)$/)
