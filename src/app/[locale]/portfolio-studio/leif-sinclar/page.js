@@ -153,7 +153,7 @@ export default function LeifSinclarPage() {
                                     {`Ensaio masculino editorial em narrativa adulta e contemporânea — postura, olhar, silêncio. Beauty, vídeo e luz nesse mesmo eixo. Banco editorial para redes próprias, apresentação institucional e composição de portfólio profissional.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa: Angelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Higino`}
+                                    {`Direção Criativa: Ângelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Higino`}
                                 </p>
                             </div>
                         </div>

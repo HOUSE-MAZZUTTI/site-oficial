@@ -98,7 +98,7 @@ export function workshopWelcomeHTML(params: WorkshopWelcomeParams): string {
             <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:32px">
               <tr><td style="padding:8px 0;border-bottom:1px solid #f5f5f5;font-size:14px;color:#374151;line-height:1.6">→&nbsp;&nbsp;Dois sets completos — moda e beauty — com equipe profissional</td></tr>
               <tr><td style="padding:8px 0;border-bottom:1px solid #f5f5f5;font-size:14px;color:#374151;line-height:1.6">→&nbsp;&nbsp;Você produz conteúdo de campanha real para marcas</td></tr>
-              <tr><td style="padding:8px 0;border-bottom:1px solid #f5f5f5;font-size:14px;color:#374151;line-height:1.6">→&nbsp;&nbsp;Direção ao vivo com Angelo Mazzutti e equipe House</td></tr>
+              <tr><td style="padding:8px 0;border-bottom:1px solid #f5f5f5;font-size:14px;color:#374151;line-height:1.6">→&nbsp;&nbsp;Direção ao vivo com Ângelo Mazzutti e equipe House</td></tr>
               <tr><td style="padding:8px 0;font-size:14px;color:#374151;line-height:1.6">→&nbsp;&nbsp;Você sai com campanha no portfólio + conexões reais</td></tr>
             </table>
 

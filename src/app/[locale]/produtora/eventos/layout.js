@@ -4,7 +4,7 @@ export function generateMetadata() {
   return pageMetadata({
     path: '/produtora/eventos/',
     title: 'Cobertura Audiovisual de Eventos em São Paulo — House Mazzutti Produtora',
-    description: 'Cobertura audiovisual de desfiles, lançamentos e eventos corporativos em São Paulo. Equipe da House Mazzutti Produtora com direção de Angelo Mazzutti.',
+    description: 'Cobertura audiovisual de desfiles, lançamentos e eventos corporativos em São Paulo. Equipe da House Mazzutti Produtora com direção de Ângelo Mazzutti.',
     image: { src: '/images/produtora/banners/banner-3.webp', alt: 'Cobertura de eventos — House Mazzutti', width: 1200, height: 630 },
   })
 }

@@ -70,7 +70,7 @@ export default async function NewProductPage({ searchParams }: { searchParams: S
               <option value="agencia">Agência</option>
               <option value="produtora">Produtora</option>
               <option value="comunidade">Comunidade</option>
-              <option value="angelo">Angelo</option>
+              <option value="angelo">Ângelo</option>
             </select>
           </label>
           <label className="block">

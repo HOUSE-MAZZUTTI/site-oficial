@@ -82,7 +82,7 @@ export default function ComunidadePage() {
     }, [])
 
     const teamMembers = [
-        { name: "Angelo Mazzutti", role: t('team_role_0'), src: "/images/angelo/angelo-portrait.webp" },
+        { name: "Ângelo Mazzutti", role: t('team_role_0'), src: "/images/angelo/angelo-portrait.webp" },
         { name: "Mateus Sacavem", role: t('team_role_1'), src: "/images/comunidade/grid-1.webp" },
         { name: "Henry Almeida", role: t('team_role_2'), src: "/images/comunidade/grid-2.webp" },
     ];

@@ -24,7 +24,7 @@ export default function EducacaoLayout({ children }) {
     '@context': 'https://schema.org',
     '@type': 'Service',
     'name': 'Workshop de Fotografia de Moda em São Paulo',
-    'description': 'Workshops e formação em fotografia de moda, direção de imagem e produção visual com Angelo Mazzutti em São Paulo.',
+    'description': 'Workshops e formação em fotografia de moda, direção de imagem e produção visual com Ângelo Mazzutti em São Paulo.',
     'provider': {
       '@type': 'LocalBusiness',
       'name': 'House Mazzutti',

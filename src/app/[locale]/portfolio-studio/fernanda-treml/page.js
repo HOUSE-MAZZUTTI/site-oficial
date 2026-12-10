@@ -145,7 +145,7 @@ export default function FernandaTremlPage() {
                                     {`Ensaio que combina presença feminina e autoridade técnica — sem cair em estereótipo de qualquer lado. Beauty alinhado, luz desenhada para projetar leitura adulta. Banco de imagens para apresentação institucional, redes próprias e materiais profissionais.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa: Angelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Eliseu Almeida`}
+                                    {`Direção Criativa: Ângelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Eliseu Almeida`}
                                 </p>
                             </div>
                         </div>

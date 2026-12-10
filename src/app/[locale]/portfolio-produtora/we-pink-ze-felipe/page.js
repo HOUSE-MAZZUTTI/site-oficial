@@ -161,7 +161,7 @@ export default function WePinkZeFelipePage() {
                                     {`Campanha de marca para uma das maiores operações de cosmético do país — leitura editorial do casal, produto tratado como autoridade. Elenco, beauty e set em uma só linha. Banco para live commerce, mídia, redes próprias e ponto de venda na escala em que a marca opera.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Produção Executiva: Angelo Mazzutti · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Nikolas Beauty · Artistas: Virginia Fonseca, Zé Felipe`}
+                                    {`Produção Executiva: Ângelo Mazzutti · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Nikolas Beauty · Artistas: Virginia Fonseca, Zé Felipe`}
                                 </p>
                             </div>
                             </div>

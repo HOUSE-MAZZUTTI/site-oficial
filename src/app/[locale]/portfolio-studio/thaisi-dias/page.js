@@ -145,7 +145,7 @@ export default function ThaisiDiasPage() {
                                     {`Ensaio estratégico de preparação para concurso — partindo de referências editoriais de Miss internacional traduzidas para a presença da candidata. Beauty afinado, luz desenhada, vídeo de apresentação. Banco que sustenta inscrição, divulgação e presença institucional.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa: Angelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Andre Mattos`}
+                                    {`Direção Criativa: Ângelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Andre Mattos`}
                                 </p>
                             </div>
                         </div>

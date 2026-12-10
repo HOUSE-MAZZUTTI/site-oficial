@@ -6,7 +6,7 @@ export async function generateMetadata({ params }) {
     path: '/studio/cobertura/',
     locale,
     title: 'Cobertura Fotográfica de Eventos em São Paulo | House Mazzutti',
-    description: 'Cobertura fotográfica editorial de desfiles, lançamentos e eventos de moda em São Paulo. Direção de Angelo Mazzutti, entrega curada.',
+    description: 'Cobertura fotográfica editorial de desfiles, lançamentos e eventos de moda em São Paulo. Direção de Ângelo Mazzutti, entrega curada.',
     image: { src: `/opengraph-image?title=${encodeURIComponent('Cobertura Fotográfica de Eventos em São Paulo')}&unit=${encodeURIComponent('Studio')}`, alt: 'Cobertura fotográfica editorial — House Mazzutti Studio', width: 1200, height: 630 },
   })
 }
@@ -24,7 +24,7 @@ export default function CoberturaLayout({ children }) {
       {
         '@type': 'Question',
         name: 'A House Mazzutti faz cobertura de desfiles de moda em São Paulo?',
-        acceptedAnswer: { '@type': 'Answer', text: 'Sim. A House Mazzutti Studio realiza coberturas editoriais de desfiles, lançamentos de coleção e eventos de moda em São Paulo com direção de Angelo Mazzutti.' }
+        acceptedAnswer: { '@type': 'Answer', text: 'Sim. A House Mazzutti Studio realiza coberturas editoriais de desfiles, lançamentos de coleção e eventos de moda em São Paulo com direção de Ângelo Mazzutti.' }
       },
       {
         '@type': 'Question',

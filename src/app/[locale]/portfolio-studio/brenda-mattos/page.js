@@ -175,7 +175,7 @@ export default function BrendaMattosPage() {
                                     {`Ensaio que sustenta a próxima etapa da trajetória de concurso — leitura de presença em set, beauty e estilo em uma só linha narrativa. Banco de imagens para comissões, redes próprias e divulgação institucional.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa: Angelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Andre Mattos`}
+                                    {`Direção Criativa: Ângelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Andre Mattos`}
                                 </p>
                             </div>
                         </div>

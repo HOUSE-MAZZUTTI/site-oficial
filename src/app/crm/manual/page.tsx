@@ -209,7 +209,7 @@ export default function ManualPage() {
       <H2 id="login" n="2" title="Login, perfis e permissões" />
       <p className="text-sm leading-relaxed">
         Acesse <Path>/login</Path> com o e-mail cadastrado. Se for a primeira vez ou esqueceu a
-        senha, peça ao admin (Angelo) reenviar o convite. Após o login você é redirecionado para{' '}
+        senha, peça ao admin (Ângelo) reenviar o convite. Após o login você é redirecionado para{' '}
         <Path>/crm</Path> (Dashboard).
       </p>
 
@@ -218,7 +218,7 @@ export default function ManualPage() {
         <li>
           <Badge color="violet">admin</Badge>
           Vê todos os dados de todas as unidades. Pode gerenciar automações, tags, usuários e
-          módulos de admin. Hoje: <strong>Angelo Mazzutti</strong>.
+          módulos de admin. Hoje: <strong>Ângelo Mazzutti</strong>.
         </li>
         <li>
           <Badge color="blue">staff</Badge>
@@ -770,7 +770,7 @@ export default function ManualPage() {
       </ol>
       <Box tone="warn">
         Automações são território de admin. JSON errado pode parar regras críticas. Em dúvida,
-        consulte Angelo.
+        consulte Ângelo.
       </Box>
 
       {/* ==============================================================

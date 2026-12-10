@@ -32,7 +32,7 @@ const CATEGORY_CTA = {
   },
   'Academy': {
     eyebrow: 'Pronto para o próximo nível?',
-    headline: 'Formação e workshops com Angelo Mazzutti.',
+    headline: 'Formação e workshops com Ângelo Mazzutti.',
     label: 'VER A ACADEMY',
     href: '/academy/',
     lead_type: 'academy',
@@ -186,7 +186,7 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
                         <h1 className="text-2xl md:text-4xl font-headline italic leading-tight text-zinc-900 mb-6">
                             {article.titulo}
                         </h1>
-                        <p className="text-[14px] uppercase tracking-[0.18em] text-zinc-500 font-label">por Angelo Mazzutti · Diretor Criativo</p>
+                        <p className="text-[14px] uppercase tracking-[0.18em] text-zinc-500 font-label">por Ângelo Mazzutti · Diretor Criativo</p>
                     </header>
 
                     {/* Resposta Direta — bloco GEO/AEO extraível por IAs e SpeakableSpecification */}
@@ -368,10 +368,10 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
 
                     {/* Author Section */}
                     <div className="flex items-center gap-8 p-8 hairline-t border-b-[0.5px] border-zinc-100 mb-20">
-                        <NextImage alt="Angelo Mazzutti" className="w-20 h-20 rounded-full object-cover grayscale" src="/images/angelo/angelo-portrait.webp" width={80} height={80} />
+                        <NextImage alt="Ângelo Mazzutti" className="w-20 h-20 rounded-full object-cover grayscale" src="/images/angelo/angelo-portrait.webp" width={80} height={80} />
                         <div>
                             <div className="text-[10px] font-label font-bold uppercase tracking-widest text-zinc-600 mb-1">AUTOR</div>
-                            <div className="text-[18px] font-headline italic text-zinc-900 mb-2">Angelo Mazzutti</div>
+                            <div className="text-[18px] font-headline italic text-zinc-900 mb-2">Ângelo Mazzutti</div>
                             <p className="text-[14px] text-zinc-500 font-body leading-[1.7] max-w-md">Diretor Criativo da House Mazzutti. 20 anos de ofício no audiovisual, com direção criativa para marcas premium e personalidades.</p>
                         </div>
                     </div>

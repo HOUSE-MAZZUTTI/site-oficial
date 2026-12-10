@@ -164,7 +164,7 @@ export default function AndressaGomieroPage() {
                                     {`Ensaio pessoal como construção de imagem própria — registro adulto de uma fase em transformação, partindo do que se quer sustentar para frente. Beauty e vídeo no ritmo necessário para um trabalho íntimo, sem ruído.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa: Angelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Eliseu Almeida`}
+                                    {`Direção Criativa: Ângelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Eliseu Almeida`}
                                 </p>
                             </div>
                         </div>

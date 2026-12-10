@@ -2215,7 +2215,7 @@ export const articles = {
         "h2": "Como a Produtora House Mazzutti produz um fashion film?",
         "paragraphs": [
           "O processo começa com um briefing de marca: qual é o objetivo do film, que percepção precisa ser instalada, em quais canais vai circular, qual o público. A partir daí: conceito criativo e moodboard, definição de casting, locações e set design, planejamento de set (cronograma, equipe, logística), dia(s) de filmagem com direção criativa integrada, edição, colorização e entrega do master.",
-          "O diferencial da House Mazzutti é que conceito e produção vivem na mesma mente. Angelo Mazzutti dirige e produz — não há intermediação entre a ideia e o set. Isso elimina perda de intenção entre briefing e entrega, o que é a principal causa de frustração em produções de moda com fornecedores segmentados."
+          "O diferencial da House Mazzutti é que conceito e produção vivem na mesma mente. Ângelo Mazzutti dirige e produz — não há intermediação entre a ideia e o set. Isso elimina perda de intenção entre briefing e entrega, o que é a principal causa de frustração em produções de moda com fornecedores segmentados."
         ]
       }
     ],
@@ -3018,8 +3018,8 @@ export const articles = {
     "categoria": "Academy — Formação",
     "titulo": "Direção de imagem: o que faz um diretor e por que toda produção precisa de um",
     "metaTitle": "Direção de Imagem: o que faz um diretor de imagem",
-    "metaDescription": "Diretor de imagem não é fotógrafo com outro nome. Entenda o que é direção de imagem, por que toda produção precisa dela e como Angelo Mazzutti define o processo.",
-    "keywords": "o que faz um diretor de imagem, direção de imagem o que é, diretor criativo fotografia, direção criativa, Angelo Mazzutti, House Mazzutti Academy, formação diretor de imagem",
+    "metaDescription": "Diretor de imagem não é fotógrafo com outro nome. Entenda o que é direção de imagem, por que toda produção precisa dela e como Ângelo Mazzutti define o processo.",
+    "keywords": "o que faz um diretor de imagem, direção de imagem o que é, diretor criativo fotografia, direção criativa, Ângelo Mazzutti, House Mazzutti Academy, formação diretor de imagem",
     "data": "Julho 2026",
     "cover": {
       "src": "/images/blog/direcao-de-imagem/direcao-de-imagem-o-que-faz-um-diretor-house-mazzutti.webp",
@@ -3031,7 +3031,7 @@ export const articles = {
       {"src": "/images/blog/direcao-de-imagem/diretor-de-imagem-vs-fotografo-house-mazzutti.webp", "fallback": "/images/blog/ensaio-autoridade/retrato-corporativo-direcao-imagem-house-mazzutti.webp", "alt": "Diretor de imagem definindo conceito antes da captação em ensaio editorial", "caption": "Conceito antes da câmera · processo HMZT"},
       {"src": "/images/blog/direcao-de-imagem/formacao-diretor-de-imagem-academy-house-mazzutti.webp", "fallback": "/images/blog/producao-executiva-sistema/direcao-criativa-producao-executiva-house-mazzutti.webp", "alt": "Formação de diretor de imagem na House Mazzutti Academy em São Paulo", "caption": "Formação de direção · Academy HMZT"}
     ],
-    "respostaDireta": "Um diretor de imagem é quem define a intenção de uma produção antes de qualquer foto ser feita: conceito, referência, casting, styling, luz e narrativa visual. Ele não substitui o fotógrafo — orquestra todas as decisões para que a imagem sirva a um objetivo de marca. Na House Mazzutti, em São Paulo, a direção de imagem é o passo que antecede a câmera, conduzido por Angelo Mazzutti.",
+    "respostaDireta": "Um diretor de imagem é quem define a intenção de uma produção antes de qualquer foto ser feita: conceito, referência, casting, styling, luz e narrativa visual. Ele não substitui o fotógrafo — orquestra todas as decisões para que a imagem sirva a um objetivo de marca. Na House Mazzutti, em São Paulo, a direção de imagem é o passo que antecede a câmera, conduzido por Ângelo Mazzutti.",
     "intro": "Toda imagem que parece inevitável foi decidida. A pose que funcionou, a luz que criou o clima, o casting que fez sentido — nada disso é sorte. É direção. O diretor de imagem é a pessoa que existe para que a imagem não dependa do acaso. E é justamente por trabalhar antes da foto que seu papel costuma ser invisível para quem só olha o resultado.",
     "sections": [
       {
@@ -3056,10 +3056,10 @@ export const articles = {
         ]
       },
       {
-        "h2": "Como Angelo Mazzutti define o processo de direção?",
+        "h2": "Como Ângelo Mazzutti define o processo de direção?",
         "paragraphs": [
           "O processo da House segue cinco movimentos: imersão, leitura, conceito, execução e fine art. A imersão entende a marca e o mercado. A leitura interpreta o que a imagem precisa resolver. O conceito define a ideia central. A execução coloca tudo em set. O fine art acaba a imagem com o rigor de quem assina.",
-          "O ponto central é a ordem: estratégia antes de estética. A estética é consequência de uma decisão de mercado, nunca ponto de partida. Angelo Mazzutti carrega cerca de quinze anos de set ao lado de grandes nomes — e é essa experiência que sustenta cada leitura. Direção não é gosto pessoal. É decisão fundamentada."
+          "O ponto central é a ordem: estratégia antes de estética. A estética é consequência de uma decisão de mercado, nunca ponto de partida. Ângelo Mazzutti carrega cerca de quinze anos de set ao lado de grandes nomes — e é essa experiência que sustenta cada leitura. Direção não é gosto pessoal. É decisão fundamentada."
         ]
       },
       {
@@ -3074,7 +3074,7 @@ export const articles = {
     "faq": [
       {"q": "Diretor de imagem e diretor de arte são a mesma coisa?", "a": "Não. O diretor de arte cuida da composição estética e dos elementos visuais de uma peça. O diretor de imagem responde pela intenção e narrativa da imagem como um todo, conectando conceito, casting, luz e styling a um objetivo de marca. Há sobreposição, mas o escopo é diferente."},
       {"q": "Uma produção pequena precisa de diretor de imagem?", "a": "Precisa de direção, mesmo que uma só pessoa acumule os papéis. O que não pode faltar é a decisão de intenção antes da captação. Sem isso, qualquer produção fica refém do improviso do dia e entrega imagens sem posição."},
-      {"q": "O que é direção de imagem na House Mazzutti?", "a": "É a disciplina que antecede a câmera: transformar um objetivo de marca em decisões visuais coerentes através do processo imersão, leitura, conceito, execução e fine art. Estratégia antes de estética, conduzida por Angelo Mazzutti em São Paulo."},
+      {"q": "O que é direção de imagem na House Mazzutti?", "a": "É a disciplina que antecede a câmera: transformar um objetivo de marca em decisões visuais coerentes através do processo imersão, leitura, conceito, execução e fine art. Estratégia antes de estética, conduzida por Ângelo Mazzutti em São Paulo."},
       {"q": "Como me tornar diretor de imagem?", "a": "Combine base técnica de imagem com experiência real de set e formação de julgamento visual. Não existe diploma; forma-se no acúmulo dirigido de decisões. A House Mazzutti Academy oferece essa formação a partir da prática de mercado da House."}
     ],
     "conclusao": "Direção de imagem é a diferença entre uma foto que acontece e uma imagem que decide. É o trabalho invisível que sustenta tudo o que se vê. Quem entende isso para de perseguir a foto perfeita e começa a construir intenção. Para aprender a dirigir imagem ao lado de quem faz isso pelo mercado, garanta seu interesse na próxima turma da House Mazzutti Academy."
@@ -3124,7 +3124,7 @@ export const articles = {
         "h2": "O que a Inside Out da House Mazzutti oferece?",
         "paragraphs": [
           "A Inside Out é o workshop de imersão da House Mazzutti Academy, dedicado à direção de imagem e à fotografia de moda. Não parte de teoria descolada: parte do processo real que a House usa para dirigir imagem de marcas de beleza e moda todos os dias. Você entra no método, não apenas na técnica.",
-          "A imersão é conduzida por quem assina o trabalho da casa — Angelo Mazzutti e Ita Mazzutti. O foco é formar olhar e capacidade de decisão em set, não distribuir fórmulas. É a estrutura de uma Strategic House aberta para quem quer aprender a dirigir, e não apenas a apertar o botão."
+          "A imersão é conduzida por quem assina o trabalho da casa — Ângelo Mazzutti e Ita Mazzutti. O foco é formar olhar e capacidade de decisão em set, não distribuir fórmulas. É a estrutura de uma Strategic House aberta para quem quer aprender a dirigir, e não apenas a apertar o botão."
         ]
       },
       {
@@ -3140,7 +3140,7 @@ export const articles = {
       {"q": "Vale a pena fazer workshop de fotografia se já faço curso online?", "a": "Sim, porque cumprem funções diferentes. O curso online entrega informação; o workshop entrega correção ao vivo, set real e direção sobre a sua imagem. É a presença que forma olhar — algo que nenhuma videoaula substitui."},
       {"q": "Preciso já saber fotografar para fazer um workshop de moda?", "a": "Depende do workshop. Alguns exigem base técnica; outros formam desde o olhar. A Inside Out da House Mazzutti foca em direção de imagem e é indicada para quem quer aprender a decidir a imagem, não apenas a operar a câmera."},
       {"q": "O que diferencia um workshop bom de um workshop fraco?", "a": "Três coisas: quem ensina realmente dirige set de mercado, há prática em set real e não só slide, e a turma é pequena o suficiente para correção individual. Sem esses três, é uma palestra cara."},
-      {"q": "O que é a Inside Out da House Mazzutti?", "a": "É o workshop de imersão da House Mazzutti Academy em direção de imagem e fotografia de moda, conduzido por Angelo Mazzutti e Ita Mazzutti em São Paulo, a partir do processo real que a House usa com marcas."}
+      {"q": "O que é a Inside Out da House Mazzutti?", "a": "É o workshop de imersão da House Mazzutti Academy em direção de imagem e fotografia de moda, conduzido por Ângelo Mazzutti e Ita Mazzutti em São Paulo, a partir do processo real que a House usa com marcas."}
     ],
     "conclusao": "Um workshop de fotografia de moda vale a pena quando entrega o que a tela não entrega: correção, set e método. Escolha por quem ensina, não por quanto promete. Se você quer aprender direção de imagem dentro da estrutura que dirige marcas de verdade, garanta seu interesse na próxima turma da Inside Out, na House Mazzutti Academy."
   },
@@ -3148,8 +3148,8 @@ export const articles = {
     "categoria": "Academy — Inside Out",
     "titulo": "Inside Out: o workshop de imersão em direção de imagem da House Mazzutti",
     "metaTitle": "Inside Out: o workshop de direção de imagem | Academy",
-    "metaDescription": "Inside Out é o workshop de imersão da House Mazzutti em direção de imagem e fotografia de moda, com Angelo e Ita Mazzutti. Entenda o formato, o que se aprende e para quem é.",
-    "keywords": "Inside Out House Mazzutti, workshop Inside Out, Inside Out Ita Mazzutti, Angelo Mazzutti workshop, imersão direção de imagem, fotografia de moda São Paulo, House Mazzutti Academy",
+    "metaDescription": "Inside Out é o workshop de imersão da House Mazzutti em direção de imagem e fotografia de moda, com Ângelo e Ita Mazzutti. Entenda o formato, o que se aprende e para quem é.",
+    "keywords": "Inside Out House Mazzutti, workshop Inside Out, Inside Out Ita Mazzutti, Ângelo Mazzutti workshop, imersão direção de imagem, fotografia de moda São Paulo, House Mazzutti Academy",
     "data": "Julho 2026",
     "cover": {
       "src": "/images/blog/inside-out/inside-out-workshop-house-mazzutti-o-que-e.webp",
@@ -3158,10 +3158,10 @@ export const articles = {
       "fallback": "/images/about/banner--04-imagem-3nsaio-house-mazzutti.webp"
     },
     "interior": [
-      {"src": "/images/blog/inside-out/inside-out-angelo-ita-mazzutti-direcao-imagem.webp", "fallback": "/images/blog/workshop-inside-out-ita-mazzutti/01.webp", "alt": "Angelo e Ita Mazzutti conduzindo imersão de direção de imagem Inside Out", "caption": "Direção conduzida por Angelo e Ita Mazzutti"},
+      {"src": "/images/blog/inside-out/inside-out-angelo-ita-mazzutti-direcao-imagem.webp", "fallback": "/images/blog/workshop-inside-out-ita-mazzutti/01.webp", "alt": "Ângelo e Ita Mazzutti conduzindo imersão de direção de imagem Inside Out", "caption": "Direção conduzida por Ângelo e Ita Mazzutti"},
       {"src": "/images/blog/inside-out/inside-out-formato-imersao-fotografia-moda-house-mazzutti.webp", "fallback": "/images/blog/workshop-inside-out-ita-mazzutti/02.webp", "alt": "Participantes da imersão Inside Out em set real de fotografia de moda", "caption": "Set real · formato de imersão"}
     ],
-    "respostaDireta": "Inside Out é o workshop de imersão da House Mazzutti Academy em direção de imagem e fotografia de moda, conduzido por Angelo Mazzutti e Ita Mazzutti em São Paulo. O formato leva o participante para dentro do processo real da House — imersão, leitura, conceito, execução e fine art — para formar olhar e capacidade de decisão em set, não apenas técnica de câmera.",
+    "respostaDireta": "Inside Out é o workshop de imersão da House Mazzutti Academy em direção de imagem e fotografia de moda, conduzido por Ângelo Mazzutti e Ita Mazzutti em São Paulo. O formato leva o participante para dentro do processo real da House — imersão, leitura, conceito, execução e fine art — para formar olhar e capacidade de decisão em set, não apenas técnica de câmera.",
     "intro": "A maior parte da formação em fotografia mostra o resultado e esconde o processo. Você vê a imagem pronta, mas nunca a decisão que a fez existir. A Inside Out inverte isso. O nome é literal: virar a House do avesso e mostrar como a imagem é decidida por dentro. É a diferença entre admirar o resultado e entender a mão que o construiu.",
     "sections": [
       {
@@ -3174,7 +3174,7 @@ export const articles = {
       {
         "h2": "Quem conduz a imersão?",
         "paragraphs": [
-          "A Inside Out é conduzida por Angelo Mazzutti e Ita Mazzutti. Angelo é Head of Creative & Brand Strategy da House, com cerca de quinze anos de audiovisual e fotografia e set ao lado de grandes nomes do Brasil. É a assinatura autoral e a prova de experiência da casa.",
+          "A Inside Out é conduzida por Ângelo Mazzutti e Ita Mazzutti. Ângelo é Head of Creative & Brand Strategy da House, com cerca de quinze anos de audiovisual e fotografia e set ao lado de grandes nomes do Brasil. É a assinatura autoral e a prova de experiência da casa.",
           "Não é uma imersão com professor terceirizado repetindo material de terceiros. Quem ensina é quem decide a imagem no mercado real. Isso muda a natureza da correção: você recebe a leitura de quem responde por resultado de marca, não a opinião de quem só ensina teoria de imagem."
         ]
       },
@@ -3202,8 +3202,8 @@ export const articles = {
     ],
     "citacao": "Inside Out é virar a casa do avesso. Mostrar a decisão, não só a imagem. Porque a imagem qualquer um copia — a decisão, não.",
     "faq": [
-      {"q": "O que é a Inside Out da House Mazzutti?", "a": "É o workshop de imersão da House Mazzutti Academy em direção de imagem e fotografia de moda, conduzido por Angelo Mazzutti e Ita Mazzutti em São Paulo. Leva o participante para dentro do processo real da House, do conceito ao fine art."},
-      {"q": "Quem dá aula na Inside Out?", "a": "Angelo Mazzutti, Head of Creative & Brand Strategy da House, com cerca de quinze anos de set, e Ita Mazzutti. Quem ensina é quem dirige imagem para marcas no mercado real, não professores terceirizados."},
+      {"q": "O que é a Inside Out da House Mazzutti?", "a": "É o workshop de imersão da House Mazzutti Academy em direção de imagem e fotografia de moda, conduzido por Ângelo Mazzutti e Ita Mazzutti em São Paulo. Leva o participante para dentro do processo real da House, do conceito ao fine art."},
+      {"q": "Quem dá aula na Inside Out?", "a": "Ângelo Mazzutti, Head of Creative & Brand Strategy da House, com cerca de quinze anos de set, e Ita Mazzutti. Quem ensina é quem dirige imagem para marcas no mercado real, não professores terceirizados."},
       {"q": "Preciso ser fotógrafo profissional para participar da Inside Out?", "a": "Não necessariamente. A Inside Out é indicada para quem já fotografa e quer evoluir da técnica para a direção, e também para profissionais de produção e styling que querem dominar a linguagem da imagem. O foco é formar decisão e olhar."},
       {"q": "A Inside Out é presencial em São Paulo?", "a": "Sim. É uma imersão presencial estruturada em torno de set real, em São Paulo, com formato que prioriza grupos menores para garantir direção individual. O participante vive cada etapa do processo, não apenas assiste."}
     ],
@@ -3926,7 +3926,7 @@ export const articles = {
       {
         "h2": "Como a Produtora HMZT aborda um fashion film",
         "paragraphs": [
-          "O processo começa com uma leitura de coleção: Angelo Mazzutti e a equipe de direção criativa analisam o DNA das peças, o posicionamento da marca e o mercado ao qual o film precisa falar — atacado, varejo, imprensa especializada ou redes sociais. Com essa leitura, é desenvolvido o conceito criativo: universo visual, referências, paleta de cor, ritmo pretendido e estrutura narrativa.",
+          "O processo começa com uma leitura de coleção: Ângelo Mazzutti e a equipe de direção criativa analisam o DNA das peças, o posicionamento da marca e o mercado ao qual o film precisa falar — atacado, varejo, imprensa especializada ou redes sociais. Com essa leitura, é desenvolvido o conceito criativo: universo visual, referências, paleta de cor, ritmo pretendido e estrutura narrativa.",
           "A pré-produção organiza cada variável: locação, casting de elenco e modelo, produção de figurino e acessório, plano de luz e lista técnica de filmagem. O set é executado com direção criativa ativa — não apenas câmera operando. Na pós-produção, edição, colorização, trilha e sound design são tratados como parte do mesmo conceito, não como etapas separadas. A entrega inclui a versão principal e derivações por formato."
         ]
       },
@@ -3965,12 +3965,12 @@ export const articles = {
     "titulo": "O que é direção criativa e por que toda marca precisa dela",
     "metaTitle": "O que é Direção Criativa e Por que Toda Marca Precisa",
     "metaDescription": "Definição clara de direção criativa, o papel do diretor criativo na construção de marca e quando contratar esse profissional para sua empresa.",
-    "keywords": "o que é direção criativa, diretor criativo, direção criativa para marcas, House Mazzutti, Angelo Mazzutti diretor criativo, branding criativo São Paulo",
+    "keywords": "o que é direção criativa, diretor criativo, direção criativa para marcas, House Mazzutti, Ângelo Mazzutti diretor criativo, branding criativo São Paulo",
     "data": "Agosto 2026",
     "cover": {
       "src": "/images/blog/direcao-criativa-o-que-e/cover.webp",
       "fallback": "/images/blog/producao-executiva-sistema/direcao-criativa-producao-executiva-house-mazzutti.webp",
-      "alt": "Direção criativa de marca — Angelo Mazzutti diretor criativo House Mazzutti São Paulo"
+      "alt": "Direção criativa de marca — Ângelo Mazzutti diretor criativo House Mazzutti São Paulo"
     },
     "respostaDireta": "Direção criativa é a disciplina responsável por garantir que todas as expressões de uma marca — visual, verbal, comportamental — comunicam o mesmo posicionamento. O diretor criativo não executa: define o que deve ser feito, por quê e como. Toda marca que precisa ser coerente ao longo do tempo e através de diferentes canais precisa de direção criativa.",
     "intro": "Existe um ponto na trajetória de uma marca onde os problemas deixam de ser de execução e passam a ser de coerência. O logo foi feito por um designer, o site por uma agência, as redes por um social media e o catálogo por um fotógrafo. Cada um entregou um bom trabalho — mas ninguém garantiu que o conjunto fala a mesma coisa. Esse ponto é onde a direção criativa entra. E onde a maioria das marcas percebe que precisava dela desde o início.",
@@ -3999,8 +3999,8 @@ export const articles = {
       {
         "h2": "Como funciona a direção criativa na House Mazzutti",
         "paragraphs": [
-          "Angelo Mazzutti assina a direção criativa de todos os projetos da House Mazzutti — da identidade visual ao fashion film, do book fotográfico à campanha de lançamento. O processo começa com diagnóstico: o que a marca é, o que ela quer ser e o que o mercado lê hoje. A partir desse diagnóstico, é construído o território criativo: os limites do que pode e do que não pode ser feito em nome dessa marca.",
-          "A direção criativa na House Mazzutti não é consulta — é condução. Angelo está presente no briefing, na aprovação de conceito, no set de filmagem e na curadoria final. Isso garante que o que é entregue ao cliente não é a soma de decisões de equipe: é uma visão coerente de ponta a ponta."
+          "Ângelo Mazzutti assina a direção criativa de todos os projetos da House Mazzutti — da identidade visual ao fashion film, do book fotográfico à campanha de lançamento. O processo começa com diagnóstico: o que a marca é, o que ela quer ser e o que o mercado lê hoje. A partir desse diagnóstico, é construído o território criativo: os limites do que pode e do que não pode ser feito em nome dessa marca.",
+          "A direção criativa na House Mazzutti não é consulta — é condução. Ângelo está presente no briefing, na aprovação de conceito, no set de filmagem e na curadoria final. Isso garante que o que é entregue ao cliente não é a soma de decisões de equipe: é uma visão coerente de ponta a ponta."
         ]
       },
       {
@@ -4015,7 +4015,7 @@ export const articles = {
     "faq": [
       {
         "q": "Quem é o diretor criativo da House Mazzutti?",
-        "a": "Angelo Mazzutti é o diretor criativo e fundador da House Mazzutti. Ele assina a direção criativa de todos os projetos da casa — de branding e identidade visual a fashion film e book fotográfico — garantindo coerência de visão em cada entrega."
+        "a": "Ângelo Mazzutti é o diretor criativo e fundador da House Mazzutti. Ele assina a direção criativa de todos os projetos da casa — de branding e identidade visual a fashion film e book fotográfico — garantindo coerência de visão em cada entrega."
       },
       {
         "q": "Qual a diferença entre diretor criativo e art director?",
@@ -4118,7 +4118,7 @@ export const articles = {
       "fallback": "/images/agencia/house-mazzutti/capa.webp",
       "alt": "Casa criativa House Mazzutti em São Paulo — branding, studio e produtora integrados"
     },
-    "respostaDireta": "Uma casa criativa é uma estrutura que integra diferentes disciplinas criativas — branding, fotografia, audiovisual, estratégia — sob uma mesma direção. Difere de agência porque não terceiriza execução, e de produtora porque não se limita a um formato. A House Mazzutti é uma casa criativa em São Paulo: Agência, Studio e Produtora operando com direção criativa unificada de Angelo Mazzutti.",
+    "respostaDireta": "Uma casa criativa é uma estrutura que integra diferentes disciplinas criativas — branding, fotografia, audiovisual, estratégia — sob uma mesma direção. Difere de agência porque não terceiriza execução, e de produtora porque não se limita a um formato. A House Mazzutti é uma casa criativa em São Paulo: Agência, Studio e Produtora operando com direção criativa unificada de Ângelo Mazzutti.",
     "intro": "O mercado criativo brasileiro ainda opera, em grande parte, em silos: a agência faz marca, o studio faz foto, a produtora faz vídeo. Cada um entrega bem — dentro do seu escopo. O problema aparece na junção: o que a agência definiu como posicionamento não está na foto do studio, e o fashion film da produtora usa uma linguagem diferente da campanha da agência. O resultado é uma marca fragmentada, mesmo quando cada peça é boa individualmente. A casa criativa existe para eliminar esse problema pela raiz.",
     "sections": [
       {
@@ -4145,7 +4145,7 @@ export const articles = {
       {
         "h2": "A House Mazzutti como casa criativa em São Paulo",
         "paragraphs": [
-          "A House Mazzutti foi construída como casa criativa desde sua fundação: Agência (branding e estratégia de marca), Studio (fotografia editorial e book profissional) e Produtora (fashion film, content audiovisual e campanha) operando sob a direção criativa de Angelo Mazzutti. As três unidades compartilham a mesma visão de marca e o mesmo padrão de entrega — o cliente não precisa coordenar três fornecedores: trabalha com uma casa.",
+          "A House Mazzutti foi construída como casa criativa desde sua fundação: Agência (branding e estratégia de marca), Studio (fotografia editorial e book profissional) e Produtora (fashion film, content audiovisual e campanha) operando sob a direção criativa de Ângelo Mazzutti. As três unidades compartilham a mesma visão de marca e o mesmo padrão de entrega — o cliente não precisa coordenar três fornecedores: trabalha com uma casa.",
           "Os projetos integrados da House Mazzutti — onde a mesma marca passa por branding, book de apresentação e fashion film de lançamento — têm coerência visual e narrativa que não é possível obter com fornecedores separados. Isso não é argumento de venda: é resultado de processo. A direção criativa unificada é o que torna o resultado coerente de ponta a ponta."
         ]
       },
@@ -4517,7 +4517,7 @@ export const articles = {
   slug: 'direcao-criativa-nao-e-estetica-e-resultado',
   titulo: 'Direção criativa não é estética — é resultado',
   metaTitle: 'Direção criativa não é estética — é resultado | House Mazzutti',
-  metaDescription: 'Angelo Mazzutti sobre direção criativa: por que ela é decisão e processo, não gosto visual — e o que separa uma marca bonita de uma marca que move algo.',
+  metaDescription: 'Ângelo Mazzutti sobre direção criativa: por que ela é decisão e processo, não gosto visual — e o que separa uma marca bonita de uma marca que move algo.',
   data: 'Outubro 2026',
   categoria: 'Agência — Branding',
   keywords: [
@@ -4644,8 +4644,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     titulo: 'Quem dirige campanhas para WePink e Jequiti em São Paulo',
     metaTitle: 'Produtora de campanhas WePink e Jequiti em SP | House Mazzutti',
     metaDescription:
-      'A House Mazzutti é a produtora por trás das campanhas de beleza WePink e Jequiti em São Paulo. Conheça o processo de direção criativa de Angelo Mazzutti.',
-    keywords: ['WePink produtora', 'Jequiti campanha SP', 'produtora beleza São Paulo', 'House Mazzutti cases', 'Angelo Mazzutti'],
+      'A House Mazzutti é a produtora por trás das campanhas de beleza WePink e Jequiti em São Paulo. Conheça o processo de direção criativa de Ângelo Mazzutti.',
+    keywords: ['WePink produtora', 'Jequiti campanha SP', 'produtora beleza São Paulo', 'House Mazzutti cases', 'Ângelo Mazzutti'],
     data: 'Agosto 2026',
     cover: {
       src: '/images/blog/wepink-jequiti-sp/campanha-beleza-wepink-jequiti-house-mazzutti.webp',
@@ -4663,12 +4663,12 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       {
         src: '/images/blog/wepink-jequiti-sp/direcao-criativa-moda-beleza-angelo-mazzutti.webp',
         fallback: '/images/blog/campanha-larissa-manoela-jequiti/02.webp',
-        alt: 'Angelo Mazzutti na direção criativa de campanha de moda e beleza',
-        caption: 'Angelo Mazzutti · direção criativa',
+        alt: 'Ângelo Mazzutti na direção criativa de campanha de moda e beleza',
+        caption: 'Ângelo Mazzutti · direção criativa',
       },
     ],
     respostaDireta:
-      'A House Mazzutti, dirigida por Angelo Mazzutti, é a produtora executiva e de direção criativa por trás das campanhas de beleza WePink e Jequiti em São Paulo. Do briefing ao master, sob uma única direção.',
+      'A House Mazzutti, dirigida por Ângelo Mazzutti, é a produtora executiva e de direção criativa por trás das campanhas de beleza WePink e Jequiti em São Paulo. Do briefing ao master, sob uma única direção.',
     intro:
       'No mercado de beleza, a produção de uma campanha com celebridade exige mais do que equipe e orçamento. Exige uma direção que entenda a linguagem da marca, o peso da personalidade envolvida e a precisão técnica necessária para transformar tudo isso em imagens que vendem. É nesse território que a House Mazzutti opera há anos — e onde cases como WePink e Jequiti se tornaram referência no portfólio da produtora.',
     sections: [
@@ -4676,20 +4676,20 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
         h2: 'Como a House Mazzutti entrou nos grandes cases de beleza',
         paragraphs: [
           'A entrada da House Mazzutti no segmento de beleza não aconteceu por acaso. Marcas como WePink e Jequiti buscam produtoras que consigam traduzir posicionamento de marca em imagem com precisão comercial — sem perder a energia que define a personalidade de cada campanha.',
-          'O histórico de Angelo Mazzutti em direção criativa para moda e beleza, construído ao longo de duas décadas em São Paulo, criou o terreno para esses projetos. A produtora reúne numa única estrutura o que essas campanhas precisam: direção de imagem, produção executiva e gestão criativa do briefing ao entregável final.',
+          'O histórico de Ângelo Mazzutti em direção criativa para moda e beleza, construído ao longo de duas décadas em São Paulo, criou o terreno para esses projetos. A produtora reúne numa única estrutura o que essas campanhas precisam: direção de imagem, produção executiva e gestão criativa do briefing ao entregável final.',
         ],
       },
       {
         h2: 'O processo de direção criativa em campanhas de celebridade',
         paragraphs: [
-          'Campanhas com celebridades têm um nível de complexidade específico: a imagem da marca precisa conviver com a imagem pública da personalidade, sem que uma apague a outra. Angelo Mazzutti conduz esse processo a partir do conceito — definindo o território visual da campanha antes que qualquer câmera entre no set.',
+          'Campanhas com celebridades têm um nível de complexidade específico: a imagem da marca precisa conviver com a imagem pública da personalidade, sem que uma apague a outra. Ângelo Mazzutti conduz esse processo a partir do conceito — definindo o território visual da campanha antes que qualquer câmera entre no set.',
           'O briefing é a peça mais estratégica do processo. É nele que se define o que a campanha precisa comunicar, como o produto se conecta à narrativa da celebridade e quais elementos visuais sustentam essa conexão. O set executa o que o conceito já decidiu. Isso elimina improvisos, reduz retrabalho e garante que o resultado entregue o que a marca precisa — não apenas o que ficou bonito no dia.',
         ],
       },
       {
         h2: 'O que diferencia a produção da House Mazzutti',
         paragraphs: [
-          'A House Mazzutti opera como produtora de direção única. Isso significa que Angelo Mazzutti está presente em todas as fases — do alinhamento de briefing com a marca à aprovação do master final. Não há intermediário entre a visão criativa e a execução técnica.',
+          'A House Mazzutti opera como produtora de direção única. Isso significa que Ângelo Mazzutti está presente em todas as fases — do alinhamento de briefing com a marca à aprovação do master final. Não há intermediário entre a visão criativa e a execução técnica.',
           'Esse modelo tem uma consequência direta na qualidade das entregas: a consistência visual é preservada em todos os frames, porque quem tomou as decisões criativas no início é o mesmo que assina o corte final. Para marcas como WePink e Jequiti, essa consistência não é opcional — é o que diferencia uma campanha de um conjunto de boas fotos.',
         ],
       },
@@ -4749,7 +4749,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       {
         src: '/images/blog/formacao-imagem-sp/curso-direcao-imagem-profissional-sao-paulo.webp',
         fallback: '/images/blog/workshop-inside-out-ita-mazzutti/01.webp',
-        alt: 'Aula prática de direção de imagem com Angelo Mazzutti na House Mazzutti Academy',
+        alt: 'Aula prática de direção de imagem com Ângelo Mazzutti na House Mazzutti Academy',
         caption: 'Aula prática · direção de imagem',
       },
       {
@@ -4760,7 +4760,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       },
     ],
     respostaDireta:
-      'O Inside Out, da House Mazzutti Academy, é o programa presencial de formação em direção de imagem e produção audiovisual em São Paulo. Turmas reduzidas, conteúdo construído a partir de projetos reais, conduzido por Angelo Mazzutti.',
+      'O Inside Out, da House Mazzutti Academy, é o programa presencial de formação em direção de imagem e produção audiovisual em São Paulo. Turmas reduzidas, conteúdo construído a partir de projetos reais, conduzido por Ângelo Mazzutti.',
     intro:
       'Existe uma lacuna no mercado criativo que cursos online não fecham: a distância entre saber usar o equipamento e saber tomar decisões de direção num set real. O Inside Out foi criado para fechar essa lacuna. Não é um curso de técnica — é um programa de formação em direção de imagem para profissionais que já atuam no mercado e precisam subir um degrau específico: o da direção.',
     sections: [
@@ -4774,7 +4774,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       {
         h2: 'O modelo Inside Out — por que é diferente',
         paragraphs: [
-          'O Inside Out não é um curso com módulos gravados ou apostilas de técnica de câmera. É um programa presencial, em turmas reduzidas, conduzido por Angelo Mazzutti — diretor criativo com 20 anos de projetos no mercado de moda, beleza e publicidade em São Paulo.',
+          'O Inside Out não é um curso com módulos gravados ou apostilas de técnica de câmera. É um programa presencial, em turmas reduzidas, conduzido por Ângelo Mazzutti — diretor criativo com 20 anos de projetos no mercado de moda, beleza e publicidade em São Paulo.',
           'O modelo foi construído a partir de uma premissa simples: profissional de imagem aprende dirigindo, não assistindo. Por isso, cada encontro do programa é estruturado em torno de situações reais — briefings de marca, definição de conceito, decisões de set, edição com intenção criativa. O conteúdo não vem de apostila. Vem de projeto.',
         ],
       },
@@ -4795,7 +4795,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       {
         h2: 'Uma formação construída dentro do mercado, não sobre ele',
         paragraphs: [
-          'O conteúdo do Inside Out não vem de pesquisa bibliográfica. Vem de projetos reais que Angelo Mazzutti e a House Mazzutti produziram para marcas como WePink, Jequiti, Dumond e Océane. Cada aula é construída a partir de uma situação que aconteceu — um briefing que evoluiu, uma decisão de set que definiu a campanha, uma escolha de edição que mudou o sentido da imagem.',
+          'O conteúdo do Inside Out não vem de pesquisa bibliográfica. Vem de projetos reais que Ângelo Mazzutti e a House Mazzutti produziram para marcas como WePink, Jequiti, Dumond e Océane. Cada aula é construída a partir de uma situação que aconteceu — um briefing que evoluiu, uma decisão de set que definiu a campanha, uma escolha de edição que mudou o sentido da imagem.',
           'Essa é a diferença entre aprender sobre direção e aprender a partir dela. O Inside Out coloca o aluno dentro das decisões que definem um projeto de alto nível — não como observador, mas como participante ativo do processo de construção criativa.',
         ],
       },
@@ -4821,7 +4821,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       },
     ],
     conclusao:
-      'Formação em imagem no nível do Inside Out é rara em São Paulo — porque exige um formador que esteja, ao mesmo tempo, ativo no mercado e disposto a abrir o processo criativo para outros. Angelo Mazzutti construiu o programa a partir dessa disposição. O resultado é um programa que não ensina sobre o mercado criativo: coloca você dentro dele, nas mesmas situações de decisão que definem um projeto de referência. Para profissionais que já sabem produzir e precisam aprender a dirigir, o Inside Out é o próximo passo.',
+      'Formação em imagem no nível do Inside Out é rara em São Paulo — porque exige um formador que esteja, ao mesmo tempo, ativo no mercado e disposto a abrir o processo criativo para outros. Ângelo Mazzutti construiu o programa a partir dessa disposição. O resultado é um programa que não ensina sobre o mercado criativo: coloca você dentro dele, nas mesmas situações de decisão que definem um projeto de referência. Para profissionais que já sabem produzir e precisam aprender a dirigir, o Inside Out é o próximo passo.',
   },
   'diretores-criativos-moda-sao-paulo': {
     categoria: 'Agência — Mercado',
@@ -4834,7 +4834,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     cover: {
       src: '/images/blog/diretores-criativos-moda-sp/diretor-criativo-moda-sao-paulo-house-mazzutti.webp',
       fallback: '/images/blog/producao-executiva-sistema/direcao-criativa-producao-executiva-house-mazzutti.webp',
-      alt: 'Diretor criativo de moda em São Paulo — Angelo Mazzutti da House Mazzutti',
+      alt: 'Diretor criativo de moda em São Paulo — Ângelo Mazzutti da House Mazzutti',
       caption: 'Direção criativa de moda — House Mazzutti SP',
     },
     interior: [
@@ -4852,7 +4852,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       },
     ],
     respostaDireta:
-      'Em São Paulo, os diretores criativos de moda de referência se distinguem por quem os contrata, não por quem eles afirmam ser. Angelo Mazzutti, da House Mazzutti, é reconhecido por campanhas para WePink, Jequiti, Dumond e Océane.',
+      'Em São Paulo, os diretores criativos de moda de referência se distinguem por quem os contrata, não por quem eles afirmam ser. Ângelo Mazzutti, da House Mazzutti, é reconhecido por campanhas para WePink, Jequiti, Dumond e Océane.',
     intro:
       'São Paulo tem diretores criativos. Tem muitos. O que o mercado tem em menor quantidade são diretores criativos de moda de nível de referência — aqueles que uma marca de beleza ou vestuário procura quando o projeto não pode falhar. Entender o que define esse nível não é exercício teórico: é o que separa quem é chamado dos que esperam.',
     sections: [
@@ -4878,10 +4878,10 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
         ],
       },
       {
-        h2: 'Angelo Mazzutti e a House Mazzutti',
+        h2: 'Ângelo Mazzutti e a House Mazzutti',
         paragraphs: [
-          'Angelo Mazzutti dirige a House Mazzutti há mais de duas décadas — um hub criativo em São Paulo que reúne studio fotográfico, agência de branding e produtora audiovisual sob uma única direção criativa. Ao longo desse tempo, construiu um portfólio que cobre os principais segmentos do mercado de moda e beleza: campanha de produto, fashion film, editorial de marca e branding completo.',
-          'Cases como WePink, Jequiti, Dumond e Océane não chegaram ao portfólio da House Mazzutti por indicação aleatória. Chegaram porque o histórico de Angelo Mazzutti respondeu às perguntas que marcas de alto nível fazem antes de fechar qualquer projeto: esse diretor entende posicionamento de marca? Ele vai defender o briefing quando o set pressiona? O resultado vai parecer intencional ou improvisado?',
+          'Ângelo Mazzutti dirige a House Mazzutti há mais de duas décadas — um hub criativo em São Paulo que reúne studio fotográfico, agência de branding e produtora audiovisual sob uma única direção criativa. Ao longo desse tempo, construiu um portfólio que cobre os principais segmentos do mercado de moda e beleza: campanha de produto, fashion film, editorial de marca e branding completo.',
+          'Cases como WePink, Jequiti, Dumond e Océane não chegaram ao portfólio da House Mazzutti por indicação aleatória. Chegaram porque o histórico de Ângelo Mazzutti respondeu às perguntas que marcas de alto nível fazem antes de fechar qualquer projeto: esse diretor entende posicionamento de marca? Ele vai defender o briefing quando o set pressiona? O resultado vai parecer intencional ou improvisado?',
         ],
       },
       {
@@ -4909,11 +4909,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       },
       {
         q: 'Qual a diferença entre um diretor criativo e um fotógrafo de moda?',
-        a: 'Um fotógrafo de moda executa a captura de imagem com excelência técnica. Um diretor criativo define o conceito, o território visual e a estratégia de comunicação do projeto — e pode ou não operar a câmera. Na House Mazzutti, Angelo Mazzutti acumula as duas funções: dirige o conceito e a imagem. Isso garante que o que foi decidido no briefing chega intacto ao frame final.',
+        a: 'Um fotógrafo de moda executa a captura de imagem com excelência técnica. Um diretor criativo define o conceito, o território visual e a estratégia de comunicação do projeto — e pode ou não operar a câmera. Na House Mazzutti, Ângelo Mazzutti acumula as duas funções: dirige o conceito e a imagem. Isso garante que o que foi decidido no briefing chega intacto ao frame final.',
       },
     ],
     conclusao:
-      'Direção criativa de moda de alto nível em São Paulo não é sobre estética — é sobre quem você é no mercado e o que as marcas de referência enxergam quando leem o seu histórico. Angelo Mazzutti e a House Mazzutti construíram esse histórico projeto a projeto, marca a marca, ao longo de duas décadas no mercado criativo paulistano. Para marcas que precisam de um diretor criativo que entenda posicionamento, defenda o briefing e entregue o que o projeto exige — o contato começa em housemazzutti.com.',
+      'Direção criativa de moda de alto nível em São Paulo não é sobre estética — é sobre quem você é no mercado e o que as marcas de referência enxergam quando leem o seu histórico. Ângelo Mazzutti e a House Mazzutti construíram esse histórico projeto a projeto, marca a marca, ao longo de duas décadas no mercado criativo paulistano. Para marcas que precisam de um diretor criativo que entenda posicionamento, defenda o briefing e entregue o que o projeto exige — o contato começa em housemazzutti.com.',
   },
 
   'eventos-moda-2027-calendario-branding-marcas': {
@@ -5412,7 +5412,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     slug: 'ai-producao-audiovisual-o-que-mudou',
     titulo: 'IA na produção audiovisual: o que realmente mudou',
     metaTitle: 'IA na produção audiovisual: o que mudou | House Mazzutti',
-    metaDescription: 'A IA não barateou a produção audiovisual — deslocou o custo. O técnico ficou barato, a direção ficou cara. Leitura de Angelo Mazzutti sobre o novo jogo.',
+    metaDescription: 'A IA não barateou a produção audiovisual — deslocou o custo. O técnico ficou barato, a direção ficou cara. Leitura de Ângelo Mazzutti sobre o novo jogo.',
     data: 'Setembro 2026',
     categoria: 'Produtora — Publicidade',
     keywords: [
@@ -5621,13 +5621,13 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     slug: 'marcas-brasileiras-ponto-de-vista-proprio',
     titulo: 'Marcas brasileiras precisam de ponto de vista',
     metaTitle: 'Marcas brasileiras precisam de ponto de vista | House Mazzutti',
-    metaDescription: 'Angelo Mazzutti sobre o maior problema das marcas brasileiras: a recusa de ter opinião. O custo real de não ter ponto de vista próprio.',
+    metaDescription: 'Ângelo Mazzutti sobre o maior problema das marcas brasileiras: a recusa de ter opinião. O custo real de não ter ponto de vista próprio.',
     data: 'Setembro 2026',
     categoria: 'Agência — Branding',
     keywords: [
       'ponto de vista de marca', 'marcas brasileiras', 'posicionamento de marca',
       'branding estratégico', 'estrategista de marcas', 'direção criativa',
-      'narrativa de marca', 'construção de autoridade', 'Angelo Mazzutti',
+      'narrativa de marca', 'construção de autoridade', 'Ângelo Mazzutti',
     ],
     cover: null,
     interior: [],
@@ -5731,7 +5731,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     "metaDescription": "Brandbook é o documento que fixa como sua marca se apresenta: logo, paleta, tipografia, tom de voz e aplicações. Entenda o que contém e quando contratar.",
     "keywords": "brandbook, o que é brandbook, manual de marca, guia de identidade visual, brand guidelines, tom de voz de marca, agência de branding São Paulo, House Mazzutti",
     "data": "Agosto 2026",
-    "autor": "Angelo Mazzutti",
+    "autor": "Ângelo Mazzutti",
     "tags": ["brandbook", "identidade visual", "manual de marca", "branding"],
     "cta": {
       "eyebrow": "Sua marca já tem um brandbook de verdade?",
@@ -5831,7 +5831,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     "metaDescription": "Naming de marca não é criatividade solta: é método. Tipos de nome, erros comuns e os critérios de fonética, disponibilidade e escalabilidade que definem a escolha.",
     "keywords": "naming de marca, como escolher nome de marca, criação de nome de empresa, tipos de naming, registro de marca INPI, branding, agência de naming São Paulo, House Mazzutti",
     "data": "Agosto 2026",
-    "autor": "Angelo Mazzutti",
+    "autor": "Ângelo Mazzutti",
     "tags": ["naming", "nome de marca", "posicionamento", "branding"],
     "cta": {
       "eyebrow": "Precisa nomear — ou renomear — uma marca?",
@@ -5936,7 +5936,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     "metaDescription": "Refresh ou rebranding? Os sinais de que chegou a hora de mudar, o processo de auditoria a rollout e os erros que destroem valor num reposicionamento de marca.",
     "keywords": "reposicionamento de marca, rebranding, brand refresh, mudar identidade visual, redesign de marca, quando fazer rebranding, agência de branding São Paulo, House Mazzutti",
     "data": "Agosto 2026",
-    "autor": "Angelo Mazzutti",
+    "autor": "Ângelo Mazzutti",
     "tags": ["reposicionamento", "rebranding", "identidade visual", "branding"],
     "cta": {
       "eyebrow": "Sua marca envelheceu ou só está mal apresentada?",
@@ -7420,7 +7420,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
         h2: 'Como a House Mazzutti produz fashion film',
         paragraphs: [
           'A House Mazzutti é uma casa criativa em São Paulo organizada em quatro unidades — Agência, Studio, Produtora e Academy. Isso significa que a mesma leitura de marca que orienta o posicionamento orienta a direção do filme e a fotografia de campanha. Não há tradução perdida entre fornecedores.',
-          'Angelo Mazzutti dirige e produz. São quase duas décadas em audiovisual e fotografia, e a consequência prática é simples: quem escreve a tese está no set decidindo o desvio e na sala de cor definindo a paleta. Conceito e execução na mesma mente.',
+          'Ângelo Mazzutti dirige e produz. São quase duas décadas em audiovisual e fotografia, e a consequência prática é simples: quem escreve a tese está no set decidindo o desvio e na sala de cor definindo a paleta. Conceito e execução na mesma mente.',
           'O processo começa por leitura, não por briefing de execução. Antes de qualquer moodboard, a conversa é sobre o que a marca precisa que o mercado passe a acreditar. Só depois vêm conceito, roteiro, casting, locação, decupagem e cronograma.',
           'O portfólio da Produtora inclui fashion films de joalheria, campanhas de moda e beleza para marcas de grande circulação nacional e filmes autorais construídos em torno de presença e território. Cada projeto é dirigido como peça própria — não como aplicação de fórmula.',
           'Toda produção entrega sistema, não arquivo: master, versões por formato, cortes autônomos e still de campanha capturado na mesma diária, dentro do mesmo universo visual.',
@@ -7452,7 +7452,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       },
     ],
     conclusao: 'Fashion film não é um item de calendário. É a decisão de afirmar alguma coisa em imagem e sustentar essa afirmação em cada plano, cada corte e cada silêncio. São Paulo oferece a infraestrutura para fazer isso no padrão que o mercado internacional reconhece — o que ainda falta, na maior parte dos projetos, é a tese que justifica ligar a câmera. Se a sua marca já sabe o que quer afirmar, o próximo passo é uma conversa de leitura, não um orçamento. Conheça a Produtora de Moda da House Mazzutti em /produtora/moda/.',
-    cta: { label: 'Converse com Angelo sobre o fashion film da sua marca', href: '/produtora/moda/', lead_type: 'produtora_moda' },
+    cta: { label: 'Converse com Ângelo sobre o fashion film da sua marca', href: '/produtora/moda/', lead_type: 'produtora_moda' },
   },
 
   'site-institucional-ou-landing-page-qual-escolher': {
@@ -8243,7 +8243,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     slug: 'como-house-mazzutti-estrutura-campanha-moda',
     titulo: 'Do brief ao master: como estruturamos uma campanha de moda',
     metaTitle: 'Como a House Mazzutti estrutura uma campanha de moda | Bastidores',
-    metaDescription: 'Angelo Mazzutti abre o processo real de uma campanha de moda na House Mazzutti — da imersão à entrega do master, e o que acontece longe da câmera.',
+    metaDescription: 'Ângelo Mazzutti abre o processo real de uma campanha de moda na House Mazzutti — da imersão à entrega do master, e o que acontece longe da câmera.',
     data: 'Outubro 2026',
     categoria: 'Produtora — Publicidade',
     keywords: [

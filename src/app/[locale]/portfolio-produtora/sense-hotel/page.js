@@ -118,7 +118,7 @@ export default function SenseHotelPage() {
                                     {`Campanha institucional em que o lugar aparece como atmosfera — relação entre cenário, presença e luz natural como eixo visual. Set em locação com ritmo profissional. Banco institucional denso para comunicação digital, materiais corporativos e mídia editorial.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa e Produção Executiva: Angelo Mazzutti · Fotografia: Ita Mazzutti · Vídeo: Vitor Terra · Beauty: Everson Rocha · Modelo: Nakamura`}
+                                    {`Direção Criativa e Produção Executiva: Ângelo Mazzutti · Fotografia: Ita Mazzutti · Vídeo: Vitor Terra · Beauty: Everson Rocha · Modelo: Nakamura`}
                                 </p>
                             </div>
                             </div>

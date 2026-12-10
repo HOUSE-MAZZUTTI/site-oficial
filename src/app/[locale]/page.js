@@ -164,7 +164,7 @@ export default function Home() {
             author: "JULIANO R. — FOUNDER & CEO",
         },
         {
-            text: "O Angelo não dirige uma imagem, dirige uma percepção. Foi a primeira vez que senti minha marca sendo cuidada de verdade.",
+            text: "O Ângelo não dirige uma imagem, dirige uma percepção. Foi a primeira vez que senti minha marca sendo cuidada de verdade.",
             author: "MARINA S. — DIRETORA DE ARTE",
         },
         {
@@ -445,7 +445,7 @@ export default function Home() {
                                 <p className="italic text-neutral-400">{t('about.origem_quote')}</p>
                             </div>
                             <div className="pt-6">
-                                <div className="text-h3 text-white/90">Angelo Mazzutti</div>
+                                <div className="text-h3 text-white/90">Ângelo Mazzutti</div>
                                 <div className="text-caption text-neutral-500 mt-2">{t('about.origem_role')}</div>
                             </div>
                         </div>

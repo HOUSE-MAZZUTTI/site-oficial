@@ -282,7 +282,7 @@ footer{padding:28px 0;border-top:1px solid var(--line)}
         </div>
         <div class="meta-row">
           <span class="meta-label">Direção</span>
-          <span class="meta-value">Angelo Mazzutti</span>
+          <span class="meta-value">Ângelo Mazzutti</span>
         </div>
       </div>
     </div>
@@ -353,7 +353,7 @@ footer{padding:28px 0;border-top:1px solid var(--line)}
       <div class="set-card">
         <span class="set-card-label">Direção</span>
         <h3>Curadoria e direção House</h3>
-        <p>Angelo Mazzutti dirige os dois sets ao vivo. A produção é da House Mazzutti — a mesma equipe por trás de campanhas para marcas nacionais e internacionais de moda, beauty e lifestyle.</p>
+        <p>Ângelo Mazzutti dirige os dois sets ao vivo. A produção é da House Mazzutti — a mesma equipe por trás de campanhas para marcas nacionais e internacionais de moda, beauty e lifestyle.</p>
       </div>
     </div>
   </section>
@@ -495,11 +495,11 @@ footer{padding:28px 0;border-top:1px solid var(--line)}
       <div class="section-head">
         <div>
           <span class="section-label" style="color:var(--accent)">Direção</span>
-          <h2 class="h2 angelo-h2">Angelo<br/>Mazzutti</h2>
+          <h2 class="h2 angelo-h2">Ângelo<br/>Mazzutti</h2>
         </div>
         <div>
           <p class="angelo-role">Diretor Criativo · Fundador<br/>House Mazzutti & HMZT Produtora</p>
-          <p class="angelo-bio">Dez anos produzindo campanhas reais para marcas de moda, beleza e lifestyle. Angelo dirige os dois sets ao vivo no Inside Out — a marca entra na produção de quem já entregou o que as marcas pagam para ter.</p>
+          <p class="angelo-bio">Dez anos produzindo campanhas reais para marcas de moda, beleza e lifestyle. Ângelo dirige os dois sets ao vivo no Inside Out — a marca entra na produção de quem já entregou o que as marcas pagam para ter.</p>
           <div class="angelo-stats">
             <div class="angelo-stat">
               <span class="angelo-stat-v">10</span>
@@ -518,7 +518,7 @@ footer{padding:28px 0;border-top:1px solid var(--line)}
       </div>
       <img src="/images/academy/inside-out-logo-white.png" alt="Inside Out Workshop" class="angelo-logo"/>
       <div class="angelo-foto-wrap">
-        <img src="/images/academy/crew/angelo-mazzutti-crew.webp" alt="Angelo Mazzutti · Diretor Criativo · House Mazzutti" loading="lazy"/>
+        <img src="/images/academy/crew/angelo-mazzutti-crew.webp" alt="Ângelo Mazzutti · Diretor Criativo · House Mazzutti" loading="lazy"/>
         <div class="angelo-foto-label"><span>ANGELO MAZZUTTI</span></div>
       </div>
     </section>

@@ -9,7 +9,7 @@ export async function generateMetadata({params}) {
     locale,
     title: 'Tour Marca Pessoal em Canoinhas, SC — House Mazzutti',
     description:
-      'Tour Marca Pessoal da House Mazzutti em Canoinhas (SC): ensaio fotográfico e direção de imagem com Angelo Mazzutti, publicitário, diretor criativo e fotógrafo.',
+      'Tour Marca Pessoal da House Mazzutti em Canoinhas (SC): ensaio fotográfico e direção de imagem com Ângelo Mazzutti, publicitário, diretor criativo e fotógrafo.',
   })
 }
 

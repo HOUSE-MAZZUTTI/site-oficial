@@ -190,10 +190,10 @@ export function GET() {
           <span class="mono">Módulos 01 a 04</span>
         </div>
         <div class="io-word">Inside</div>
-        <p class="io-desc">A arquitetura da criação. O DNA da marca com Angelo Mazzutti, o mapa do conteúdo infinito, o storytelling que vende e a ideação com inteligência artificial. Onde a ideia ganha estrutura antes de ganhar imagem.</p>
+        <p class="io-desc">A arquitetura da criação. O DNA da marca com Ângelo Mazzutti, o mapa do conteúdo infinito, o storytelling que vende e a ideação com inteligência artificial. Onde a ideia ganha estrutura antes de ganhar imagem.</p>
         <ul class="modulos">
           <li><span class="mn">09:00</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Welcome</b>Coffee & networking dirigido</span></li>
-          <li><span class="mn">09:30</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Módulo 01</b>O DNA da Marca — com Angelo Mazzutti</span></li>
+          <li><span class="mn">09:30</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Módulo 01</b>O DNA da Marca — com Ângelo Mazzutti</span></li>
           <li><span class="mn">11:00</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Módulo 02</b>O Mapa do Conteúdo Infinito</span></li>
           <li><span class="mn">14:00</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Módulo 03</b>Storytelling que Vende</span></li>
           <li><span class="mn">16:00</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Módulo 04</b>Ideação com Inteligência Artificial</span></li>
@@ -206,12 +206,12 @@ export function GET() {
           <span class="mono" style="color:#6b6862">Módulos 05 a 08 + shooting</span>
         </div>
         <div class="io-word">Out</div>
-        <p class="io-desc">A maestria da execução. Destravar a câmera, o arsenal da produção rápida e a pós-produção com IA. Fecha com o Hot Seat de Angelo, a campanha entregue ao vivo e a cerimônia de encerramento.</p>
+        <p class="io-desc">A maestria da execução. Destravar a câmera, o arsenal da produção rápida e a pós-produção com IA. Fecha com o Hot Seat de Ângelo, a campanha entregue ao vivo e a cerimônia de encerramento.</p>
         <ul class="modulos" style="--line-d2:rgba(10,10,10,.08)">
           <li style="border-top-color:var(--line-2)"><span class="mn" style="color:var(--accent)">09:00</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Módulo 05</b>Destravando a Câmera</span></li>
           <li style="border-top-color:var(--line-2)"><span class="mn" style="color:var(--accent)">10:30</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Módulo 06</b>O Arsenal da Produção Rápida</span></li>
           <li style="border-top-color:var(--line-2)"><span class="mn" style="color:var(--accent)">14:00</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Módulo 07</b>A Mágica da Pós-Produção com IA</span></li>
-          <li style="border-top-color:var(--line-2)"><span class="mn" style="color:var(--accent)">16:00</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Módulo 08</b>Hot Seat com Angelo Mazzutti</span></li>
+          <li style="border-top-color:var(--line-2)"><span class="mn" style="color:var(--accent)">16:00</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Módulo 08</b>Hot Seat com Ângelo Mazzutti</span></li>
           <li style="border-top-color:var(--line-2)"><span class="mn" style="color:var(--accent)">17:00</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Shooting</b>Campanha final ao vivo</span></li>
           <li style="border-top-color:var(--line-2)"><span class="mn" style="color:var(--accent)">17:30</span><span class="mt"><b style="font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;display:block;color:var(--accent);margin-bottom:2px">Cerimônia</b>Encerramento & premiação</span></li>
         </ul>
@@ -382,7 +382,7 @@ export function GET() {
         </div>
       </div>
       <div class="tcard" data-reveal data-reveal-d="1">
-        <p class="tquote">Dois dias densos, sem enrolação. O Hot Seat com o Angelo sozinho já justificaria a inscrição.</p>
+        <p class="tquote">Dois dias densos, sem enrolação. O Hot Seat com o Ângelo sozinho já justificaria a inscrição.</p>
         <div class="tmeta">
           <div class="av"><image-slot id="t5" shape="circle" placeholder=" "></image-slot></div>
           <div>

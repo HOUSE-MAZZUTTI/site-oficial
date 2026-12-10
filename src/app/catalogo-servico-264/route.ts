@@ -600,7 +600,7 @@ const HTML = `<!DOCTYPE html>
         <div class="ebook-info">
           <p class="ebook-cat">Ebook · Academy</p>
           <h3 class="ebook-name">Marketing para Modelos · Vol. 01</h3>
-          <p class="ebook-desc">Da passarela física ao império digital. O guia honesto de quem quer ser modelo no Brasil de hoje — por Angelo Mazzutti. 281 páginas · 12 capítulos.</p>
+          <p class="ebook-desc">Da passarela física ao império digital. O guia honesto de quem quer ser modelo no Brasil de hoje — por Ângelo Mazzutti. 281 páginas · 12 capítulos.</p>
           <p class="ebook-price">R$ 27,90</p>
           <span class="ebook-cta">Adquirir →</span>
         </div>

@@ -202,7 +202,7 @@ export default async function ProductEditPage({
                 <option value="agencia">Agência</option>
                 <option value="produtora">Produtora</option>
                 <option value="comunidade">Comunidade</option>
-                <option value="angelo">Angelo</option>
+                <option value="angelo">Ângelo</option>
               </select>
             </label>
           </div>

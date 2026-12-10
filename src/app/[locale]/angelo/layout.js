@@ -7,6 +7,7 @@ const personSchema = {
   '@type': 'Person',
   '@id': `${brand.url}/pt/angelo/#angelo`,
   name: leadership.angelo.name,
+  alternateName: 'Angelo Mazzutti',
   jobTitle: 'Diretor Criativo',
   description: leadership.angelo.bio,
   worksFor: {'@id': `${brand.url}/#organization`},
@@ -40,7 +41,7 @@ export async function generateMetadata({params}) {
   return pageMetadata({
     path: '/angelo',
     locale,
-    title: 'Angelo Mazzutti — Diretor Criativo e de Imagem | HMZT',
+    title: 'Ângelo Mazzutti — Diretor Criativo e de Imagem | HMZT',
     description:
       '20 anos de audiovisual e direção de imagem para grandes marcas e celebridades. Conheça o diretor por trás da House Mazzutti.',
   })
@@ -49,7 +50,7 @@ export async function generateMetadata({params}) {
 export default function AngeloLayout({children}) {
   const crumbs = breadcrumbSchema([
     {name: 'House Mazzutti', url: `${brand.url}/pt/`},
-    {name: 'Angelo Mazzutti', url: `${brand.url}/pt/angelo/`},
+    {name: 'Ângelo Mazzutti', url: `${brand.url}/pt/angelo/`},
   ])
   return (
     <>

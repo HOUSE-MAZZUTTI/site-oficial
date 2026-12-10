@@ -39,7 +39,7 @@ const BOOKS = [
     vol: 'Vol. 01',
     year: '2026',
     title: 'Marketing para Modelos',
-    subtitle: 'Da passarela física ao império digital. O guia honesto de quem quer ser modelo no Brasil de hoje — por Angelo Mazzutti.',
+    subtitle: 'Da passarela física ao império digital. O guia honesto de quem quer ser modelo no Brasil de hoje — por Ângelo Mazzutti.',
     pages: '94',
     chapters: '12',
     format: 'Ebook',
@@ -138,7 +138,7 @@ function priceToNumber(label) {
 }
 
 function buildAcademyJsonLd() {
-  const author = { '@type': 'Person', name: 'Angelo Mazzutti' }
+  const author = { '@type': 'Person', name: 'Ângelo Mazzutti' }
   const provider = {
     '@type': 'Organization',
     name: 'House Mazzutti',
@@ -376,7 +376,7 @@ export default function AcademyHomePage() {
               Conhecimento que transforma como você opera.
             </h2>
             <p className="text-body text-white/60 mb-12 measure-editorial">
-              Cursos práticos, workshops gravados e livros por Angelo Mazzutti.
+              Cursos práticos, workshops gravados e livros por Ângelo Mazzutti.
             </p>
             <a
               href="#livros"

@@ -27,7 +27,7 @@ export interface Brand {
 export interface Timeline {
   /** Fundação da operação atual (CNPJ). NUNCA misturar com a trajetória do fundador. */
   foundedYear: number
-  /** Trajetória do Angelo, comunicada SEMPRE à parte. */
+  /** Trajetória do Ângelo, comunicada SEMPRE à parte. */
   founderExperience: string
   /** Frase oficial de tempo de mercado. */
   officialPhrase: string
@@ -169,11 +169,11 @@ export const social = {
 export const activeSocial = Object.values(social).filter((c) => c.status !== 'idle')
 
 // ---------------------------------------------------------------------------
-// 0.8 — Liderança institucional (Angelo + Mateus). Ita: só crédito de prestador.
+// 0.8 — Liderança institucional (Ângelo + Mateus). Ita: só crédito de prestador.
 // ---------------------------------------------------------------------------
 export const leadership = {
   angelo: {
-    name: 'Angelo Mazzutti',
+    name: 'Ângelo Mazzutti',
     role: 'Diretor Criativo',
     // TODO 0.8 — substituir pela bio final (Drive: TEXTOS › HOUSE INSTITUCIONAL).
     bio: 'Diretor criativo da House Mazzutti. 20 anos de ofício em audiovisual e direção de imagem, traduzindo estratégia de marca em direção criativa autoral.',
@@ -188,7 +188,7 @@ export const leadership = {
 
 // ---------------------------------------------------------------------------
 // 0.5 / 0.7 — Clientes e cases (HARD GATE)
-// Só entram nomes marcados por Angelo como "real + permissão". Sem exceção.
+// Só entram nomes marcados por Ângelo como "real + permissão". Sem exceção.
 // ---------------------------------------------------------------------------
 
 /** Marcas aprovadas para citar como case/logo. TODO 0.5 — confirmar lista final. */

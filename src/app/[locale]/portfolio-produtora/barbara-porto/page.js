@@ -175,7 +175,7 @@ export default function BarbaraPortoPage() {
                                     {`Campanha editorial com peças tratadas como objetos de desejo, não como inventário. Elenco, beauty, fashion film e estilo em uma só linha narrativa. Circulação dupla — comercial e editorial — para mídia, ponto de venda e canal próprio sob a mesma assinatura.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Produção Executiva: Angelo Mazzutti & Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Nathan · Modelos: Barbara Porto & Talita Dalbó`}
+                                    {`Produção Executiva: Ângelo Mazzutti & Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Nathan · Modelos: Barbara Porto & Talita Dalbó`}
                                 </p>
                             </div>
                             </div>

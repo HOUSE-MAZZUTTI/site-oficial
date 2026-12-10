@@ -139,7 +139,7 @@ export default async function SobrePage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-neutral-200">
               <div className="bg-white p-10 md:p-12">
-                <div className="text-h3 text-black">Angelo Mazzutti</div>
+                <div className="text-h3 text-black">Ângelo Mazzutti</div>
                 <div className="text-caption text-neutral-500 mt-2 mb-6">{t('origem_role')}</div>
                 <p className="text-body text-neutral-600">
                   {t('origem_p1')}

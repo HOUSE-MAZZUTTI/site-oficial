@@ -160,7 +160,7 @@ export default function CynthiaAndradePage() {
                                     {`Ensaio Business em leitura adulta e contemporânea da presença feminina nos negócios — força, postura, sem teatralidade. Beauty, vídeo e set em uma só linha. Material institucional para LinkedIn, site e materiais corporativos.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa: Angelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Eliseu Almeida`}
+                                    {`Direção Criativa: Ângelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Eliseu Almeida`}
                                 </p>
                             </div>
                         </div>

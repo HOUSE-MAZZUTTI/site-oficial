@@ -48,7 +48,7 @@ export async function createAcademyProductAction(formData: FormData): Promise<vo
     if (attempt > 10) break
   }
 
-  // Pega um autor default (Angelo). Form do CRM ainda não suporta múltiplos autores.
+  // Pega um autor default (Ângelo). Form do CRM ainda não suporta múltiplos autores.
   const { data: defaultAuthor } = await supabase
     .from('academy_authors')
     .select('id')

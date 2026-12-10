@@ -207,7 +207,7 @@ export default function SimonnyPage() {
                                     {`Ensaio pessoal em leitura editorial contemporânea da própria imagem — presença carismática entregue em set, sem caricatura nem nostalgia. Beauty e vídeo no cuidado que esse tipo de material exige. Banco atual para apresentação pessoal, profissional e institucional.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa: Angelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Eliseu Almeida`}
+                                    {`Direção Criativa: Ângelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Eliseu Almeida`}
                                 </p>
                             </div>
                         </div>

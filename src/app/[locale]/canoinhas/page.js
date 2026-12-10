@@ -234,7 +234,7 @@ export default function TourMarcaPessoalPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-[1px] border border-black/8">
             {[
-              { num: '01', titulo: 'Direção criativa do início ao fim', desc: 'Angelo está presente em cada detalhe — do conceito ao clique. Você não precisa saber posar. Ele te guia.' },
+              { num: '01', titulo: 'Direção criativa do início ao fim', desc: 'Ângelo está presente em cada detalhe — do conceito ao clique. Você não precisa saber posar. Ele te guia.' },
               { num: '02', titulo: 'Produção de beauty', desc: 'Cabelo e maquiagem profissional inclusos em cada dia de produção. Você chega como está — a gente transforma.' },
               { num: '03', titulo: 'Styling e curadoria de looks', desc: 'Looks escolhidos a dedo para cada produção — para contar quem você é sem parecer fantasia.' },
               { num: '04', titulo: 'Set profissional montado para você', desc: 'Iluminação, cenário, equipe técnica. Você chega, a gente já preparou tudo.' },
@@ -314,7 +314,7 @@ export default function TourMarcaPessoalPage() {
             <div className="border border-black/15 p-3 w-full max-w-[260px] md:max-w-[300px]">
               <Image
                 src="/images/angelo/angelo-portrait.webp"
-                alt="Angelo Mazzutti — Diretor Criativo"
+                alt="Ângelo Mazzutti — Diretor Criativo"
                 width={1080}
                 height={1080}
                 sizes="(max-width: 768px) 260px, 300px"
@@ -334,13 +334,13 @@ export default function TourMarcaPessoalPage() {
             </h2>
             <div className="space-y-4 mb-8">
               <p className="font-body text-zinc-600 text-[15px] leading-relaxed max-w-[420px]">
-                Angelo Mazzutti é diretor criativo com mais de uma década construindo imagens que fazem sentido — para marcas, empresas e mulheres que querem ser vistas do jeito certo.
+                Ângelo Mazzutti é diretor criativo com mais de uma década construindo imagens que fazem sentido — para marcas, empresas e mulheres que querem ser vistas do jeito certo.
               </p>
               <p className="font-body text-zinc-400 text-[14px] leading-relaxed max-w-[420px]">
                 No Tour Marca Pessoal, ele dirige cada detalhe da sua produção com um olhar que mistura estratégia e sensibilidade. O resultado não é uma foto bonita. É um retrato verdadeiro — e poderoso — de quem você é.
               </p>
             </div>
-            <p className="font-headline text-zinc-400 text-lg italic">— Angelo Mazzutti</p>
+            <p className="font-headline text-zinc-400 text-lg italic">— Ângelo Mazzutti</p>
           </div>
         </div>
       </section>

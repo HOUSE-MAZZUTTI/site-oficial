@@ -24,7 +24,7 @@ export default function EnsaioLayout({ children }) {
       {
         '@type': 'Question',
         name: 'Como funciona um ensaio fotográfico na House Mazzutti?',
-        acceptedAnswer: { '@type': 'Answer', text: 'Começa com um briefing para entender o conceito e o perfil do cliente. Angelo Mazzutti cria o moodboard, dirige o styling e comanda a sessão no studio ou em locação externa em São Paulo.' }
+        acceptedAnswer: { '@type': 'Answer', text: 'Começa com um briefing para entender o conceito e o perfil do cliente. Ângelo Mazzutti cria o moodboard, dirige o styling e comanda a sessão no studio ou em locação externa em São Paulo.' }
       },
       {
         '@type': 'Question',
@@ -42,7 +42,7 @@ export default function EnsaioLayout({ children }) {
     '@context': 'https://schema.org',
     '@type': 'Service',
     'name': 'Ensaio Fotográfico Pessoal em São Paulo',
-    'description': 'Ensaio fotográfico para executivos, empreendedores e criadores que querem construir autoridade visual. Direção criativa de Angelo Mazzutti em São Paulo.',
+    'description': 'Ensaio fotográfico para executivos, empreendedores e criadores que querem construir autoridade visual. Direção criativa de Ângelo Mazzutti em São Paulo.',
     'provider': {
       '@type': 'LocalBusiness',
       'name': 'House Mazzutti',

@@ -158,7 +158,7 @@ export default function AllettoStillPage() {
                                     {`Campanha em narrativa visual mínima — sem ruído, sem excesso — para que cada quadro entregue o que importa na categoria: textura, luz, autoridade. Banco editorial para lançamento, mídia, ponto de venda e canal próprio sob a mesma assinatura.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa e Fotografia: Angelo Mazzutti · Produção Executiva: Mateus Sacavem`}
+                                    {`Direção Criativa e Fotografia: Ângelo Mazzutti · Produção Executiva: Mateus Sacavem`}
                                 </p>
                             </div>
                             </div>

@@ -281,7 +281,7 @@ body.has-announce{padding-top:40px;}
           <div class="set-tag mono-sm">Set 01</div>
           <div class="set-title">Moda<br>Lookbook</div>
           <ul class="set-credits">
-            <li><span class="sc-role">Diretor Criativo</span><span class="sc-name">Angelo Mazzutti</span></li>
+            <li><span class="sc-role">Diretor Criativo</span><span class="sc-name">Ângelo Mazzutti</span></li>
             <li><span class="sc-role">Equipe completa</span><span class="sc-name">Incluso</span></li>
             <li><span class="sc-role">Locação · Equipamentos</span><span class="sc-name">Studio Plano · SP</span></li>
           </ul>
@@ -299,7 +299,7 @@ body.has-announce{padding-top:40px;}
           <div class="set-tag mono-sm">Set 02</div>
           <div class="set-title">Beauty<br>Still</div>
           <ul class="set-credits">
-            <li><span class="sc-role">Diretor Criativo</span><span class="sc-name">Angelo Mazzutti</span></li>
+            <li><span class="sc-role">Diretor Criativo</span><span class="sc-name">Ângelo Mazzutti</span></li>
             <li><span class="sc-role">Equipe completa</span><span class="sc-name">Incluso</span></li>
             <li><span class="sc-role">Locação · Equipamentos</span><span class="sc-name">Studio Plano · SP</span></li>
           </ul>
@@ -348,10 +348,10 @@ body.has-announce{padding-top:40px;}
         </div>
         <div class="dia-word">Inside</div>
         <div class="callsheet">
-          <div class="cs-row"><span class="cs-tm">Call</span><span class="cs-ds"><b>Alinhamento de briefing</b>1h com Angelo — escopo, conceito e direção visual da campanha</span></div>
+          <div class="cs-row"><span class="cs-tm">Call</span><span class="cs-ds"><b>Alinhamento de briefing</b>1h com Ângelo — escopo, conceito e direção visual da campanha</span></div>
           <div class="cs-row"><span class="cs-tm">Manhã</span><span class="cs-ds"><b>Set 01 · Moda</b>Moodboard, montagem e produção ao vivo — equipe completa, cenografia e modelos</span></div>
           <div class="cs-row"><span class="cs-tm">Tarde</span><span class="cs-ds"><b>Set 02 · Beauty</b>Produção ao vivo — equipe completa, cenografia e modelos</span></div>
-          <div class="cs-row"><span class="cs-tm">—</span><span class="cs-ds"><b>Wrap + debriefing</b>Angelo disponível o dia inteiro</span></div>
+          <div class="cs-row"><span class="cs-tm">—</span><span class="cs-ds"><b>Wrap + debriefing</b>Ângelo disponível o dia inteiro</span></div>
         </div>
       </div>
 
@@ -428,13 +428,13 @@ body.has-announce{padding-top:40px;}
     </div>
     <div class="diretor-grid" data-reveal>
       <div class="diretor-foto">
-        <img src="/images/academy/crew/angelo-mazzutti-crew.webp" alt="Angelo Mazzutti · Diretor Criativo" loading="lazy">
+        <img src="/images/academy/crew/angelo-mazzutti-crew.webp" alt="Ângelo Mazzutti · Diretor Criativo" loading="lazy">
         <div class="diretor-label"><span class="mono">ANGELO MAZZUTTI</span></div>
       </div>
       <div class="diretor-bio" data-reveal data-reveal-d="1">
-        <h2 class="diretor-name">Angelo<br>Mazzutti</h2>
+        <h2 class="diretor-name">Ângelo<br>Mazzutti</h2>
         <p class="diretor-role mono">Diretor Criativo · Fundador<br>House Mazzutti & HMZT Produtora</p>
-        <p class="diretor-text">Dez anos produzindo campanhas reais para marcas de moda, beleza e lifestyle. No Inside Out, Angelo abre o set para você trabalhar do lado de dentro — não como plateia, como creator. Você produz junto. O processo, as decisões, os bastidores que nenhum curso coloca na frente de você.</p>
+        <p class="diretor-text">Dez anos produzindo campanhas reais para marcas de moda, beleza e lifestyle. No Inside Out, Ângelo abre o set para você trabalhar do lado de dentro — não como plateia, como creator. Você produz junto. O processo, as decisões, os bastidores que nenhum curso coloca na frente de você.</p>
         <p class="diretor-text">Você vai produzir ao lado de quem entrega o que as marcas pagam para ter.</p>
         <div class="stats" style="margin-top:clamp(28px,4vw,48px);border-top:1px solid var(--line-d);padding-top:24px">
           <div class="stat"><div class="v" style="color:var(--paper)">10</div><div class="l">Anos de carreira</div></div>
@@ -662,7 +662,7 @@ body.has-announce{padding-top:40px;}
     <div class="faq" data-reveal>
       <details open><summary>Para quem é o Inside Out? <span class="pm">+</span></summary><div class="ans">Para creators, fotógrafos, videomakers, maquiadores, stylists e modelos que querem produzir conteúdo real de campanha para marcas — dentro de um estúdio profissional, com equipe completa, ao lado de quem dirige. Não é para quem quer assistir. É para quem quer produzir. Turma vip · máx 15 creators.</div></details>
       <details><summary>Onde acontece o Dia 01? <span class="pm">+</span></summary><div class="ans">No <strong>Studio Plano</strong>, em São Paulo, no dia <strong>05 de setembro de 2026</strong>. Um estúdio profissional real — não uma sala de aula. O endereço completo é enviado na confirmação da inscrição.</div></details>
-      <details><summary>E o Dia 02? <span class="pm">+</span></summary><div class="ans">Começa online: sala fechada no <strong>Google Meet das 8h às 12h</strong>, exclusiva para a turma — 4 horas de pós-produção intensiva com Angelo Mazzutti. Às 14h, encerramento presencial com almoço e happy hour com a turma em São Paulo.</div></details>
+      <details><summary>E o Dia 02? <span class="pm">+</span></summary><div class="ans">Começa online: sala fechada no <strong>Google Meet das 8h às 12h</strong>, exclusiva para a turma — 4 horas de pós-produção intensiva com Ângelo Mazzutti. Às 14h, encerramento presencial com almoço e happy hour com a turma em São Paulo.</div></details>
       <details><summary>O que trago para o Dia 01? <span class="pm">+</span></summary><div class="ans">Câmera (qualquer câmera — o importante é você saber o que fará com ela), celular, prancheta, notebook e toda a sua criatividade. O estúdio, a equipe, os modelos e o set são por conta do evento.</div></details>
       <details><summary>O que está incluso? <span class="pm">+</span></summary><div class="ans">Material de pré-produção enviado antes do evento, Dia 01 completo no Studio Plano com 2 sets ao vivo, pós-produção intensiva no Dia 02, encerramento presencial com almoço, lista curada de fornecedores e parceiros de SP, e certificação oficial HMZT.</div></details>
       <details><summary>Qual a política de cancelamento? <span class="pm">+</span></summary><div class="ans">Direito de arrependimento em até 7 dias corridos da compra (reembolso integral, Art. 49 CDC). Cancelamento até 15 dias antes do evento: reembolso de 50%. Após esse prazo, sem reembolso. Solicitações por contato@mztgrupo.com.</div></details>

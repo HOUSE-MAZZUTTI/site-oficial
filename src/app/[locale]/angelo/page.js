@@ -16,7 +16,7 @@ export default function AngeloPage() {
     const t = useTranslations("angelo_page");
     const tFooter = useTranslations('footer');
     const [formCta, setFormCta] = useState(null);
-    const openForm = (ctaLocation) => { track('Lead', { lead_type: 'angelo', content_name: `Angelo Form — ${ctaLocation}` }); setFormCta({ ctaLocation }); };
+    const openForm = (ctaLocation) => { track('Lead', { lead_type: 'angelo', content_name: `Ângelo Form — ${ctaLocation}` }); setFormCta({ ctaLocation }); };
     const closeForm = () => setFormCta(null);
     const [currentSlide, setCurrentSlide] = useState(0);
 
@@ -89,7 +89,7 @@ export default function AngeloPage() {
                             {t("hero_body")}
                         </p>
                         <p className="text-caption text-black">
-                            — Angelo Mazzutti
+                            — Ângelo Mazzutti
                         </p>
                     </div>
                     <div className="w-full md:w-1/2 bg-[#ececec] relative overflow-hidden min-h-[500px] md:min-h-[80vh]">
@@ -143,13 +143,13 @@ export default function AngeloPage() {
                                 <p>{t("quem_p1")}</p>
                                 <p>{t("quem_p2")}</p>
                             </div>
-                            <div className="pt-6 text-h3 text-black/80">Angelo Mazzutti</div>
+                            <div className="pt-6 text-h3 text-black/80">Ângelo Mazzutti</div>
                         </div>
                     </div>
                     <div className="hidden md:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-4/5 w-px bg-[#cccccc] z-10"></div>
                     <div className="w-full md:w-1/2 bg-[#ececec] relative overflow-hidden h-full min-h-[500px] md:min-h-[80vh]">
                         <Image
-                            alt="Angelo Mazzutti — Diretor Criativo"
+                            alt="Ângelo Mazzutti — Diretor Criativo"
                             src="/images/angelo/angelo-portrait.webp"
                             fill
                             sizes="(max-width: 768px) 100vw, 50vw"

@@ -147,7 +147,7 @@ export default function CamilaScarpaPage() {
                                     {`Campanha em narrativa adulta dos produtos — peças apresentadas em contexto, não em vitrine. Elenco, beauty, stylist e ambiente em uma só linha. Imagem de marca que reposiciona a percepção sobre a linha.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Produção Executiva: Angelo Mazzutti & Mateus Sacavem · Fotografia: Ita Mazzutti · Cenografia: Renata Tina · Beauty: Hailton Hasse · Modelo: Rayssa Moseli · Stylist: Rapha Mendonça`}
+                                    {`Produção Executiva: Ângelo Mazzutti & Mateus Sacavem · Fotografia: Ita Mazzutti · Cenografia: Renata Tina · Beauty: Hailton Hasse · Modelo: Rayssa Moseli · Stylist: Rapha Mendonça`}
                                 </p>
                             </div>
                             </div>

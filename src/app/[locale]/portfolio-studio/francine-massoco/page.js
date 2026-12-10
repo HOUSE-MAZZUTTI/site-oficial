@@ -161,7 +161,7 @@ export default function FrancineMassocoPage() {
                                     <p className="font-inter text-sm font-medium">2026</p>
                                 </div>
                                 <div className="h-px w-full bg-outline-variant/10"></div>
-                                <div className="info-col-anim flex flex-col"><p className="font-inter text-[9px] uppercase tracking-[0.2em] text-outline-variant mb-1">Direção Criativa</p><p className="font-inter text-sm font-medium">Angelo Mazzutti</p></div>
+                                <div className="info-col-anim flex flex-col"><p className="font-inter text-[9px] uppercase tracking-[0.2em] text-outline-variant mb-1">Direção Criativa</p><p className="font-inter text-sm font-medium">Ângelo Mazzutti</p></div>
                                 <div className="info-col-anim flex flex-col"><p className="font-inter text-[9px] uppercase tracking-[0.2em] text-outline-variant mb-1">Produção Executiva</p><p className="font-inter text-sm font-medium">Mateus Sacavem</p></div>
                                 <div className="info-col-anim flex flex-col"><p className="font-inter text-[9px] uppercase tracking-[0.2em] text-outline-variant mb-1">Fotografia</p><p className="font-inter text-sm font-medium">Ita Mazzutti</p></div>
                                 <div className="info-col-anim flex flex-col"><p className="font-inter text-[9px] uppercase tracking-[0.2em] text-outline-variant mb-1">Vídeo</p><p className="font-inter text-sm font-medium">Lucas Brando</p></div>
@@ -172,7 +172,7 @@ export default function FrancineMassocoPage() {
                                     {`Book editorial dirigido em proposta de presença menos óbvia, com acabamento de campanha em cada bloco. Sem fashion film — o conjunto fotográfico sustenta sozinho a tensão visual de quem entra em outro nível de seleção.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa: Angelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Thyago Barriviera · Beauty: Rodrigo Frois`}
+                                    {`Direção Criativa: Ângelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Thyago Barriviera · Beauty: Rodrigo Frois`}
                                 </p>
                             </div>
                         </div>

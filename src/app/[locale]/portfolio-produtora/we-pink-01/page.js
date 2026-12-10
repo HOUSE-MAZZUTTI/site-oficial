@@ -170,7 +170,7 @@ export default function WePink01Page() {
                                     {`Campanha de produto com leitura editorial sustentada — dupla de talentos em uma só linha de presença. Elenco, beauty e set alinhados. Material para live commerce, mídia, comunicação própria e ponto de venda, sustentando a marca como referência de cosmético brasileiro.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Produção Executiva: Angelo Mazzutti · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Nikolas Beauty · Artistas: Virginia Fonseca, Gabriela Versiani`}
+                                    {`Produção Executiva: Ângelo Mazzutti · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Nikolas Beauty · Artistas: Virginia Fonseca, Gabriela Versiani`}
                                 </p>
                             </div>
                             </div>

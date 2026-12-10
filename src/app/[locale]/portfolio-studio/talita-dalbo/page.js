@@ -149,7 +149,7 @@ export default function TalitaDalbPage() {
                                     {`Birthday shooting como ensaio editorial de transição — luz desenhada, beauty contemporâneo, presença adulta. Set, vídeo e estilo afinados em uma só linha. Banco que se torna parte da memória e da apresentação pública desse marco pessoal.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa: Angelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Nathan Cruz`}
+                                    {`Direção Criativa: Ângelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Nathan Cruz`}
                                 </p>
                             </div>
                         </div>

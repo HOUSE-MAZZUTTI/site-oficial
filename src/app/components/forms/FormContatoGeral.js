@@ -126,7 +126,7 @@ export default function FormContatoGeral({ sourceUrl = '/contato' }) {
           <option value="studio">Studio</option>
           <option value="agencia">Agência</option>
           <option value="produtora">Produtora</option>
-          <option value="angelo">Angelo (mentoria/palestra)</option>
+          <option value="angelo">Ângelo (mentoria/palestra)</option>
           <option value="representacao">Representação (talento)</option>
           <option value="outro">Outro</option>
         </select>

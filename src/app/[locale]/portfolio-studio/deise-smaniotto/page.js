@@ -167,7 +167,7 @@ export default function DeiseSmaniottoPage() {
                                     {`Ensaio pessoal em presença adulta e leitura editorial firme — postura natural em set, beauty e luz afinados em uma só linha. Banco editorial para redes próprias, apresentação profissional e materiais institucionais.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa: Angelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Eduardo Evangelista`}
+                                    {`Direção Criativa: Ângelo Mazzutti · Produção Executiva: Mateus Sacavem · Fotografia: Ita Mazzutti · Vídeo: Lucas Brando · Beauty: Eduardo Evangelista`}
                                 </p>
                             </div>
                         </div>

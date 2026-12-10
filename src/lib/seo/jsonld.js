@@ -88,7 +88,7 @@ export const globalJsonLd = {
           name: 'O que é a House Mazzutti?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'A House Mazzutti é um hub criativo em São Paulo que reúne studio fotográfico, agência de branding e produtora audiovisual sob uma mesma direção criativa, com Angelo Mazzutti.',
+            text: 'A House Mazzutti é um hub criativo em São Paulo que reúne studio fotográfico, agência de branding e produtora audiovisual sob uma mesma direção criativa, com Ângelo Mazzutti.',
           },
         },
         {
@@ -104,7 +104,7 @@ export const globalJsonLd = {
           name: 'Onde fica o studio da House Mazzutti em São Paulo?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'O studio está localizado na Rua Oswaldo Aranha, no bairro Saúde, em São Paulo/SP, com atendimento a marcas em todo o Brasil e no exterior.',
+            text: 'O studio fica na Rua General Chagas Santos, 1058, na Vila da Saúde, em São Paulo/SP, com atendimento a marcas em todo o Brasil e no exterior.',
           },
         },
         {
@@ -128,7 +128,7 @@ export const globalJsonLd = {
           name: 'Quem é o fundador da House Mazzutti?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'A House Mazzutti foi fundada por Angelo Mazzutti, diretor criativo com 20 anos de ofício em audiovisual e direção de imagem. Angelo dirige cada projeto pessoalmente, da estratégia ao set.',
+            text: 'A House Mazzutti foi fundada por Ângelo Mazzutti, diretor criativo com 20 anos de ofício em audiovisual e direção de imagem. Ângelo dirige cada projeto pessoalmente, da estratégia ao set.',
           },
         },
         {
@@ -136,7 +136,7 @@ export const globalJsonLd = {
           name: 'A House Mazzutti faz fashion film?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Sim. A Produtora House Mazzutti realiza fashion films para marcas de moda, beleza e joalheria em São Paulo. Cada produção começa com conceito criativo e é dirigida por Angelo Mazzutti do briefing ao master final.',
+            text: 'Sim. A Produtora House Mazzutti realiza fashion films para marcas de moda, beleza e joalheria em São Paulo. Cada produção começa com conceito criativo e é dirigida por Ângelo Mazzutti do briefing ao master final.',
           },
         },
         {

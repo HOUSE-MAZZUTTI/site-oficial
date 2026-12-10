@@ -35,7 +35,7 @@ export const agenciaServiceSchema = {
   serviceType: 'Branding',
   url: `${SITE}/pt/agencia/`,
   description:
-    'Branding, web e comunicação para marcas que querem presença com estratégia em São Paulo. Direção criativa autoral sob Angelo Mazzutti.',
+    'Branding, web e comunicação para marcas que querem presença com estratégia em São Paulo. Direção criativa autoral sob Ângelo Mazzutti.',
   areaServed: {
     '@type': 'City',
     name: 'São Paulo',
@@ -149,7 +149,7 @@ export const studioServiceSchema = {
   serviceType: 'Fotografia e direção de imagem',
   url: `${SITE}/pt/studio/`,
   description:
-    'Book, ensaio e cobertura com direção de imagem pessoal em São Paulo. Foto e vídeo com intenção, sob direção de Angelo Mazzutti.',
+    'Book, ensaio e cobertura com direção de imagem pessoal em São Paulo. Foto e vídeo com intenção, sob direção de Ângelo Mazzutti.',
   areaServed: {
     '@type': 'City',
     name: 'São Paulo',
@@ -837,7 +837,7 @@ export const institucionalFaqSchema = {
 }
 
 // ---------------------------------------------------------------------------
-// Angelo Mazzutti — Person entity (GEO / AEO / Knowledge Panel)
+// Ângelo Mazzutti — Person entity (GEO / AEO / Knowledge Panel)
 // sameAs lista todos os perfis públicos para desambiguação de entidade.
 // ---------------------------------------------------------------------------
 export const angeloPersonSchema = {
@@ -845,13 +845,14 @@ export const angeloPersonSchema = {
   '@type': 'Person',
   '@id': `${SITE}/pt/angelo/#angelo`,
   name: leadership.angelo.name,
+  alternateName: 'Angelo Mazzutti',
   jobTitle: leadership.angelo.role,
   description: leadership.angelo.bio,
   url: `${SITE}/pt/sobre/`,
   image: {
     '@type': 'ImageObject',
     url: `${SITE}/images/about/angelo-mazzutti.webp`,
-    description: 'Angelo Mazzutti — Diretor Criativo da House Mazzutti em São Paulo',
+    description: 'Ângelo Mazzutti — Diretor Criativo da House Mazzutti em São Paulo',
   },
   worksFor: {'@id': ORG_ID},
   knowsAbout: [
@@ -1083,7 +1084,7 @@ export const howToBrandingSchema = {
       '@type': 'HowToStep',
       position: 5,
       name: 'Avalie quem vai trabalhar no projeto',
-      text: 'Em agências premium, o sócio que apresenta não é necessariamente quem executa. Pergunte diretamente quem vai conduzir o seu projeto e solicite ver trabalhos dessa pessoa especificamente. Na House Mazzutti, Angelo Mazzutti dirige pessoalmente cada projeto de branding.',
+      text: 'Em agências premium, o sócio que apresenta não é necessariamente quem executa. Pergunte diretamente quem vai conduzir o seu projeto e solicite ver trabalhos dessa pessoa especificamente. Na House Mazzutti, Ângelo Mazzutti dirige pessoalmente cada projeto de branding.',
     },
   ],
 }
@@ -1181,7 +1182,7 @@ export const videoObjectBarbaraPorto = {
   '@id': `${SITE}/pt/produtora/moda/#video-barbara-porto`,
   name: 'Fashion Film — Bárbara Porto Joias | House Mazzutti',
   description:
-    'Fashion film para Bárbara Porto Joias — House Mazzutti Produtora, São Paulo. Direção criativa Angelo Mazzutti.',
+    'Fashion film para Bárbara Porto Joias — House Mazzutti Produtora, São Paulo. Direção criativa Ângelo Mazzutti.',
   thumbnailUrl: `${SITE}/images/produtora/acessorios/barbara-porto/1.webp`,
   embedUrl: 'https://youtube.com/shorts/YbQQLxWJf_s',
   uploadDate: '2025-01-01',
@@ -1197,7 +1198,7 @@ export const videoObjectJequiti = {
   '@id': `${SITE}/pt/produtora/publicidade/#video-jequiti`,
   name: 'Campanha Jequiti — House Mazzutti Produtora',
   description:
-    'Produção audiovisual de campanha Jequiti — House Mazzutti Produtora, São Paulo. Direção criativa Angelo Mazzutti.',
+    'Produção audiovisual de campanha Jequiti — House Mazzutti Produtora, São Paulo. Direção criativa Ângelo Mazzutti.',
   thumbnailUrl: `${SITE}/images/produtora/beleza/jequiti-galisteu/1.webp`,
   embedUrl: 'https://youtube.com/shorts/K5hS892LVY0',
   uploadDate: '2025-01-01',
@@ -1213,7 +1214,7 @@ export const videoObjectOceane = {
   '@id': `${SITE}/pt/produtora/moda/#video-oceane`,
   name: 'Fashion Film — Océane | House Mazzutti Produtora',
   description:
-    'Fashion film para Océane — House Mazzutti Produtora, São Paulo. Direção criativa Angelo Mazzutti.',
+    'Fashion film para Océane — House Mazzutti Produtora, São Paulo. Direção criativa Ângelo Mazzutti.',
   thumbnailUrl: `${SITE}/images/produtora/moda/hero.webp`,
   embedUrl: 'https://youtube.com/shorts/JqCwqv7dn7c',
   uploadDate: '2025-01-01',
@@ -1233,7 +1234,7 @@ export const portfolioVideoSchemas = {
     '@context': 'https://schema.org', '@type': 'VideoObject',
     '@id': `${SITE}/pt/portfolio-produtora/barbara-porto/#video`,
     name: 'Fashion Film — Bárbara Porto Joias | House Mazzutti',
-    description: 'Fashion film para Bárbara Porto Joias produzido pela House Mazzutti em São Paulo. Direção criativa Angelo Mazzutti.',
+    description: 'Fashion film para Bárbara Porto Joias produzido pela House Mazzutti em São Paulo. Direção criativa Ângelo Mazzutti.',
     thumbnailUrl: `${SITE}/images/produtora/acessorios/barbara-porto/1.webp`,
     embedUrl: 'https://youtube.com/shorts/YbQQLxWJf_s',
     uploadDate: '2024-10-01',
@@ -1246,7 +1247,7 @@ export const portfolioVideoSchemas = {
     '@context': 'https://schema.org', '@type': 'VideoObject',
     '@id': `${SITE}/pt/portfolio-produtora/elyah/#video`,
     name: 'Fashion Film — Elyah Acessórios | House Mazzutti',
-    description: 'Fashion film para Elyah Acessórios produzido pela House Mazzutti em São Paulo. Direção criativa Angelo Mazzutti.',
+    description: 'Fashion film para Elyah Acessórios produzido pela House Mazzutti em São Paulo. Direção criativa Ângelo Mazzutti.',
     thumbnailUrl: `${SITE}/images/produtora/acessorios/elyah/1.webp`,
     embedUrl: 'https://youtube.com/shorts/QNraZvoGQ80',
     uploadDate: '2024-11-01',
@@ -1259,7 +1260,7 @@ export const portfolioVideoSchemas = {
     '@context': 'https://schema.org', '@type': 'VideoObject',
     '@id': `${SITE}/pt/portfolio-produtora/we-pink-01/#video`,
     name: 'Campanha WePink — Fashion Film | House Mazzutti',
-    description: 'Campanha de beleza WePink produzida pela House Mazzutti em São Paulo. Direção criativa Angelo Mazzutti.',
+    description: 'Campanha de beleza WePink produzida pela House Mazzutti em São Paulo. Direção criativa Ângelo Mazzutti.',
     thumbnailUrl: `${SITE}/images/produtora/beleza/we-pink-01/1.webp`,
     embedUrl: 'https://youtube.com/shorts/IWHSrFSxRrc',
     uploadDate: '2024-09-01',
@@ -1285,7 +1286,7 @@ export const portfolioVideoSchemas = {
     '@context': 'https://schema.org', '@type': 'VideoObject',
     '@id': `${SITE}/pt/portfolio-produtora/natalia-beauty/#video`,
     name: 'Natália Beauty — Fashion Film | House Mazzutti',
-    description: 'Campanha Natália Beauty produzida pela House Mazzutti em São Paulo. Direção criativa Angelo Mazzutti.',
+    description: 'Campanha Natália Beauty produzida pela House Mazzutti em São Paulo. Direção criativa Ângelo Mazzutti.',
     thumbnailUrl: `${SITE}/images/produtora/beleza/natalia-beauty/1.webp`,
     embedUrl: 'https://youtube.com/shorts/eILOFwGTkEI',
     uploadDate: '2025-02-01',
@@ -1337,7 +1338,7 @@ export const portfolioVideoSchemas = {
     '@context': 'https://schema.org', '@type': 'VideoObject',
     '@id': `${SITE}/pt/portfolio-produtora/oceane/#video`,
     name: 'Océane — Fashion Film | House Mazzutti',
-    description: 'Fashion film para Océane produzido pela House Mazzutti em São Paulo. Direção criativa Angelo Mazzutti.',
+    description: 'Fashion film para Océane produzido pela House Mazzutti em São Paulo. Direção criativa Ângelo Mazzutti.',
     thumbnailUrl: `${SITE}/images/produtora/moda/hero.webp`,
     embedUrl: 'https://youtube.com/shorts/JqCwqv7dn7c',
     uploadDate: '2024-05-01',
@@ -1864,7 +1865,7 @@ export const academyCourseSchema = {
   '@id': `${SITE}/pt/academy/#course-inside-out`,
   name: 'Inside Out — Workshop de Fotografia de Moda',
   description:
-    'Imersão prática em fotografia de moda e direção de imagem com Angelo Mazzutti e Ita Mazzutti. Metodologia autoral da House Mazzutti, turmas limitadas em São Paulo.',
+    'Imersão prática em fotografia de moda e direção de imagem com Ângelo Mazzutti e Ita Mazzutti. Metodologia autoral da House Mazzutti, turmas limitadas em São Paulo.',
   url: `${SITE}/pt/academy/`,
   provider: {'@id': `${SITE}/pt/academy/#educationorg`},
   instructor: {'@id': `${SITE}/pt/angelo/#angelo`},
@@ -1901,7 +1902,7 @@ export const academyFaqSchema = {
       name: 'O que é a House Mazzutti Academy?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'É o braço educacional da House Mazzutti: cursos, workshops e livros de branding, fotografia de moda e direção de imagem com metodologia desenvolvida por Angelo Mazzutti ao longo de 15 anos de mercado.',
+        text: 'É o braço educacional da House Mazzutti: cursos, workshops e livros de branding, fotografia de moda e direção de imagem com metodologia desenvolvida por Ângelo Mazzutti ao longo de 15 anos de mercado.',
       },
     },
     {

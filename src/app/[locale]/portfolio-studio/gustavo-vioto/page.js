@@ -168,7 +168,7 @@ export default function GustavoViotoPage() {
                                     {`Ensaio editorial e institucional para jornalista — set enxuto e de alta precisão. Banco capaz de circular em coluna, vídeo de abertura e apresentação corporativa com mesma assinatura. Imagem adulta, sustentada, pronta para acompanhar a próxima fase.`}
                                 </p>
                                 <p className="font-inter text-[10px] italic text-outline-variant leading-relaxed mt-4">
-                                    {`Direção Criativa e Fotografia: Angelo Mazzutti · Produção Executiva e Vídeo: Mateus Sacavem`}
+                                    {`Direção Criativa e Fotografia: Ângelo Mazzutti · Produção Executiva e Vídeo: Mateus Sacavem`}
                                 </p>
                             </div>
                         </div>

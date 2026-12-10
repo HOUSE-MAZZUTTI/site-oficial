@@ -23,7 +23,7 @@ const OG_IMAGE_ABSOLUTE = `${SITE_URL}${OG_IMAGE}`;
 
 const TITLE = 'Marketing para Modelos · Ebook · House Mazzutti Academy Vol. 01';
 const DESCRIPTION =
-  'Da passarela física ao império digital. O guia honesto de quem quer ser modelo no Brasil de hoje — por Angelo Mazzutti. Ebook · 94 páginas · 12 capítulos.';
+  'Da passarela física ao império digital. O guia honesto de quem quer ser modelo no Brasil de hoje — por Ângelo Mazzutti. Ebook · 94 páginas · 12 capítulos.';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -35,11 +35,11 @@ export const metadata = {
     'como ser modelo',
     'carreira de modelo Brasil',
     'agência de modelos',
-    'Angelo Mazzutti',
+    'Ângelo Mazzutti',
     'House Mazzutti Academy',
   ],
-  authors: [{ name: 'Angelo Mazzutti', url: SITE_URL }],
-  creator: 'Angelo Mazzutti',
+  authors: [{ name: 'Ângelo Mazzutti', url: SITE_URL }],
+  creator: 'Ângelo Mazzutti',
   publisher: 'House Mazzutti Edições',
   alternates: { canonical: PAGE_URL },
   openGraph: {
@@ -77,7 +77,7 @@ export const metadata = {
     googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
   },
   other: {
-    'book:author': 'Angelo Mazzutti',
+    'book:author': 'Ângelo Mazzutti',
     'book:isbn': '',
     'book:release_date': '2026',
     'product:price:amount': '49.00',
@@ -96,7 +96,7 @@ const PRODUCT_SCHEMA = {
   numberOfPages: 94,
   author: {
     '@type': 'Person',
-    name: 'Angelo Mazzutti',
+    name: 'Ângelo Mazzutti',
     url: SITE_URL,
   },
   publisher: {
@@ -635,7 +635,7 @@ export default function MarketingParaModelosPage() {
               <p className="hero-sub"><em>Da passarela física ao império digital.</em> Para pais e jovens que querem profissionalizar a carreira de modelo com estratégia — antes de assinar contrato, gastar com book ou viajar pra agência. Escrito por quem está do outro lado da mesa.</p>
             </div>
             <div className="hero-meta">
-              <div className="cell"><span className="k">Autor</span><span className="v">Angelo Mazzutti</span></div>
+              <div className="cell"><span className="k">Autor</span><span className="v">Ângelo Mazzutti</span></div>
               <div className="cell"><span className="k">Formato</span><span className="v">Ebook · PDF</span></div>
               <div className="cell"><span className="k">Capítulos</span><span className="v">12 + 12 checklists</span></div>
               <div className="cell"><span className="k">Páginas</span><span className="v">94</span></div>
@@ -668,7 +668,7 @@ export default function MarketingParaModelosPage() {
             A maior parte da informação que circula sobre <em>como começar uma carreira</em> de modelo no Brasil <span className="em">é mentira.</span><br/>
             E grande parte dela é <em>mentira lucrativa.</em>
           </p>
-          <div className="attr">— Trecho da introdução · Angelo Mazzutti</div>
+          <div className="attr">— Trecho da introdução · Ângelo Mazzutti</div>
           <div className="rule-mondrian strip"><span></span><span></span><span></span><span></span></div>
         </div>
       </section>
@@ -722,7 +722,7 @@ export default function MarketingParaModelosPage() {
             ))}
           </div>
           <div className="toc-foot">
-            <span>+ <strong>Conclusão</strong> · Carta final do Angelo · p. 271</span>
+            <span>+ <strong>Conclusão</strong> · Carta final do Ângelo · p. 271</span>
             <span><strong>94</strong> páginas no total</span>
           </div>
         </div>
@@ -841,7 +841,7 @@ export default function MarketingParaModelosPage() {
             <aside className="author-card">
               <div className="author-avatar-wrap">
                 <div className="author-avatar">
-                  <Image src="/images/angelo/angelo-portrait.webp" alt="Angelo Mazzutti — autor, House Mazzutti" width={520} height={520} sizes="(max-width: 768px) 60vw, 280px" quality={90} className="author-avatar-img" />
+                  <Image src="/images/angelo/angelo-portrait.webp" alt="Ângelo Mazzutti — autor, House Mazzutti" width={520} height={520} sizes="(max-width: 768px) 60vw, 280px" quality={90} className="author-avatar-img" />
                 </div>
               </div>
               <div className="mondrian-pill">
@@ -851,7 +851,7 @@ export default function MarketingParaModelosPage() {
                 <div className="d"></div>
               </div>
               <div className="label">O autor</div>
-              <div className="nm">Angelo<br/><em>Mazzutti.</em></div>
+              <div className="nm">Ângelo<br/><em>Mazzutti.</em></div>
               <div className="role">Publicitário, estrategista de marca e diretor criativo da House Mazzutti — São Paulo. Escreve este livro pelo lado de quem contrata.</div>
               <div className="meta-rows">
                 <div className="row"><span>Atuação</span><span className="v">+15 anos</span></div>
@@ -864,7 +864,7 @@ export default function MarketingParaModelosPage() {
               <h2>Quem te escreve <em>não é modelo.</em><br/>É quem fica do outro lado da mesa.</h2>
 <p>Quem hoje contrata uma modelo não está contratando uma foto — está contratando um pedaço da narrativa de uma marca. E quem está contratando essa narrativa precisa pensar marketing, produção e direção criativa ao mesmo tempo.</p>
               <p>Esse livro foi escrito pelo lado de quem contrata e pelo lado de quem dirige a narrativa, sobre como o lado de quem é contratado pode chegar melhor preparado.</p>
-              <div className="signature">— Angelo Mazzutti</div>
+              <div className="signature">— Ângelo Mazzutti</div>
               <div className="triangle">
                 <div className="cell"><div className="k">Agência</div><div className="v">Estratégia e posicionamento de marca.</div></div>
                 <div className="cell"><div className="k">Produtora</div><div className="v">Execução visual com padrão de campanha.</div></div>
@@ -1003,7 +1003,7 @@ export default function MarketingParaModelosPage() {
             <div className="brand-block col">
               <h4>O selo</h4>
               <span className="dim" style={{ textTransform: 'none', letterSpacing: '0.005em', fontFamily: 'var(--serif)', fontStyle: 'italic', fontSize: 15 }}>
-                House Mazzutti Edições — selo editorial da House Mazzutti, dirigido por Angelo Mazzutti.
+                House Mazzutti Edições — selo editorial da House Mazzutti, dirigido por Ângelo Mazzutti.
               </span>
               <p className="meta">Marca não se constrói com estética<br/>— se constrói com leitura.</p>
             </div>
