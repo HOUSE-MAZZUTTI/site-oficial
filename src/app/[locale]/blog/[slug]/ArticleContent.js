@@ -34,7 +34,7 @@ const CATEGORY_CTA = {
     eyebrow: 'Pronto para o próximo nível?',
     headline: 'Formação e workshops com Angelo Mazzutti.',
     label: 'VER A ACADEMY',
-    href: '/pt/academy/',
+    href: '/academy/',
     lead_type: 'academy',
   },
 };
