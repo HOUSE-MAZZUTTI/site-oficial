@@ -2678,20 +2678,20 @@ export const articles = {
     "keywords": "quanto custa book de modelo, preço book fotográfico São Paulo, book profissional valor, investimento book modelo, book editorial SP, House Mazzutti Studio",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/quanto-custa-book/book-modelo-investimento-sao-paulo-house-mazzutti.webp",
+      "src": "/images/blog/quanto-custa-book/book-modelo-investimento-sao-paulo-house-mazzutti-v2.webp",
       "fallback": "/images/blog/book-para-modelos/book-editorial-modelos-direcao-imagem-house-mazzutti.webp",
       "alt": "Book de modelo em São Paulo — retrato em preto e branco e bastidor da sessão com direção de imagem no Studio House Mazzutti",
       "caption": "Book editorial · retrato e bastidor · Studio HMZT São Paulo"
     },
     "interior": [
       {
-        "src": "/images/blog/quanto-custa-book/book-editorial-direcao-imagem-sao-paulo-house-mazzutti.webp",
+        "src": "/images/blog/quanto-custa-book/book-editorial-direcao-imagem-sao-paulo-house-mazzutti-v2.webp",
         "fallback": "/images/blog/book-para-modelos/book-fotografico-profissional-mood-editorial-house-mazzutti.webp",
         "alt": "Callsheet de ensaio no Studio House Mazzutti — planejamento de looks, moods, fotos, vídeos e prazo de entrega de um book",
         "caption": "Callsheet · o planejamento que define o investimento"
       },
       {
-        "src": "/images/blog/quanto-custa-book/book-fotografico-resultado-premium-house-mazzutti.webp",
+        "src": "/images/blog/quanto-custa-book/book-fotografico-resultado-premium-house-mazzutti-v2.webp",
         "fallback": "/images/blog/book-para-modelos/portfolio-modelo-agencia-sao-paulo-house-mazzutti.webp",
         "alt": "Resultado de book fotográfico profissional em preto e branco com direção criativa House Mazzutti São Paulo",
         "caption": "Entrega editorial · acabamento fine art"
@@ -8958,20 +8958,20 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     'quanto investir em book fotográfico',
   ],
   cover: {
-    "src": "/images/blog/quanto-custa-book/book-modelo-investimento-sao-paulo-house-mazzutti.webp",
+    "src": "/images/blog/quanto-custa-book/book-modelo-investimento-sao-paulo-house-mazzutti-v2.webp",
     "fallback": "/images/blog/book-para-modelos/book-editorial-modelos-direcao-imagem-house-mazzutti.webp",
     "alt": "Book de modelo em São Paulo — retrato em preto e branco e bastidor da sessão com direção de imagem no Studio House Mazzutti",
     "caption": "Book editorial · retrato e bastidor · Studio HMZT São Paulo"
   },
   interior: [
     {
-      "src": "/images/blog/quanto-custa-book/book-editorial-direcao-imagem-sao-paulo-house-mazzutti.webp",
+      "src": "/images/blog/quanto-custa-book/book-editorial-direcao-imagem-sao-paulo-house-mazzutti-v2.webp",
       "fallback": "/images/blog/book-para-modelos/book-fotografico-profissional-mood-editorial-house-mazzutti.webp",
       "alt": "Callsheet de ensaio no Studio House Mazzutti — planejamento de looks, moods, fotos, vídeos e prazo de entrega de um book",
       "caption": "Callsheet · o planejamento que define o investimento"
     },
     {
-      "src": "/images/blog/quanto-custa-book/book-fotografico-resultado-premium-house-mazzutti.webp",
+      "src": "/images/blog/quanto-custa-book/book-fotografico-resultado-premium-house-mazzutti-v2.webp",
       "fallback": "/images/blog/book-para-modelos/portfolio-modelo-agencia-sao-paulo-house-mazzutti.webp",
       "alt": "Resultado de book fotográfico profissional em preto e branco com direção criativa House Mazzutti São Paulo",
       "caption": "Entrega editorial · acabamento fine art"
