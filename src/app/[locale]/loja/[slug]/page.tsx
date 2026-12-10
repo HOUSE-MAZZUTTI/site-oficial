@@ -76,9 +76,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         ? [p.og_image_url]
         : Array.isArray(p.images) && p.images[0]
           ? [(p.images as string[])[0]]
-          : [],
+          : ['https://housemazzutti.com/images/og-default.webp'],
     },
   }
+}
+
+function toAbsoluteUrl(src: string) {
+  return src.startsWith('http')
+    ? src
+    : `https://housemazzutti.com${src.startsWith('/') ? '' : '/'}${src}`
 }
 
 function formatPrice(cents: number, currency = 'brl') {
@@ -136,12 +142,16 @@ export default async function ProdutoPage({ params }: Props) {
       { store_categories?: { id?: string; slug?: string; name?: string } } | undefined
   )?.store_categories
 
+  // Imagem obrigatória para o Google ler o Product: og_image → galeria → imagem padrão.
+  const ldImage = toAbsoluteUrl(mainImage ?? '/images/og-default.webp')
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: product.name,
-    description: product.description,
-    image: product.images,
+    description: product.seo_description || product.description,
+    image: [ldImage],
+    url: ebookLanding(slug) ?? `https://housemazzutti.com/pt/loja/${slug}/`,
+    brand: { '@type': 'Brand', name: 'House Mazzutti' },
     offers: mainPrice
       ? {
           '@type': 'Offer',
