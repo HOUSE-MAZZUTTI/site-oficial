@@ -607,7 +607,7 @@ export function GET() {
         <a href="mailto:academy@housemazzutti.com">academy@housemazzutti.com</a>
         <a href="https://housemazzutti.com">housemazzutti.com</a>
         <a href="https://instagram.com/housemazzutti">@housemazzutti ↗</a>
-        <a href="/pt/academy">Academy</a>
+        <a href="/pt/academy/">Academy</a>
       </div>
     </div>
     <div class="foot-bottom">
