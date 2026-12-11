@@ -432,8 +432,8 @@ export const articles = {
   "book-para-modelos-quem-e-escolhido": {
     "categoria": "Studio — Book",
     "titulo": "Book para modelos: o que realmente define quem é escolhido no mercado",
-    "metaTitle": "Book para Modelos: o que define quem é escolhido",
-    "metaDescription": "Por que um book editorial é mais do que portfólio: como direção de imagem, curadoria e posicionamento definem quem o mercado escolhe em São Paulo e fora dele.",
+    "metaTitle": "Book de Modelo: o que faz uma modelo ser escolhida",
+    "metaDescription": "Book de modelo não é só portfólio. Veja o que agências e marcas avaliam num book e como a direção de imagem define quem o mercado escolhe.",
     "keywords": "book para modelos, book editorial, book fotográfico profissional, agência de modelos São Paulo, marca pessoal, direção de imagem, casting, House Mazzutti, hub criativo",
     "data": "Abril 2026",
     "cover": {
@@ -6806,8 +6806,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     slug: 'quanto-custa-book-fotografico-profissional-sao-paulo',
     categoria: 'Studio — Book',
     titulo: 'Quanto custa um book fotográfico profissional em São Paulo?',
-    metaTitle: 'Quanto custa um book fotográfico profissional em São Paulo',
-    metaDescription: 'Quanto custa um book fotográfico em São Paulo: variáveis de preço, faixas por tipo de book, por que book barato sai caro e como avaliar um orçamento.',
+    metaTitle: 'Book fotográfico em SP: quanto custa em 2026',
+    metaDescription: 'Preço de book fotográfico profissional em São Paulo: faixas por tipo de book, o que encarece e como avaliar um orçamento antes de fechar.',
     keywords: [
       'quanto custa book fotográfico São Paulo', 'preço de book fotográfico', 'valor de book profissional',
       'book fotográfico preço SP', 'quanto custa book de modelo', 'orçamento de book fotográfico',
@@ -8712,8 +8712,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   'identidade-visual-o-que-e-quando-refazer-a-sua': {
   slug: 'identidade-visual-o-que-e-quando-refazer-a-sua',
   titulo: 'Identidade visual: o que é e quando refazer a sua',
-  metaTitle: 'Identidade Visual: o que é e quando refazer | House Mazzutti',
-  metaDescription: 'Identidade visual não é logo. É o sistema que comunica sua marca antes da primeira palavra. Guia de decisão sobre quando refazer — e quando não.',
+  metaTitle: 'Identidade Visual: o que é, o que inclui e quando refazer',
+  metaDescription: 'O que é identidade visual, o que ela inclui além do logo e os sinais reais de que está na hora de refazer a da sua marca. Guia com processo e custos.',
   data: 'Novembro 2026',
   categoria: 'Agência — Branding',
   keywords: [
@@ -8960,8 +8960,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   'quanto-custa-book-modelo-sao-paulo': {
   slug: 'quanto-custa-book-modelo-sao-paulo',
   titulo: 'Quanto Custa um Book de Modelo em São Paulo',
-  metaTitle: 'Quanto custa book de modelo em São Paulo — guia de preços 2026',
-  metaDescription: 'Entenda o que compõe o preço de um book de modelo em São Paulo, as faixas de mercado e o que avaliar antes de contratar um studio.',
+  metaTitle: 'Book de modelo em SP: quanto custa em 2026',
+  metaDescription: 'Quanto custa um book de modelo em São Paulo em 2026: faixas de preço do mercado, o que está incluso e o que conferir antes de contratar um studio.',
   data: 'Dezembro 2026',
   categoria: 'Studio — Book',
   keywords: [
@@ -9081,8 +9081,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   'como-se-preparar-ensaio-fotografico': {
   slug: 'como-se-preparar-ensaio-fotografico',
   titulo: 'O resultado começa antes de entrar no estúdio',
-  metaTitle: 'Como se preparar para ensaio fotográfico — guia prático',
-  metaDescription: 'A maior parte do resultado de um ensaio fotográfico acontece antes do estúdio. Veja como chegar preparado, aproveitar melhor o tempo e gerar imagens com mais consistência.',
+  metaTitle: 'Como se preparar para um ensaio fotográfico: guia completo',
+  metaDescription: 'Roupa, pele, cabelo, véspera e o dia da sessão: o que fazer antes de um ensaio fotográfico para chegar preparado e sair com fotos melhores.',
   data: 'Dezembro 2026',
   categoria: 'Studio — Ensaio',
   keywords: [
