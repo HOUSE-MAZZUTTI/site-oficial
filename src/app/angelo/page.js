@@ -10,7 +10,7 @@ export default function AngeloPage() {
 
     const testimonials = [
         {
-            text: "Formado na publicidade e forjado nos sets das maiores celebridades do Brasil — de Larissa Manoela à família Abravanel.",
+            text: "Formado na publicidade e forjado nos sets de grandes marcas e personalidades do Brasil.",
             author: "",
         },
         {
@@ -33,7 +33,7 @@ export default function AngeloPage() {
 
     return (
         <div className="antialiased font-body" style={{ fontWeight: 300, backgroundColor: "#fafafa", color: "#1a1c1c" }}>
-            <title>Angelo Mazzutti — Diretor Criativo | House Mazzutti</title>
+            <title>Ângelo Mazzutti — Publicitário, fotógrafo e diretor criativo | House Mazzutti</title>
 
             <style dangerouslySetInnerHTML={{
                 __html: `
@@ -64,7 +64,7 @@ export default function AngeloPage() {
             ` }} />
 
             {/* SEO Hidden H1 */}
-            <h1 className="sr-only">Angelo Mazzutti — Diretor Criativo | House Mazzutti</h1>
+            <h1 className="sr-only">Ângelo Mazzutti — Publicitário, fotógrafo e diretor criativo | House Mazzutti</h1>
             
             <style>{`
                 header a, header div { color: #000 !important; }
@@ -77,15 +77,15 @@ export default function AngeloPage() {
                 {/* 1. Bloco 1 (hero - manter) */}
                 <section className="min-h-[calc(100vh+20px)] flex flex-col md:flex-row items-stretch" style={{ backgroundColor: "#ffffff", borderBottom: '0.5px solid #e0e0e0' }}>
                     <div className="w-full md:w-1/2 flex flex-col justify-center px-12 py-32 space-y-10 pl-[calc(3rem+15px+20px)] md:pl-[calc(6rem+15px+20px)]" style={{ backgroundColor: "#ffffff" }}>
-                        <span className="text-caption text-black/70">Angelo Mazzutti</span>
+                        <span className="text-caption text-black/70">Ângelo Mazzutti · Publicitário, fotógrafo e diretor criativo</span>
                         <h2 className="text-h1 text-black">
                             Nenhuma marca se constrói só com estética. Constrói-se com leitura e consistência.
                         </h2>
                         <p className="text-body text-black/80 measure-editorial">
-                            Diretor criativo à frente da House Mazzutti. Formado em publicidade e com 15 anos no audiovisual. Direção criativa para Larissa Manoela, família Abravanel e marcas premium de moda, beleza e lifestyle. Une o olhar de quem pensa marca ao domínio de quem dirige cena.
+                            Publicitário, fotógrafo e diretor criativo à frente da House Mazzutti. Há mais de 15 anos dirige imagem para grandes marcas e personalidades do Brasil, em moda, beleza e lifestyle. Une o olhar de quem pensa marca ao domínio de quem dirige cena, e constrói com inteligência artificial os sites e sistemas que sustentam essa imagem.
                         </p>
                         <p className="text-caption text-black">
-                            — Angelo Mazzutti
+                            — Ângelo Mazzutti
                         </p>
                     </div>
                     <div className="w-full md:w-1/2 bg-[#ececec] relative overflow-hidden min-h-[500px] md:min-h-[80vh]">
@@ -135,13 +135,13 @@ export default function AngeloPage() {
                                 <p>Não como áreas separadas — mas como sistema. A maioria das marcas hoje não precisa de mais produção. Precisa parar e se estruturar.</p>
                                 <p>Porque sem clareza: a comunicação força, a imagem confunde, a presença não sustenta.</p>
                             </div>
-                            <div className="pt-6 text-h3 text-black/80">Angelo Mazzutti</div>
+                            <div className="pt-6 text-h3 text-black/80">Ângelo Mazzutti</div>
                         </div>
                     </div>
                     <div className="hidden md:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-4/5 w-px bg-[#cccccc] z-10"></div>
                     <div className="w-full md:w-1/2 bg-[#ececec] relative overflow-hidden h-full min-h-[500px] md:min-h-[80vh]">
                         <img
-                            alt="Angelo Mazzutti — Diretor Criativo"
+                            alt="Ângelo Mazzutti, publicitário, fotógrafo e diretor criativo da House Mazzutti"
                             className="absolute inset-0 w-full h-full object-cover"
                             src="/images/angelo/angelo-portrait.png"
                         />
@@ -159,7 +159,7 @@ export default function AngeloPage() {
                             {[
                                 { title: "Campanha de Lançamento", desc: "Conceito e execução integrados para impactar com clareza.", num: "01" },
                                 { title: "Branding Project", desc: "Construção de identidade e presença de marca.", num: "02" },
-                                { title: "Web Development", desc: "Sites e plataformas que engajam.", num: "03" },
+                                { title: "Sites e Sistemas", desc: "Sites e sistemas construídos com inteligência artificial.", num: "03" },
                                 { title: "Produção Visual", desc: "Conteúdo de alta qualidade para todas as mídias.", num: "04" },
                             ].map((item, i) => (
                                 <div key={i} className="group border-b border-neutral-200 pb-8 flex justify-between items-end hover:border-black transition-colors cursor-default">

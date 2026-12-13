@@ -98,7 +98,7 @@ export default function ArticleContent({ slug }) {
                         <h1 className="text-2xl md:text-4xl font-headline italic leading-tight text-zinc-900 mb-6">
                             {article.titulo}
                         </h1>
-                        <p className="text-[14px] uppercase tracking-[0.18em] text-zinc-500 font-label">por Angelo Mazzutti · Head of Creative & Brand Strategy</p>
+                        <p className="text-[14px] uppercase tracking-[0.18em] text-zinc-500 font-label">por Ângelo Mazzutti · Diretor criativo</p>
                     </header>
 
                     {/* Intro Lead */}
@@ -190,8 +190,8 @@ export default function ArticleContent({ slug }) {
                         <img alt="Angelo Mazzutti" className="w-20 h-20 rounded-full object-cover grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBK7FElomFMu_PQnqn3Dtn1hw9i1HelZztYId9nJ0jl9oD3BS2Nc5qNeujWoaoGb40EWAGHvRkSLB8UBbwj_6tbwMc04ThR9KgPtPRLlgSoiqjHmOIyKN10fcDU0hbNoQxS2msj9ycmpExTz0Jxm2HVW3xIQIcfJcSvJav81BVRXK9XW-NIZ6GZIBReRxnC7MnLHlWYBV6nd-rnDjnAGXEujcxSIdc59YjR27mdvOWDesDah9yDYzzpkqaBPaBOdEJYn8phdOzVibs9"/>
                         <div>
                             <div className="text-[10px] font-label font-bold uppercase tracking-widest text-zinc-400 mb-1">AUTOR</div>
-                            <div className="text-[18px] font-headline italic text-zinc-900 mb-2">Angelo Mazzutti</div>
-                            <p className="text-[14px] text-zinc-500 font-body leading-[1.7] max-w-md">Head of Creative & Brand Strategy da House Mazzutti. 15 anos no audiovisual, com direção criativa para marcas premium e personalidades — de Larissa Manoela à família Abravanel.</p>
+                            <div className="text-[18px] font-headline italic text-zinc-900 mb-2">Ângelo Mazzutti</div>
+                            <p className="text-[14px] text-zinc-500 font-body leading-[1.7] max-w-md">Publicitário, fotógrafo e diretor criativo. Há mais de 15 anos dirige imagem para grandes marcas e personalidades do Brasil. À frente da House Mazzutti, une branding, direção de imagem e a construção de sites e sistemas com inteligência artificial.</p>
                         </div>
                     </div>
                 </article>
