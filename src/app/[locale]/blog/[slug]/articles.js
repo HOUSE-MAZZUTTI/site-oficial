@@ -133,22 +133,22 @@ export const articles = {
     "keywords": "produtora de moda São Paulo, produtora de moda SP, produção de moda SP, produtora executiva moda, produção de campanha de moda, editorial de moda São Paulo, produtora audiovisual moda, House Mazzutti",
     "data": "Setembro 2026",
     "cover": {
-      "src": "/images/blog/produtora-de-moda-sp/cover.webp",
-      "alt": "Set de produção de moda em São Paulo com equipe de direção e styling em operação",
-      "caption": "Produção de moda — Produtora HMZT",
+      "src": "/images/blog/produtora-de-moda-sp/set-tecnico-e-direcao-produtora-moda-sp-house-mazzutti.webp",
+      "alt": "Produção de moda em São Paulo — montagem técnica do set e direção de pose com a modelo, Produtora House Mazzutti",
+      "caption": "Set técnico e direção · Produtora HMZT",
       "fallback": "/images/agencia/house-mazzutti/capa.webp"
     },
     "interior": [
       {
-        "src": "/images/blog/produtora-de-moda-sp/interior-1.webp",
-        "alt": "Arara de looks organizada por bloco de cena em produção de moda em São Paulo",
-        "caption": "Styling · organização por bloco de cena",
+        "src": "/images/blog/produtora-de-moda-sp/referencias-impressas-pre-producao-moda-house-mazzutti.webp",
+        "alt": "Referências de looks impressas sobre a mesa na pré-produção de uma campanha de moda — House Mazzutti",
+        "caption": "Pré-produção · referências impressas",
         "fallback": "/images/agencia/house-mazzutti/capa.webp"
       },
       {
-        "src": "/images/blog/produtora-de-moda-sp/interior-2.webp",
-        "alt": "Monitor de referência e planilha de decupagem em set de campanha de moda",
-        "caption": "Produção executiva · decupagem e controle de set",
+        "src": "/images/blog/produtora-de-moda-sp/equipe-set-fotografia-moda-house-mazzutti.webp",
+        "alt": "Equipe da House Mazzutti no set — fotógrafo, diretor e assistente dirigindo a modelo no fundo infinito",
+        "caption": "Set · fotografia, direção e assistência",
         "fallback": "/images/agencia/house-mazzutti/capa.webp"
       }
     ],
