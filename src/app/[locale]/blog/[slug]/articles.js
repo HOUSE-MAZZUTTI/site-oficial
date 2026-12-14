@@ -8308,7 +8308,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     'eixo Consolação Jardins Pinheiros',
     'reputação executiva'
   ],
-  cover: null,
+  cover: {
+    src: '/images/blog/sao-paulo-epicentro/sao-paulo-ponte-estaiada-epicentro-criativo-house-mazzutti.webp',
+    alt: 'Vista aérea de São Paulo em preto e branco com a Ponte Estaiada e a Marginal Pinheiros — a cidade como epicentro criativo do Brasil',
+    caption: 'São Paulo · epicentro criativo',
+  },
   interior: [],
   citacao: 'São Paulo não é o melhor lugar do Brasil para fazer criação. É o único lugar onde a cadeia inteira cabe dentro de um raio de dez quilômetros.',
   intro: 'Existe uma diferença entre gostar de São Paulo e entender São Paulo. A primeira é preferência. A segunda é leitura de mercado. Este ensaio trata da segunda: por que a cidade concentra, de forma estruturalmente desproporcional, a criatividade profissional brasileira — e o que isso implica, na prática, para quem constrói marca.',
