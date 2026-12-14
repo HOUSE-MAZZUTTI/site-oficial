@@ -1789,99 +1789,99 @@ export const articles = {
   },
   "campanha-larissa-manoela-jequiti": {
     "categoria": "Produtora — Publicidade",
-    "titulo": "Campanha Jequiti com Larissa Manoela: publicidade que entende o peso de uma celebridade",
-    "metaTitle": "Campanha Jequiti com Larissa Manoela — House Mazzutti",
-    "metaDescription": "Como a House Mazzutti dirigiu a campanha da linha Splash da Jequiti com Larissa Manoela — do conceito ao set, do frame ao resultado.",
-    "keywords": ["campanha publicitária de beleza", "Larissa Manoela", "Jequiti Splash", "publicidade com celebridade", "produtora audiovisual São Paulo", "direção criativa de campanha", "House Mazzutti", "campanha de moda e beleza"],
+    "titulo": "Campanha Jequiti com Larissa Manoela: o set design que sustenta uma celebridade",
+    "metaTitle": "Campanha Jequiti com Larissa Manoela — set design House Mazzutti",
+    "metaDescription": "Como a House Mazzutti assinou a produção de arte e o set design da campanha da linha Splash da Jequiti com Larissa Manoela.",
+    "keywords": [
+      "campanha publicitária de beleza",
+      "Larissa Manoela",
+      "Jequiti Splash",
+      "publicidade com celebridade",
+      "produção de arte",
+      "set design para campanha",
+      "cenografia publicitária São Paulo",
+      "House Mazzutti"
+    ],
     "data": "Setembro 2026",
     "cover": {
-      "src": "/images/blog/campanha-larissa-manoela-jequiti/cover.webp",
+      "src": "/images/blog/campanha-larissa-manoela-jequiti/campanha-jequiti-splash-larissa-manoela-capa-house-mazzutti.webp",
       "fallback": "/images/produtora/beleza/jequiti-larissa-manoela/capa.webp",
-      "alt": "Campanha publicitária Jequiti Splash com Larissa Manoela — House Mazzutti",
-      "caption": "Campanha Jequiti Splash · direção criativa House Mazzutti"
+      "alt": "Campanha publicitária Jequiti Splash com Larissa Manoela — produção de arte e set design House Mazzutti",
+      "caption": "Campanha Jequiti Splash · set design House Mazzutti · Foto: Bruno Fonze"
     },
     "interior": [
       {
-        "src": "/images/blog/campanha-larissa-manoela-jequiti/01.webp",
+        "src": "/images/blog/campanha-larissa-manoela-jequiti/revistas-jequiti-larissa-manoela-campanha-house-mazzutti.webp",
         "fallback": "/images/produtora/beleza/jequiti-larissa-manoela/1.webp",
-        "alt": "Produção audiovisual e set design da House Mazzutti para campanha Jequiti",
-        "caption": "Set · direção de arte"
+        "alt": "Revistas da Jequiti com as fotos da campanha do body splash Larissa Manoela, feitas no set da House Mazzutti",
+        "caption": "A campanha nas revistas Jequiti · Foto: Bruno Fonze"
       },
       {
-        "src": "/images/blog/campanha-larissa-manoela-jequiti/02.webp",
+        "src": "/images/blog/campanha-larissa-manoela-jequiti/bastidor-equipe-set-jequiti-larissa-manoela-house-mazzutti.webp",
         "fallback": "/images/produtora/beleza/jequiti-larissa-manoela/2.webp",
-        "alt": "Frame da campanha publicitária Jequiti com Larissa Manoela",
-        "caption": "Foto e vídeo: Bruno Fonze / Monteiro Produtora"
+        "alt": "Larissa Manoela e a equipe reunida no set da campanha Jequiti Splash",
+        "caption": "Bastidor · a equipe no set"
       }
     ],
-    "respostaDireta": "A campanha da linha Splash da Jequiti com Larissa Manoela foi produzida com a Produtora House Mazzutti responsável pela direção criativa e set design. Quando uma marca aposta numa celebridade desse porte, o set precisa sustentar a presença — não competir com ela. Cada elemento visual foi construído para amplificar Larissa, proteger o posicionamento da Jequiti e entregar campanha com leitura clara de beleza e leveza.",
-    "intro": "Publicidade com celebridade não é sobre colocar um rosto famoso na frente da câmera. É sobre criar o ambiente visual certo para que aquele rosto entregue o que a marca precisa. Quando a Jequiti trouxe Larissa Manoela para a linha Splash, a pergunta não foi quem vamos escalar — foi como garantimos que cada frame entregue a percepção correta de produto, marca e presença. Foi exatamente aí que a Produtora House Mazzutti entrou.",
+    "respostaDireta": "Na campanha da linha Splash da Jequiti com Larissa Manoela, a House Mazzutti foi responsável pela produção de arte e pelo set design. O trabalho da casa foi construir o ambiente onde a campanha aconteceu: um cenário que traduzisse os atributos da linha — frescor, leveza e verão — e que desse espaço para a presença de Larissa, sem competir com ela.",
+    "intro": "Publicidade com celebridade não depende só de quem está na frente da câmera. Depende também do ambiente que recebe esse rosto. Quando a Jequiti trouxe Larissa Manoela para a linha Splash, o cenário precisava falar a língua do produto antes mesmo de o produto aparecer. Foi nessa camada que a House Mazzutti entrou: produção de arte e set design.",
     "sections": [
       {
-        "h2": "O que muda quando a estrela é grande",
+        "h2": "O papel da House Mazzutti nesta campanha",
         "paragraphs": [
-          "Larissa Manoela tem uma presença de mídia que precede qualquer set. Quando ela entra no frame, o público já carrega expectativas — sobre estética, sobre energia, sobre o que ela representa. O trabalho criativo não começa na câmera: começa em entender como aquela presença se conecta ao universo da Jequiti Splash.",
-          "Splash é uma linha de beleza com posicionamento de frescor, leveza e verão. Larissa carrega uma imagem pública que conversa diretamente com esses atributos. Mas congruência de perfil não garante campanha eficiente. Ela reduz o risco — o trabalho ainda precisa ser feito.",
-          "A tarefa da direção criativa foi definir como os dois universos — a presença de Larissa e o DNA da Jequiti Splash — seriam integrados em cada decisão de set: luz, cenário, direção de poses, paleta, movimento de câmera. Cada elemento, uma intenção. Nada por acidente."
+          "Uma campanha desse porte reúne várias frentes: criação, fotografia, vídeo, produção executiva, beleza, figurino e cenografia. Na Jequiti Splash, a House Mazzutti assinou a produção de arte e o set design — o desenho e a montagem do espaço onde as imagens foram feitas.",
+          "Foto e vídeo ficaram com Bruno Fonze e a Monteiro Produtora. Deixar esse crédito claro importa: em publicidade, cada frente responde por uma parte do resultado, e é assim que a casa apresenta o próprio trabalho."
         ]
       },
       {
         "h2": "Set design como narrativa de produto",
         "paragraphs": [
-          "Em campanhas de beleza, o set não é apenas cenário. É parte do argumento da marca. Quando o produto é leveza e frescor, o ambiente precisa respirar o mesmo. Cores frias, luz natural ou naturalizada, texturas que evocam brisa e verão — o set comunica antes do produto aparecer na tela.",
-          "Para a linha Splash, a direção de arte da House Mazzutti construiu um ambiente que falasse o mesmo idioma do produto: paleta limpa, profundidade de campo que criava sensação de espaço, movimentos de câmera que acompanhavam o ritmo da linha e não a pressionavam.",
-          "A regra que guiou cada decisão foi simples: o set sustenta a estrela, a estrela sustenta o produto, o produto sustenta a marca. Quando essa cadeia funciona, o resultado é uma campanha onde tudo parece natural — porque foi dirigido com precisão."
+          "Em campanhas de beleza, o set não é só fundo. É parte do argumento da marca. Quando o produto fala de leveza e frescor, o ambiente precisa transmitir o mesmo: paleta, materiais, texturas e objetos de cena comunicam antes que o produto entre em quadro.",
+          "Para a linha Splash, a produção de arte da House Mazzutti construiu um ambiente alinhado ao idioma do produto — limpo, luminoso e com espaço para a cena respirar. A regra foi simples: o cenário sustenta a estrela, a estrela sustenta o produto e o produto sustenta a marca."
         ]
       },
       {
-        "h2": "Publicidade que não sufoca o talento",
+        "h2": "Um cenário que não compete com o talento",
         "paragraphs": [
-          "Um erro recorrente em campanhas com celebridade é sobrecarregar o set de brand cues a ponto de sufocar a naturalidade do talento. A marca quer marcar presença. O criativo quer entregar a campanha. E o talento perde espaço para ser quem é — que é exatamente o que foi contratado.",
-          "A direção da House Mazzutti operou na lógica inversa: quanto mais espaço Larissa tinha para habitar o ambiente, mais genuína ficava a leitura. A performance não foi forçada — foi facilitada. A câmera esperou. A luz preparou. O set estava pronto antes que ela entrasse.",
-          "O resultado dessa escolha aparece no material final: frames onde Larissa existe no ambiente da Jequiti sem parecer posada, sem parecer encenada. Publicidade que funciona porque parece verdadeira."
+          "Um erro comum em campanhas com celebridade é encher o set de elementos de marca até sufocar a naturalidade de quem foi contratado. O cenário passa a disputar atenção com o rosto que deveria valorizar.",
+          "A escolha da House Mazzutti foi a inversa: um set pensado para dar espaço. Quanto mais limpo e coerente o ambiente, mais a presença de Larissa e o produto aparecem. O cenário trabalha em silêncio — e é exatamente por isso que funciona."
         ]
       },
       {
-        "h2": "A lógica da campanha de beleza premium",
+        "h2": "O que a produção de arte resolve numa campanha de beleza",
         "paragraphs": [
-          "Campanhas de beleza têm uma gramática própria: o produto precisa aparecer como extensão natural do talento, não como objeto externo que ele está segurando. Isso exige direção de gestos, timing de produto em cena, angulação que valorize tanto o talento quanto o packaging.",
-          "Para Splash, isso significou trabalhar cada transição de cena com cuidado: quando o produto entra no frame, como entra, com que luz e em que momento da narrativa. Não basta ter produto bonito e talento carismático — é preciso que os dois se encontrem no momento certo da cena.",
-          "É essa direção de detalhe — invisível para o espectador, mas decisiva para o resultado — que separa uma campanha de beleza que performa de uma que apenas existe."
+          "Produção de arte é a frente que transforma o conceito em objetos reais: escolha e compra de materiais, construção de cenário, objetos de cena, acabamento, montagem e desmontagem. É também quem garante que tudo esteja pronto, no lugar e coerente com a marca quando a equipe de câmera chega.",
+          "Em beleza, esse cuidado aparece nos detalhes: superfícies que valorizam o produto, cores que não brigam com a embalagem, um espaço onde o produto entra em cena com naturalidade. É um trabalho pouco visível para o público, mas decisivo para o resultado."
         ]
       },
       {
         "h2": "O que este projeto representa como referência",
         "paragraphs": [
-          "A campanha Jequiti com Larissa Manoela é uma referência de como direção criativa e produção executiva integradas produzem resultados mais sólidos. Não houve separação entre quem pensou o set e quem operou o set — a intenção criativa esteve presente do briefing ao frame final.",
-          "Para marcas de beleza e consumo que buscam campanhas com celebridades, o projeto demonstra que o valor não está apenas em quem aparece na câmera. Está em quem dirige o que acontece antes e depois da câmera ligar.",
-          "A House Mazzutti entrega essa camada de direção criativa integrada à produção executiva — porque é a única forma de garantir que o investimento em talento se converta em campanha que performa."
+          "A campanha Jequiti com Larissa Manoela mostra o valor de um set design bem resolvido numa produção com muitas frentes. Quando o ambiente está certo, fotografia, vídeo e talento encontram um espaço pronto para trabalhar.",
+          "Para marcas de beleza e consumo, a lição é que o cenário também é estratégia. A House Mazzutti atua nessa camada — produção de arte e set design — para que o investimento em talento e produção chegue à tela com coerência de marca."
         ]
       }
     ],
-    "citacao": "Quando a estrela é grande, o set precisa ser maior do que ela — sem aparecer.",
+    "citacao": "Quando a estrela é grande, o cenário precisa estar à altura dela — sem aparecer mais do que ela.",
     "faq": [
       {
-        "q": "Como foi a produção da campanha Jequiti com Larissa Manoela?",
-        "a": "A House Mazzutti foi responsável pela direção criativa e set design da campanha da linha Splash. O set foi construído para sustentar a presença de Larissa enquanto entregava os atributos de produto da Jequiti: frescor, leveza e verão. Cada decisão de luz, paleta e composição foi calculada para que os dois universos — talento e marca — se integrassem com naturalidade."
+        "q": "Qual foi o papel da House Mazzutti na campanha Jequiti com Larissa Manoela?",
+        "a": "A House Mazzutti foi responsável pela produção de arte e pelo set design da campanha da linha Splash. O cenário foi pensado para traduzir os atributos do produto — frescor, leveza e verão — e dar espaço para a presença de Larissa Manoela. Foto e vídeo foram de Bruno Fonze e da Monteiro Produtora."
       },
       {
-        "q": "O que diferencia uma campanha com celebridade bem dirigida?",
-        "a": "A diferença está em quem cria o ambiente para o talento — não apenas quem posiciona o produto. Uma campanha com celebridade bem dirigida tem o set como argumento: cada elemento visual comunica a marca antes mesmo do produto aparecer. Quando isso funciona, o talento existe no ambiente da marca com naturalidade, não como objeto inserido numa cena."
+        "q": "O que é set design em uma campanha publicitária?",
+        "a": "É o desenho e a construção do ambiente onde a campanha é fotografada ou filmada: paleta, materiais, móveis, objetos de cena e acabamento. Em beleza, o set comunica os atributos do produto antes mesmo de ele aparecer em quadro."
       },
       {
-        "q": "A Produtora House Mazzutti faz campanhas de beleza e cosméticos?",
-        "a": "Sim. A Produtora HMZT tem experiência em campanhas de beleza, cosméticos e moda — segmentos que exigem gramática visual específica: luz que valorize produto e talento ao mesmo tempo, direção de gestos e timing de produto em cena. O portfólio inclui trabalhos para Jequiti, WePink e outras marcas do setor."
+        "q": "A House Mazzutti faz produção de arte e cenografia para campanhas de beleza e cosméticos?",
+        "a": "Sim. A House Mazzutti atua em produção de arte e set design para campanhas de beleza, cosméticos e moda, com trabalhos para marcas como Jequiti e WePink, entre outras do setor."
       },
       {
-        "q": "Como funciona a direção criativa integrada à produção na House Mazzutti?",
-        "a": "Na HMZT, quem pensa o conceito acompanha o set. Não há separação entre direção criativa e produção executiva — a intenção criativa está presente do briefing ao frame final. Isso reduz retrabalho, protege o conceito original e garante que o master entregue a mesma temperatura do briefing."
-      },
-      {
-        "q": "Qual o diferencial da Produtora HMZT em campanhas publicitárias?",
-        "a": "Direção criativa autoral com produção executiva integrada. Não atuamos apenas como estrutura de set — atuamos como parceiro de posicionamento da marca dentro do projeto. O resultado é uma campanha onde tudo está alinhado: conceito, set, talento, produto e narrativa."
+        "q": "O que a produção de arte faz em uma campanha?",
+        "a": "Transforma o conceito em objetos reais: pesquisa e compra de materiais, construção de cenário, objetos de cena, montagem, ajustes no dia de gravação e desmontagem. É quem garante que o set esteja pronto e coerente com a marca quando a equipe de câmera chega."
       }
     ],
-    "conclusao": "Publicidade de alto impacto não é sobre orçamento — é sobre direção. Quando o ambiente é construído com precisão, o talento entrega com naturalidade e o produto emerge com força. Foi exatamente isso que a House Mazzutti entregou na campanha Jequiti com Larissa Manoela. Um set que sustentou a estrela sem aparecer."
+    "conclusao": "Publicidade de alto impacto depende de muitas frentes trabalhando juntas. Na campanha Jequiti com Larissa Manoela, a parte da House Mazzutti foi o set: a produção de arte e o design de um ambiente que sustentou a estrela e o produto sem disputar atenção com eles."
   },
   "fashion-film-joias-barbara-porto": {
     "categoria": "Produtora — Editorial",
