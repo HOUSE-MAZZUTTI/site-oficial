@@ -4711,8 +4711,23 @@ export const articles = {
     "keywords": "live commerce, Eudora Niina Secrets, Shopee live, produção audiovisual, live de beleza, lançamento de produto, direção de live, House Mazzutti Produtora",
     "data": "Agosto 2026",
     "categoria": "Produtora — Publicidade",
-    "cover": null,
-    "interior": [],
+    "cover": {
+      "src": "/images/blog/live-commerce-beleza/live-commerce-beleza-live-e-set-capa-house-mazzutti.webp",
+      "alt": "Live de beleza vista pela tela do celular no ring light e apresentadora no set espelhado da House Mazzutti",
+      "caption": "Live commerce de beleza · a transmissão e o set · produção House Mazzutti"
+    },
+    "interior": [
+      {
+        "src": "/images/blog/live-commerce-beleza/apresentadoras-prova-de-figurino-live-commerce-house-mazzutti.webp",
+        "alt": "Apresentadoras ajustando o figurino antes de entrar ao vivo",
+        "caption": "Prova de figurino antes de a câmera ligar"
+      },
+      {
+        "src": "/images/blog/live-commerce-beleza/bastidor-roteiro-blocos-live-commerce-house-mazzutti.webp",
+        "alt": "Roteiro da live organizado em blocos de papel no chão do estúdio enquanto a maquiagem acontece ao fundo",
+        "caption": "Bastidor · o roteiro da live dividido em blocos"
+      }
+    ],
     "respostaDireta": "Uma live que vende é uma produção audiovisual com roteiro, ritmo, direção de apresentação e timing de lançamento definidos antes de a câmera ligar. Uma live que apenas transmite é uma conversa sem estrutura diante de uma vitrine digital. A diferença não está no criador nem na plataforma — está na direção que organiza cada minuto da transmissão em função de uma curva de decisão de compra.",
     "titulo": "Live commerce não é transmissão. É produção.",
     "subtitulo": "A live da Eudora com Niina Secrets na Shopee fechou três pedidos por minuto em três horas. O que explica o número não é o alcance — é a direção.",
