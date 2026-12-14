@@ -36,6 +36,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Blog (slugs duplicados e imagens que não existem)
+        run: npm run check:blog
+
       - name: Lint
         run: npm run lint --if-present
 
