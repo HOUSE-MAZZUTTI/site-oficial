@@ -4047,23 +4047,23 @@ export const articles = {
     'vídeo de moda editorial',
   ],
   cover: {
-    "src": "/images/blog/fashion-film-colecao/set-fashion-film-bastidor-house-mazzutti.webp",
+    "src": "/images/blog/fashion-film-colecao/bastidor-e-monitor-fashion-film-house-mazzutti.webp",
     "fallback": "/images/blog/editorial-moda-narrativa/editorial-moda-narrativa-visual-fashion-direction-house-mazzutti.webp",
-    "alt": "Bastidor de fashion film — equipe, luz e cenário montados no estúdio pela Produtora House Mazzutti",
-    "caption": "Bastidor · set de fashion film"
+    "alt": "Bastidor de fashion film — equipe no set e o close de beleza conferido no monitor, Produtora House Mazzutti",
+    "caption": "Bastidor · set e monitor do fashion film"
   },
   interior: [
     {
-      "src": "/images/blog/fashion-film-colecao/fashion-film-set-movimento-figurino-house-mazzutti.webp",
+      "src": "/images/blog/fashion-film-colecao/set-vazio-luz-fashion-film-house-mazzutti.webp",
       "fallback": "/images/blog/editorial-moda-narrativa/lookbook-editorial-direcao-arte-house-mazzutti.webp",
-      "alt": "Set de fashion film — câmera em trilho, luz suspensa e modelo em plataforma giratória, produção House Mazzutti",
-      "caption": "Set · movimento, figurino e câmera em trilho"
+      "alt": "Estúdio com luz, câmera em trilho e fundo infinito montados antes da gravação do fashion film — House Mazzutti",
+      "caption": "Set montado · luz e câmera antes da gravação"
     },
     {
-      "src": "/images/blog/fashion-film-colecao/fashion-film-monitor-close-beleza-house-mazzutti.webp",
+      "src": "/images/blog/fashion-film-colecao/fashion-film-set-movimento-figurino-house-mazzutti.webp",
       "fallback": "/images/blog/editorial-moda-narrativa/fashion-film-marca-moda-house-mazzutti.webp",
-      "alt": "Monitor de vídeo no set mostrando o close de beleza do fashion film — Produtora House Mazzutti",
-      "caption": "Monitor · o close conferido em tempo real"
+      "alt": "Set de fashion film — câmera em trilho, luz suspensa e modelo em plataforma giratória, produção House Mazzutti",
+      "caption": "Set · movimento, figurino e câmera em trilho"
     }
   ],
   citacao: 'Um fashion film não mostra a coleção. Ele decide como a coleção vai ser lida quando alguém finalmente olhar uma peça de perto.',
