@@ -4047,7 +4047,7 @@ export const articles = {
     'vídeo de moda editorial',
   ],
   cover: {
-    "src": "/images/blog/fashion-film-colecao/bastidor-e-monitor-fashion-film-house-mazzutti.webp",
+    "src": "/images/blog/fashion-film-colecao/bastidor-e-monitor-fashion-film-hd-house-mazzutti.webp",
     "fallback": "/images/blog/editorial-moda-narrativa/editorial-moda-narrativa-visual-fashion-direction-house-mazzutti.webp",
     "alt": "Bastidor de fashion film — equipe no set e o close de beleza conferido no monitor, Produtora House Mazzutti",
     "caption": "Bastidor · set e monitor do fashion film"
