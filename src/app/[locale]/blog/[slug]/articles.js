@@ -4047,23 +4047,23 @@ export const articles = {
     'vídeo de moda editorial',
   ],
   cover: {
-    "src": "/images/blog/fashion-film-colecao/fashion-film-lancamento-colecao-house-mazzutti.webp",
+    "src": "/images/blog/fashion-film-colecao/set-fashion-film-bastidor-house-mazzutti.webp",
     "fallback": "/images/blog/editorial-moda-narrativa/editorial-moda-narrativa-visual-fashion-direction-house-mazzutti.webp",
-    "alt": "Fashion film para lançamento de coleção de moda — Produtora House Mazzutti São Paulo",
-    "caption": "Fashion film · lançamento de coleção"
+    "alt": "Bastidor de fashion film — equipe, luz e cenário montados no estúdio pela Produtora House Mazzutti",
+    "caption": "Bastidor · set de fashion film"
   },
   interior: [
     {
-      "src": "/images/blog/fashion-film-colecao/producao-fashion-film-moda-set-house-mazzutti.webp",
+      "src": "/images/blog/fashion-film-colecao/fashion-film-set-movimento-figurino-house-mazzutti.webp",
       "fallback": "/images/blog/editorial-moda-narrativa/lookbook-editorial-direcao-arte-house-mazzutti.webp",
-      "alt": "Produção de fashion film no set — direção criativa e elenco selecionado House Mazzutti",
-      "caption": "Set de fashion film · direção criativa"
+      "alt": "Set de fashion film — câmera em trilho, luz suspensa e modelo em plataforma giratória, produção House Mazzutti",
+      "caption": "Set · movimento, figurino e câmera em trilho"
     },
     {
-      "src": "/images/blog/fashion-film-colecao/fashion-film-resultado-editorial-house-mazzutti.webp",
+      "src": "/images/blog/fashion-film-colecao/fashion-film-monitor-close-beleza-house-mazzutti.webp",
       "fallback": "/images/blog/editorial-moda-narrativa/fashion-film-marca-moda-house-mazzutti.webp",
-      "alt": "Resultado de fashion film para coleção de moda — House Mazzutti Produtora São Paulo",
-      "caption": "Entrega final · fashion film de coleção"
+      "alt": "Monitor de vídeo no set mostrando o close de beleza do fashion film — Produtora House Mazzutti",
+      "caption": "Monitor · o close conferido em tempo real"
     }
   ],
   citacao: 'Um fashion film não mostra a coleção. Ele decide como a coleção vai ser lida quando alguém finalmente olhar uma peça de perto.',
