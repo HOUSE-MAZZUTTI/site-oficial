@@ -22,7 +22,7 @@ export const articles = {
     "data": "Novembro 2026",
     "cover": null,
     "interior": null,
-    "respostaDireta": "A House Mazzutti está tendo seu nome usado indevidamente por criminosos que oferecem falsos castings, campanhas publicitárias, sessões de fotos e cachês — sobretudo a mulheres acima de 50 anos em São Paulo e, agora, em Sorocaba — e depois pedem Pix, dados bancários ou cadastros pagos. A House Mazzutti não aborda pessoas na rua nem pela internet para agendar produções, não cobra para ninguém participar de casting e só se comunica pelos canais oficiais: site housemazzutti.com, WhatsApp +55 11 95234-7533, contato@housemazzutti.com e @housemazzutti. Se alguém usar nosso nome fora desses canais, é golpe: não pague, guarde os prints, registre boletim de ocorrência e fale conosco.",
+    "respostaDireta": "A House Mazzutti está tendo seu nome usado indevidamente por criminosos que oferecem falsos castings, campanhas publicitárias, sessões de fotos e cachês — sobretudo a mulheres acima de 50 anos em São Paulo e, agora, em Sorocaba — e depois pedem Pix, dados bancários ou cadastros pagos. A House Mazzutti não aborda pessoas na rua para agendar produções, não cobra para ninguém participar de casting e só se comunica pelos canais oficiais: site housemazzutti.com, WhatsApp +55 11 95234-7533, contato@housemazzutti.com e @housemazzutti. Se alguém usar nosso nome fora desses canais, é golpe: não pague, guarde os prints, registre boletim de ocorrência e fale conosco.",
     "intro": "Existe uma campanha rodando em São Paulo com o nome da House Mazzutti. Ela tem convite, tem locação, tem até sessão de fotos. Só não tem a House Mazzutti. Há quase 60 dias, recebemos mensagens que nenhuma marca gostaria de receber: mulheres acima de 50, 60 anos — e suas filhas, seus responsáveis legais — perguntando se somos nós que estamos contratando, fotografando, filmando, marcando encontros em apartamentos, shoppings e lugares públicos. Não somos. Nunca fomos. E este texto existe para que você não precise descobrir isso do pior jeito.",
     "sections": [
       {
@@ -55,7 +55,7 @@ export const articles = {
         "h2": "Como a House Mazzutti trabalha — e como não trabalha",
         "paragraphs": [
           "A House Mazzutti existe há dez anos. Nosso CNPJ nasceu em Minas Gerais, mudou-se para São Paulo e hoje sustenta duas frentes de negócio. Na Agência, fazemos marketing, assessoria e consultoria de marketing pessoal e branding para empresas e pessoas. Na Produtora, dirigimos campanhas, sets de publicidade e construímos audiovisual para marcas e pessoas. É uma casa construída sobre reputação — e reputação não se terceiriza para quem não conhecemos.",
-          "Nós não abordamos pessoas na rua. Não abordamos pessoas pela internet para agendar produções. Não cobramos para ninguém participar de casting, não pedimos Pix para cadastro e não pedimos dados bancários com promessa de depósito. Esse não é, nem nunca foi, o nosso perfil de trabalho.",
+          "Nós não abordamos pessoas na rua para agendar produções. Não cobramos para ninguém participar de casting, não pedimos Pix para cadastro e não pedimos dados bancários com promessa de depósito. Esse não é, nem nunca foi, o nosso perfil de trabalho.",
           "Nosso casting é interno. Trabalhamos com indicações, relações construídas ao longo de anos e com pessoas sérias que se cadastram por iniciativa própria em nosso site ou em nossas redes sociais: modelos, criadores, artistas e profissionais de moda, beleza, audiovisual, publicidade, comunicação e marketing.",
           "Nosso público recebe e-mails, newsletters e informações apenas quando se cadastrou em nossas plataformas. Se você nunca se cadastrou e recebeu uma proposta “da House Mazzutti”, desconfie.",
           "Não temos qualquer relação com as pessoas que estão usando nosso nome para vender produtos, fechar publicidades, fazer fotos ou oferecer serviços de publicidade e comunicação. Não as conhecemos, não somos responsáveis por elas e nunca fomos."
@@ -99,7 +99,7 @@ export const articles = {
     "faq": [
       {
         "q": "A House Mazzutti está fazendo casting ou contratando pessoas por mensagem?",
-        "a": "Não. A House Mazzutti não aborda pessoas na rua nem pela internet para agendar produções. Nosso casting é interno, feito por indicação, relações de trabalho e cadastros que as próprias pessoas fazem em nosso site ou redes sociais. Qualquer convite fora dos canais oficiais que use nosso nome é golpe."
+        "a": "A House Mazzutti não aborda pessoas na rua para agendar produções. Nosso casting é interno, feito por indicação, relações de trabalho e cadastros que as próprias pessoas fazem em nosso site ou redes sociais. Qualquer convite fora dos canais oficiais que use nosso nome é golpe."
       },
       {
         "q": "A House Mazzutti cobra taxa de cadastro, book ou Pix para participar de casting?",
