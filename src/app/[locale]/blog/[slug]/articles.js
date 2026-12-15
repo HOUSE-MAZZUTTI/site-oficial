@@ -6382,9 +6382,9 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     ],
     data: 'Agosto 2026',
     cover: {
-      src: '/images/blog/o-que-e-fashion-film/set-fashion-film-cenario-praia-estudio-house-mazzutti-capa.webp',
-      alt: 'Estúdio montado para fashion film com cenário de praia, areia no chão e luz',
-      caption: 'Set de fashion film · cenário de praia construído em estúdio · House Mazzutti',
+      src: '/images/blog/o-que-e-fashion-film/captacao-modelo-cenario-praia-fashion-film-house-mazzutti-capa.webp',
+      alt: 'Fotógrafo captando a modelo no cenário de praia construído em estúdio',
+      caption: 'Captação de fashion film · cenário de praia construído em estúdio · House Mazzutti',
     },
     interior: [
       {
@@ -6393,9 +6393,9 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
         caption: 'Figurino pronto antes de a câmera ligar',
       },
       {
-        src: '/images/blog/o-que-e-fashion-film/captacao-fashion-film-modelo-cenario-praia-house-mazzutti.webp',
-        alt: 'Fotógrafo e equipe captando a modelo no cenário de praia em estúdio',
-        caption: 'Captação · modelo no cenário de praia',
+        src: '/images/blog/o-que-e-fashion-film/cenario-praia-estudio-fashion-film-house-mazzutti.webp',
+        alt: 'Cenário de praia com areia montado no estúdio antes da gravação',
+        caption: 'O cenário pronto, antes da equipe entrar',
       },
     ],
     respostaDireta: 'Fashion film é uma peça audiovisual de curta duração que usa gramática de cinema — narrativa, direção de fotografia, montagem com tempo dramático — para construir o território simbólico de uma marca de moda, em vez de descrever produto. Ele vende sem parecer propaganda porque não faz pedido: cria desejo por associação, não por argumento. Na Produtora da House Mazzutti, todo fashion film nasce de uma tese de marca antes de virar roteiro.',
