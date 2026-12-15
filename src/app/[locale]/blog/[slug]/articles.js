@@ -6381,8 +6381,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'narrativa de marca em vídeo', 'produtora audiovisual de moda',
     ],
     data: 'Agosto 2026',
-    cover: null,
-    interior: null,
+    cover: {
+      src: '/images/blog/o-que-e-fashion-film/set-fashion-film-cenario-praia-estudio-house-mazzutti-capa.webp',
+      alt: 'Estúdio montado para fashion film com cenário de praia, areia no chão e luz',
+      caption: 'Set de fashion film · cenário de praia construído em estúdio · House Mazzutti',
+    },
+    interior: [
+      {
+        src: '/images/blog/o-que-e-fashion-film/arara-figurino-set-fashion-film-praia-house-mazzutti.webp',
+        alt: 'Arara de figurino e vaporizador de roupas diante do cenário de praia no set',
+        caption: 'Figurino pronto antes de a câmera ligar',
+      },
+      {
+        src: '/images/blog/o-que-e-fashion-film/captacao-fashion-film-modelo-cenario-praia-house-mazzutti.webp',
+        alt: 'Fotógrafo e equipe captando a modelo no cenário de praia em estúdio',
+        caption: 'Captação · modelo no cenário de praia',
+      },
+    ],
     respostaDireta: 'Fashion film é uma peça audiovisual de curta duração que usa gramática de cinema — narrativa, direção de fotografia, montagem com tempo dramático — para construir o território simbólico de uma marca de moda, em vez de descrever produto. Ele vende sem parecer propaganda porque não faz pedido: cria desejo por associação, não por argumento. Na Produtora da House Mazzutti, todo fashion film nasce de uma tese de marca antes de virar roteiro.',
     intro: 'Existe um tipo de peça que o público assiste até o fim sem perceber que está diante de uma campanha. Não porque foi enganado — porque não foi interrompido. Fashion film é isso: um filme que não pede nada e, exatamente por não pedir, consegue algo que nenhum anúncio consegue. Ele instala uma percepção. E percepção instalada dura mais que qualquer clique. O problema é que o formato virou moda antes de virar método: muita marca produz um vídeo bonito de roupa, chama de fashion film e se pergunta por que nada aconteceu depois. A diferença entre uma coisa e outra não está no orçamento. Está na tese.',
     sections: [
