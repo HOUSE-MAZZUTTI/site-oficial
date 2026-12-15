@@ -5852,7 +5852,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'narrativa de marca', 'posicionamento de marca', 'branding estratégico',
       'campanha de marca', 'produção audiovisual para marcas', 'arquitetura de marca',
     ],
-    cover: null,
+    cover: {
+      src: '/images/blog/fashion-film-vs-reels/fashion-film-e-reels-set-e-celular-house-mazzutti-capa.webp',
+      alt: 'À esquerda, set de fashion film com fotógrafo, modelo e monitor; à direita, celular no tripé transmitindo ao vivo no feed',
+      caption: 'Fashion film e Reels · dois formatos, duas funções · House Mazzutti',
+    },
     interior: [],
     citacao: 'Fashion film define quem a marca é. Reel define com que frequência ela é lembrada. Trocar as funções é o erro mais caro do audiovisual de marca.',
     respostaDireta: 'Fashion film e Reels não competem — são camadas distintas de uma mesma arquitetura de marca. Fashion film constrói território simbólico: usa gramática de cinema, dura minutos, sobrevive fora da plataforma e posiciona o universo da marca. Reel de marca é unidade de presença: ocupa espaço mental com frequência, dura segundos e serve à circulação. A decisão entre os dois não é de orçamento — é de objetivo. Marca que quer posicionar precisa de fashion film primeiro; marca que quer frequência, de Reels. A maioria precisa dos dois, em proporções diferentes por fase.',
