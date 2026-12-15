@@ -5107,23 +5107,20 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     keywords: ['WePink produção executiva', 'Jequiti set design', 'produtora beleza São Paulo', 'House Mazzutti cases', 'produção de arte campanha'],
     data: 'Agosto 2026',
     cover: {
-      src: '/images/blog/wepink-jequiti-sp/campanha-beleza-wepink-jequiti-house-mazzutti.webp',
-      fallback: '/images/blog/campanha-wepink-virginia-fonseca/cover.webp',
-      alt: 'Bastidor de campanha de beleza em São Paulo com produção da House Mazzutti',
-      caption: 'Bastidor de campanha de beleza · Produtora HMZT',
+      src: '/images/blog/wepink-jequiti-sp/campanhas-jequiti-ana-castela-wepink-virginia-versiani-capa-house-mazzutti.webp',
+      alt: 'Ana Castela na campanha Jequiti e Virginia Fonseca com Gabriela Versiani na campanha WePink',
+      caption: 'Jequiti · Ana Castela, set design House Mazzutti, foto Bruno Fonze | WePink · Virginia Fonseca e Gabriela Versiani, produção executiva House Mazzutti, foto Ita Mazzutti',
     },
     interior: [
       {
-        src: '/images/blog/wepink-jequiti-sp/producao-campanha-celebridade-house-mazzutti-sp.webp',
-        fallback: '/images/blog/campanha-wepink-virginia-fonseca/01.webp',
-        alt: 'Set de campanha de beleza com celebridade em São Paulo, com produção da House Mazzutti',
-        caption: 'Set de produção · campanha de beleza em SP',
+        src: '/images/blog/wepink-jequiti-sp/bastidor-set-campanha-jequiti-ana-castela-house-mazzutti.webp',
+        alt: 'Vista de cima do set da campanha Jequiti com Ana Castela, com palco iluminado, sofá chesterfield e equipe',
+        caption: 'Bastidor · set da campanha Jequiti com Ana Castela',
       },
       {
-        src: '/images/blog/wepink-jequiti-sp/direcao-criativa-moda-beleza-angelo-mazzutti.webp',
-        fallback: '/images/blog/campanha-larissa-manoela-jequiti/02.webp',
-        alt: 'Ângelo Mazzutti no set de uma campanha de beleza',
-        caption: 'Ângelo Mazzutti no set',
+        src: '/images/blog/wepink-jequiti-sp/bastidor-set-wepink-cadeira-diretor-house-mazzutti.webp',
+        alt: 'Cenário rosa da WePink no estúdio com cadeira de diretor à frente',
+        caption: 'Bastidor · set da campanha WePink',
       },
     ],
     respostaDireta:
