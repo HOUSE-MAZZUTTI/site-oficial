@@ -3779,25 +3779,11 @@ export const articles = {
     'House Mazzutti',
   ],
   cover: {
-    "src": "/images/blog/quanto-custa-video/quanto-custa-video-institucional-2025-house-mazzutti.webp",
-    "fallback": "/images/blog/editorial-moda-narrativa/fashion-film-marca-moda-house-mazzutti.webp",
-    "alt": "Vídeo institucional profissional em São Paulo — custo e investimento 2025 House Mazzutti",
-    "caption": "Produção audiovisual institucional · HMZT"
+    "src": "/images/blog/quanto-custa-video/video-institucional-briefing-e-edicao-house-mazzutti-capa.webp",
+    "alt": "Alinhamento com a equipe antes da gravação e edição do vídeo na ilha da House Mazzutti",
+    "caption": "Do alinhamento à edição · Produtora House Mazzutti"
   },
-  interior: [
-    {
-      "src": "/images/blog/quanto-custa-video/set-producao-video-institucional-house-mazzutti.webp",
-      "fallback": "/images/blog/editorial-moda-narrativa/lookbook-editorial-direcao-arte-house-mazzutti.webp",
-      "alt": "Set de produção de vídeo institucional profissional — Produtora House Mazzutti São Paulo",
-      "caption": "Set de produção · equipe técnica HMZT"
-    },
-    {
-      "src": "/images/blog/quanto-custa-video/resultado-video-institucional-premium-house-mazzutti.webp",
-      "fallback": "/images/blog/editorial-performance/imagem-ecommerce-premium-conversao-house-mazzutti.webp",
-      "alt": "Resultado de vídeo institucional com direção criativa — House Mazzutti Produtora São Paulo",
-      "caption": "Entrega final · vídeo institucional premium"
-    }
-  ],
+  interior: [],
   citacao: 'Vídeo institucional caro é o que ninguém assiste. O preço só vira despesa quando a peça não muda percepção nenhuma.',
   respostaDireta: "Um vídeo institucional profissional em São Paulo custa entre R$ 8.000 e R$ 80.000+, dependendo do escopo: duração, número de diárias de filmagem, equipe técnica, locações, atores/talentos, animação e pós-produção. O que mais define o preço não é a câmera nem o número de horas de edição — é a profundidade da concepção criativa e a qualidade da execução em cada fase.",
   intro: 'A pergunta chega sempre na mesma ordem: primeiro o preço, depois o prazo, e só no fim — quando chega — o objetivo. Vou inverter a ordem aqui. Não porque seja mais elegante, mas porque é a única sequência que produz um número confiável. Este texto entrega faixas reais de investimento praticadas no Brasil, explica o que sustenta cada uma delas e ensina a ler um orçamento de produção audiovisual sem depender da boa-fé de quem o assina. Escrevo como quem já enviou propostas de cinco dígitos e como quem já recusou projetos que não deveriam existir naquele momento.',
