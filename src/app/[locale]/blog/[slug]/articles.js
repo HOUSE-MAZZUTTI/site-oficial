@@ -5100,95 +5100,95 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
 },
   'quem-dirige-campanhas-wepink-jequiti-sp': {
     categoria: 'Produtora — Cases',
-    titulo: 'Quem dirige campanhas para WePink e Jequiti em São Paulo',
-    metaTitle: 'Produtora de campanhas WePink e Jequiti em SP | House Mazzutti',
+    titulo: 'WePink e Jequiti em São Paulo: o que a House Mazzutti entrega nos bastidores dessas campanhas',
+    metaTitle: 'Produção executiva e set design para WePink e Jequiti em SP | House Mazzutti',
     metaDescription:
-      'A House Mazzutti é a produtora por trás das campanhas de beleza WePink e Jequiti em São Paulo. Conheça o processo de direção criativa de Ângelo Mazzutti.',
-    keywords: ['WePink produtora', 'Jequiti campanha SP', 'produtora beleza São Paulo', 'House Mazzutti cases', 'Ângelo Mazzutti'],
+      'A House Mazzutti fez a produção executiva de campanhas WePink e a produção de arte e o set design de campanhas Jequiti em São Paulo. Entenda o papel de cada frente no resultado.',
+    keywords: ['WePink produção executiva', 'Jequiti set design', 'produtora beleza São Paulo', 'House Mazzutti cases', 'produção de arte campanha'],
     data: 'Agosto 2026',
     cover: {
       src: '/images/blog/wepink-jequiti-sp/campanha-beleza-wepink-jequiti-house-mazzutti.webp',
       fallback: '/images/blog/campanha-wepink-virginia-fonseca/cover.webp',
-      alt: 'Direção criativa de campanha de beleza em São Paulo pela House Mazzutti',
-      caption: 'Direção criativa de campanha — Produtora HMZT',
+      alt: 'Bastidor de campanha de beleza em São Paulo com produção da House Mazzutti',
+      caption: 'Bastidor de campanha de beleza · Produtora HMZT',
     },
     interior: [
       {
         src: '/images/blog/wepink-jequiti-sp/producao-campanha-celebridade-house-mazzutti-sp.webp',
         fallback: '/images/blog/campanha-wepink-virginia-fonseca/01.webp',
-        alt: 'Set de produção de campanha com celebridade dirigida pela House Mazzutti em São Paulo',
-        caption: 'Set de produção · campanha beleza SP',
+        alt: 'Set de campanha de beleza com celebridade em São Paulo, com produção da House Mazzutti',
+        caption: 'Set de produção · campanha de beleza em SP',
       },
       {
         src: '/images/blog/wepink-jequiti-sp/direcao-criativa-moda-beleza-angelo-mazzutti.webp',
         fallback: '/images/blog/campanha-larissa-manoela-jequiti/02.webp',
-        alt: 'Ângelo Mazzutti na direção criativa de campanha de moda e beleza',
-        caption: 'Ângelo Mazzutti · direção criativa',
+        alt: 'Ângelo Mazzutti no set de uma campanha de beleza',
+        caption: 'Ângelo Mazzutti no set',
       },
     ],
     respostaDireta:
-      'A House Mazzutti, dirigida por Ângelo Mazzutti, é a produtora executiva e de direção criativa por trás das campanhas de beleza WePink e Jequiti em São Paulo. Do briefing ao master, sob uma única direção.',
+      'A direção das campanhas WePink e Jequiti é das próprias marcas e de suas agências. A House Mazzutti entrou em frentes específicas: produção executiva em campanhas WePink e produção de arte e set design em campanhas Jequiti, em São Paulo.',
     intro:
-      'No mercado de beleza, a produção de uma campanha com celebridade exige mais do que equipe e orçamento. Exige uma direção que entenda a linguagem da marca, o peso da personalidade envolvida e a precisão técnica necessária para transformar tudo isso em imagens que vendem. É nesse território que a House Mazzutti opera há anos — e onde cases como WePink e Jequiti se tornaram referência no portfólio da produtora.',
+      'Toda campanha de beleza com celebridade tem uma camada que o público não vê: a estrutura que faz o set acontecer e o espaço onde a imagem é construída. A direção criativa define o que a campanha diz. Mas é a produção executiva que garante que o dia de set exista, e é a produção de arte que dá corpo físico ao conceito. Nos cases WePink e Jequiti, foi nessas duas frentes que a House Mazzutti trabalhou.',
     sections: [
       {
-        h2: 'Como a House Mazzutti entrou nos grandes cases de beleza',
+        h2: 'Cada campanha tem uma direção. E várias frentes de execução',
         paragraphs: [
-          'A entrada da House Mazzutti no segmento de beleza não aconteceu por acaso. Marcas como WePink e Jequiti buscam produtoras que consigam traduzir posicionamento de marca em imagem com precisão comercial — sem perder a energia que define a personalidade de cada campanha.',
-          'O histórico de Ângelo Mazzutti em direção criativa para moda e beleza, construído ao longo de duas décadas em São Paulo, criou o terreno para esses projetos. A produtora reúne numa única estrutura o que essas campanhas precisam: direção de imagem, produção executiva e gestão criativa do briefing ao entregável final.',
+          'Campanhas de grandes marcas de beleza raramente saem de uma única empresa. A marca e sua agência definem conceito e direção; em volta delas, produtoras e especialistas assumem frentes específicas: produção executiva, produção de arte, cenografia, fotografia, vídeo, beleza, figurino.',
+          'Entender esse desenho é o que permite a uma produtora entrar em projetos desse porte. A House Mazzutti não precisa assinar a campanha inteira para ser decisiva nela. Precisa entregar a sua frente com o mesmo nível de exigência da marca que está no topo do projeto.',
         ],
       },
       {
-        h2: 'O processo de direção criativa em campanhas de celebridade',
+        h2: 'WePink: produção executiva',
         paragraphs: [
-          'Campanhas com celebridades têm um nível de complexidade específico: a imagem da marca precisa conviver com a imagem pública da personalidade, sem que uma apague a outra. Ângelo Mazzutti conduz esse processo a partir do conceito — definindo o território visual da campanha antes que qualquer câmera entre no set.',
-          'O briefing é a peça mais estratégica do processo. É nele que se define o que a campanha precisa comunicar, como o produto se conecta à narrativa da celebridade e quais elementos visuais sustentam essa conexão. O set executa o que o conceito já decidiu. Isso elimina improvisos, reduz retrabalho e garante que o resultado entregue o que a marca precisa — não apenas o que ficou bonito no dia.',
+          'Nas campanhas WePink, a House Mazzutti atuou na produção executiva. É a frente que transforma um conceito aprovado em um dia de set viável: orçamento, cronograma, contratação e coordenação de equipe, locação, logística, alimentação, horários de celebridade e tudo o que precisa estar resolvido antes de a primeira câmera ligar.',
+          'Em campanha com personalidade de alto perfil, a produção executiva carrega um peso extra. A agenda da celebridade é curta e cara, e qualquer atraso no set custa imagem. O trabalho é garantir que, quando ela chega, tudo esteja pronto para a direção fazer o que precisa.',
         ],
       },
       {
-        h2: 'O que diferencia a produção da House Mazzutti',
+        h2: 'Jequiti: produção de arte e set design',
         paragraphs: [
-          'A House Mazzutti opera como produtora de direção única. Isso significa que Ângelo Mazzutti está presente em todas as fases — do alinhamento de briefing com a marca à aprovação do master final. Não há intermediário entre a visão criativa e a execução técnica.',
-          'Esse modelo tem uma consequência direta na qualidade das entregas: a consistência visual é preservada em todos os frames, porque quem tomou as decisões criativas no início é o mesmo que assina o corte final. Para marcas como WePink e Jequiti, essa consistência não é opcional — é o que diferencia uma campanha de um conjunto de boas fotos.',
+          'Nas campanhas Jequiti, a House Mazzutti fez produção de arte e set design. É a frente que constrói o espaço visual da imagem: cenário, objetos, superfícies, cores, texturas e a composição física do que vai aparecer no quadro.',
+          'Num set com celebridade, o cenário precisa sustentar a personalidade sem competir com ela, e ainda carregar a linguagem da marca. Cada elemento em cena passa por essa leitura. Quando o set design funciona, ninguém comenta o cenário. A imagem simplesmente parece certa.',
         ],
       },
       {
         h2: 'Outros cases de beleza e moda em São Paulo',
         paragraphs: [
-          'Além de WePink e Jequiti, o portfólio da House Mazzutti inclui campanhas para marcas como Dumond e Océane — projetos que cobrem desde fashion film até editorial de produto, sempre com a mesma metodologia de direção criativa integrada.',
-          'São Paulo concentra o maior volume de produção de campanha do país. Segundo dados do setor, a capital paulista responde por mais de 60% dos investimentos em produção audiovisual publicitária no Brasil. Estar posicionada nesse mercado, com cases de referência, coloca a House Mazzutti no radar das marcas que precisam de produção de alto nível sem perder eficiência operacional.',
+          'Além de WePink e Jequiti, o portfólio da Produtora House Mazzutti inclui projetos para marcas como Dumond e Océane, que vão de fashion film a editorial de produto.',
+          'Em cada projeto, o escopo da House é definido com clareza desde o início: às vezes a casa assume a produção inteira; às vezes entra numa frente específica de uma campanha maior. Em ambos os casos, a régua é a mesma.',
         ],
       },
       {
-        h2: 'Uma direção do briefing ao master',
+        h2: 'Por que isso importa para a sua marca',
         paragraphs: [
-          'O diferencial mais tangível da House Mazzutti está na cobertura completa do projeto. Muitas produtoras entram na fase de execução — set, câmeras, pós-produção. A House Mazzutti entra na fase de conceito: antes de qualquer produção, há uma etapa de alinhamento estratégico com a marca, definição de linguagem visual e construção do conceito criativo.',
-          'Para a marca, isso representa menos risco criativo e mais previsibilidade de resultado. Para a campanha, representa coerência do primeiro frame ao último. É o modelo que define como WePink, Jequiti e os demais cases do portfólio foram construídos — e é o modelo que a House Mazzutti replica em cada novo projeto.',
+          'Ter trabalhado nos bastidores de campanhas desse porte significa conhecer o padrão de exigência de grandes marcas por dentro: prazos, aprovações, segurança de imagem de celebridade e acabamento de set.',
+          'Para uma marca que está montando a sua própria campanha, esse repertório vale tanto quanto a direção. É ele que reduz improviso no set, protege o orçamento e garante que a ideia aprovada chegue inteira à imagem final.',
         ],
       },
     ],
     citacao:
-      'Uma campanha bem dirigida não é o que ficou bonito no set. É o que a marca precisava comunicar, traduzido em imagem com precisão.',
+      'A direção decide o que a campanha diz. A produção decide se o set consegue dizer.',
     faq: [
       {
+        q: 'A House Mazzutti dirigiu as campanhas WePink e Jequiti?',
+        a: 'Não. A direção dessas campanhas é das marcas e de suas agências. A House Mazzutti fez a produção executiva em campanhas WePink e a produção de arte e o set design em campanhas Jequiti.',
+      },
+      {
+        q: 'O que faz a produção executiva numa campanha?',
+        a: 'A produção executiva transforma o conceito aprovado em um set viável: orçamento, cronograma, equipe, locação, logística e coordenação do dia de gravação ou fotografia.',
+      },
+      {
+        q: 'O que é produção de arte e set design?',
+        a: 'É a frente que cria o espaço visual da imagem: cenário, objetos, cores, superfícies e composição do que aparece em quadro, alinhados à linguagem da marca e ao conceito da campanha.',
+      },
+      {
         q: 'Como contratar a House Mazzutti para uma campanha de beleza?',
-        a: 'O processo começa com um briefing: a House Mazzutti analisa o projeto, o posicionamento da marca e o escopo da campanha antes de qualquer proposta. O contato pode ser feito pelo site housemazzutti.com/contato ou pelo WhatsApp. Marcas com campanhas recorrentes costumam entrar em contato diretamente com a produção para alinhar calendário e escopo anual.',
-      },
-      {
-        q: 'A House Mazzutti trabalha com campanhas de celebridade?',
-        a: 'Sim. Cases como WePink e Jequiti envolvem personalidades com imagem pública consolidada. O processo de direção criativa da House Mazzutti é construído justamente para gerenciar a convivência entre a imagem da marca e a da celebridade — garantindo que a campanha comunique o produto sem perder a identidade de nenhuma das duas partes.',
-      },
-      {
-        q: 'Quais marcas já trabalharam com a House Mazzutti?',
-        a: 'O portfólio inclui WePink, Jequiti, Dumond e Océane, entre outros projetos de moda e beleza em São Paulo. A lista completa de cases pode ser consultada em housemazzutti.com/produtora.',
-      },
-      {
-        q: 'A House Mazzutti faz só vídeo ou também fotografia de campanha?',
-        a: 'A House Mazzutti produz campanhas audiovisuais completas — fashion film, vídeo institucional e publicidade — e também fotografia editorial de produto e moda. Em muitos projetos, as duas linguagens são produzidas no mesmo set, sob a mesma direção criativa, garantindo consistência entre os materiais.',
+        a: 'O processo começa com um briefing, em que a House entende o projeto e define com a marca qual escopo assumir: produção completa ou frentes específicas, como produção executiva ou set design. O contato pode ser feito pelo site housemazzutti.com/contato ou pelo WhatsApp.',
       },
     ],
     conclusao:
-      'Campanhas de beleza com celebridade exigem uma produtora que entenda os dois lados da equação: a estratégia de marca e a complexidade de um set com personalidades de alto perfil. A House Mazzutti ocupa esse lugar em São Paulo — com casos que comprovam a metodologia e uma estrutura que garante resultado do briefing ao master. Para marcas que precisam de produção de referência no segmento de beleza e moda, o caminho começa pelo mesmo lugar que WePink e Jequiti começaram: um briefing.',
+      'Campanhas como WePink e Jequiti são feitas por muitas mãos. A House Mazzutti esteve nelas na produção executiva e na produção de arte e set design, as frentes que fazem o set funcionar e a imagem ganhar corpo. Para marcas que precisam desse padrão na sua próxima campanha, o caminho começa por um briefing.',
   },
   'formacao-profissional-imagem-sao-paulo': {
     categoria: 'Academy — Inside Out',
