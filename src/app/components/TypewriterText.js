@@ -1,14 +1,16 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 
+// O texto completo fica sempre no HTML (buscadores, leitores de tela) e já ocupa
+// seu espaço final: a animação só revela as letras, sem empurrar a página.
 export default function TypewriterText({ text, delay = 0, speed = 22, className = '', tag: Tag = 'span' }) {
-  const [displayed, setDisplayed] = useState('');
+  const [count, setCount] = useState(0);
   const [done, setDone] = useState(false);
   const timerRef = useRef(null);
   const startRef = useRef(null);
 
   useEffect(() => {
-    setDisplayed('');
+    setCount(0);
     setDone(false);
     clearTimeout(timerRef.current);
     clearTimeout(startRef.current);
@@ -17,7 +19,7 @@ export default function TypewriterText({ text, delay = 0, speed = 22, className 
       let i = 0;
       const type = () => {
         if (i <= text.length) {
-          setDisplayed(text.slice(0, i));
+          setCount(i);
           i++;
           if (i <= text.length) timerRef.current = setTimeout(type, speed);
           else setDone(true);
@@ -34,8 +36,9 @@ export default function TypewriterText({ text, delay = 0, speed = 22, className 
 
   return (
     <Tag className={className}>
-      {displayed}
-      {!done && <span className="hmzt-cursor">|</span>}
+      {text.slice(0, count)}
+      {!done && <span className="hmzt-cursor" aria-hidden="true" />}
+      <span style={{ opacity: 0 }}>{text.slice(count)}</span>
     </Tag>
   );
 }

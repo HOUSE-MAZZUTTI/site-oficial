@@ -238,9 +238,12 @@ export default function StudioPage() {
                             <div className="relative z-10 h-full flex flex-col justify-center px-12 md:pl-48">
                                 <div className="max-w-3xl">
                                     <span className="hero-animate text-caption text-white/70 mb-6 block" style={{ opacity: 0, transform: 'translateY(30px)' }}>{t('hero_label')}</span>
-                                    <h1 data-tw-slide className="hero-animate text-h1 text-white mb-8 hmzt-hero-title" style={{ opacity: 0, transform: 'translateY(30px)' }}>
-                                        <TypewriterText text={heroSlides[currentBannerSlide].titulo} delay={200} />
+                                    <h1 className="hero-animate text-caption text-white mb-6" style={{ opacity: 0, transform: 'translateY(30px)' }}>
+                                        {t('hero_h1')}
                                     </h1>
+                                    <p data-tw-slide className="hero-animate text-h1 text-white mb-8 hmzt-hero-title" style={{ opacity: 0, transform: 'translateY(30px)' }}>
+                                        <TypewriterText text={heroSlides[currentBannerSlide].titulo} delay={200} />
+                                    </p>
                                     <p className="hero-animate text-body text-white/80 mb-12 measure-editorial" style={{ opacity: 0, transform: 'translateY(30px)' }}>
                                         {heroSlides[currentBannerSlide].texto}
                                     </p>

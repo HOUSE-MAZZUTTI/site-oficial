@@ -695,12 +695,11 @@ html {
 }
 
 /* Typewriter cursor */
+/* largura líquida zero: o cursor não desloca o texto nem quebra linha */
 .hmzt-cursor {
-  display: inline-block;
-  width: 2px;
-  background: currentColor;
-  margin-left: 2px;
-  vertical-align: baseline;
+  display: inline;
+  border-left: 2px solid currentColor;
+  margin-right: -2px;
   animation: hmzt-blink 0.7s step-end infinite;
 }
 @keyframes hmzt-blink {

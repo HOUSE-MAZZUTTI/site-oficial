@@ -5,7 +5,10 @@
 
 import {brand, contact, nap, social, leadership, timeline, cnpj} from '@/config/site'
 
-const sameAs = [...Object.values(social).map((c) => c.url), 'https://www.wikidata.org/wiki/Q141168351']
+const socialUrls = Object.values(social).map((c) => c.url)
+const sameAs = [...socialUrls, 'https://www.wikidata.org/wiki/Q141168351']
+// Item próprio do Ângelo no Wikidata — não usar o da empresa.
+const angeloSameAs = [...socialUrls, 'https://www.wikidata.org/wiki/Q141169082']
 const streetAddress = `${nap.street} - ${nap.neighborhood}`
 
 export const globalJsonLd = {
@@ -80,92 +83,6 @@ export const globalJsonLd = {
       sameAs,
     },
     {
-      '@type': 'FAQPage',
-      '@id': `${brand.url}/pt/#faq`,
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'O que é a House Mazzutti?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'A House Mazzutti é um hub criativo em São Paulo que reúne studio fotográfico, agência de branding e produtora audiovisual sob uma mesma direção criativa, com Ângelo Mazzutti.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Quais serviços a House Mazzutti oferece?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Branding, identidade visual, gestão de redes sociais, produção audiovisual (fashion film, vídeo institucional, publicidade), fotografia editorial e de moda, books fotográficos e ensaios artísticos.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Onde fica o studio da House Mazzutti em São Paulo?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'O studio fica na Rua General Chagas Santos, 1058, na Vila da Saúde, em São Paulo/SP, com atendimento a marcas em todo o Brasil e no exterior.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Como contratar a House Mazzutti?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Pelo formulário em housemazzutti.com/contato ou pelo WhatsApp. O processo começa com um briefing para entender o projeto antes de qualquer proposta.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Quanto custa um book fotográfico na House Mazzutti?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Os pacotes de book no Studio da House Mazzutti variam conforme o escopo — número de looks, locação e direção criativa. Consulte os pacotes em housemazzutti.com/studio/book/ para valores detalhados.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Quem é o fundador da House Mazzutti?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'A House Mazzutti foi fundada por Ângelo Mazzutti, diretor criativo com 20 anos de ofício em audiovisual e direção de imagem. Ângelo dirige cada projeto pessoalmente, da estratégia ao set.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'A House Mazzutti faz fashion film?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Sim. A Produtora House Mazzutti realiza fashion films para marcas de moda, beleza e joalheria em São Paulo. Cada produção começa com conceito criativo e é dirigida por Ângelo Mazzutti do briefing ao master final.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'A House Mazzutti atende marcas de outros estados?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Sim. Embora baseada em São Paulo, a House Mazzutti atende marcas e projetos em todo o Brasil. A base operacional é SP, mas produções externas são avaliadas por agenda e escopo.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Qual a diferença entre o Studio, a Agência e a Produtora da House Mazzutti?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'O Studio cuida de fotografia editorial — books, ensaios pessoais e coberturas. A Agência cuida de branding, identidade visual e comunicação de marca. A Produtora cuida de campanhas audiovisuais — fashion film, vídeo institucional e publicidade. As três unidades operam sob uma mesma direção criativa.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'House Mazzutti tem escola ou academia?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Sim. A House Mazzutti Academy oferece o Inside Out, um programa presencial de formação em direção de imagem e produção audiovisual para fotógrafos e profissionais do mercado criativo em São Paulo.',
-          },
-        },
-      ],
-    },
-    {
       '@type': 'Person',
       '@id': `${brand.url}/pt/angelo/#angelo`,
       name: leadership.angelo.name,
@@ -183,7 +100,7 @@ export const globalJsonLd = {
         'Posicionamento de Marca',
         'Set Design',
       ],
-      sameAs,
+      sameAs: angeloSameAs,
       hasOccupation: {
         '@type': 'Occupation',
         name: 'Diretor Criativo',
@@ -206,6 +123,95 @@ export const globalJsonLd = {
           urlTemplate: `${brand.url}/pt/blog?q={search_term_string}`,
         },
         'query-input': 'required name=search_term_string',
+      },
+    },
+  ],
+}
+
+// FAQ institucional: só na home (ver [locale]/layout.js).
+export const homeFaqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  '@id': `${brand.url}/pt/#faq`,
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'O que é a House Mazzutti?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'A House Mazzutti é um hub criativo em São Paulo que reúne studio fotográfico, agência de branding e produtora audiovisual sob uma mesma direção criativa, com Ângelo Mazzutti.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Quais serviços a House Mazzutti oferece?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Branding, identidade visual, gestão de redes sociais, produção audiovisual (fashion film, vídeo institucional, publicidade), fotografia editorial e de moda, books fotográficos e ensaios artísticos.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Onde fica o studio da House Mazzutti em São Paulo?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'O studio fica na Rua General Chagas Santos, 1058, na Vila da Saúde, em São Paulo/SP, com atendimento a marcas em todo o Brasil e no exterior.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Como contratar a House Mazzutti?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Pelo formulário em housemazzutti.com/contato ou pelo WhatsApp. O processo começa com um briefing para entender o projeto antes de qualquer proposta.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Quanto custa um book fotográfico na House Mazzutti?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Os pacotes de book no Studio da House Mazzutti variam conforme o escopo — número de looks, locação e direção criativa. Consulte os pacotes em housemazzutti.com/studio/book/ para valores detalhados.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Quem é o fundador da House Mazzutti?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'A House Mazzutti foi fundada por Ângelo Mazzutti, diretor criativo com 20 anos de ofício em audiovisual e direção de imagem. Ângelo dirige cada projeto pessoalmente, da estratégia ao set.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'A House Mazzutti faz fashion film?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Sim. A Produtora House Mazzutti realiza fashion films para marcas de moda, beleza e joalheria em São Paulo. Cada produção começa com conceito criativo e é dirigida por Ângelo Mazzutti do briefing ao master final.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'A House Mazzutti atende marcas de outros estados?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Sim. Embora baseada em São Paulo, a House Mazzutti atende marcas e projetos em todo o Brasil. A base operacional é SP, mas produções externas são avaliadas por agenda e escopo.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Qual a diferença entre o Studio, a Agência e a Produtora da House Mazzutti?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'O Studio cuida de fotografia editorial — books, ensaios pessoais e coberturas. A Agência cuida de branding, identidade visual e comunicação de marca. A Produtora cuida de campanhas audiovisuais — fashion film, vídeo institucional e publicidade. As três unidades operam sob uma mesma direção criativa.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'House Mazzutti tem escola ou academia?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Sim. A House Mazzutti Academy oferece o Inside Out, um programa presencial de formação em direção de imagem e produção audiovisual para fotógrafos e profissionais do mercado criativo em São Paulo.',
       },
     },
   ],

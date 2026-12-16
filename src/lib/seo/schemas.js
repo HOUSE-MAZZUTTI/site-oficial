@@ -905,8 +905,9 @@ export const localBusinessSchema = {
   },
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: -23.615,
-    longitude: -46.633,
+    // Mesmo pin do GBP usado em jsonld.js.
+    latitude: -23.6152908,
+    longitude: -46.6256534,
   },
   areaServed: {
     '@type': 'City',

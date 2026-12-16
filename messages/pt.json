@@ -26,6 +26,7 @@
     "cookies_prefs": "Preferências de cookies"
   },
   "hero": {
+    "h1": "Direção criativa, branding e produção de imagem em São Paulo",
     "slide0": {
       "label": "HOUSE MAZZUTTI — 10 ANOS",
       "titulo": "10 anos trabalhando ao lado dos grandes lançamentos.",
@@ -324,6 +325,7 @@
     "blog_read": "LER →"
   },
   "studio": {
+    "hero_h1": "Book, ensaio e direção de imagem em São Paulo",
     "hero_label": "10 ANOS — STUDIO HMZT",
     "hero_slides": [
       {
@@ -416,6 +418,7 @@
     "form_subtitle": "Conte-nos sobre seu ensaio. Respondemos em até 1 dia útil."
   },
   "produtora_page": {
+    "hero_h1": "Produtora de moda, beleza e publicidade em São Paulo",
     "hero_label": "10 ANOS DE MARCA · 20 ANOS DE OFÍCIO — PRODUTORA HMZT",
     "hero_slides": [
       {
@@ -863,6 +866,7 @@
     "form_subtitle": "Conte-nos sobre seu projeto de moda. Respondemos em até 1 dia útil."
   },
   "agencia": {
+    "hero_h1": "Agência de branding e direção criativa em São Paulo",
     "hero_label": "10 ANOS — AGÊNCIA HMZT",
     "hero_slides": [
       {

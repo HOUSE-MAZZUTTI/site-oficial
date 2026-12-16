@@ -2,12 +2,13 @@ import {NextIntlClientProvider} from 'next-intl';
 import {getMessages, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
-import {globalJsonLd} from '@/lib/seo/jsonld';
+import {globalJsonLd, homeFaqJsonLd} from '@/lib/seo/jsonld';
 import {pageMetadata, SITE_URL} from '@/lib/seo/metadata';
 import {ConsentProvider} from '@/components/consent/ConsentProvider';
 import CookieBanner from '@/components/consent/CookieBanner';
 import Tracking from '@/components/analytics/Tracking';
 import WhatsAppFloatingButton from '@/app/components/WhatsAppFloatingButton';
+import ExactPath from '@/app/components/ExactPath';
 import TypewriterInit from '@/app/components/TypewriterInit';
 
 // Geração estática: pre-renderiza pt/en/es em build time.
@@ -53,6 +54,12 @@ export default async function LocaleLayout({children, params}) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{__html: JSON.stringify(globalJsonLd)}}
       />
+      <ExactPath path="/">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(homeFaqJsonLd)}}
+        />
+      </ExactPath>
       <ConsentProvider>
         {children}
         <TypewriterInit />

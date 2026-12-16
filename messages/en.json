@@ -26,6 +26,7 @@
     "cookies_prefs": "Cookie preferences"
   },
   "hero": {
+    "h1": "Creative direction, branding and image production in São Paulo",
     "slide0": {
       "label": "HOUSE MAZZUTTI — 10 YEARS",
       "titulo": "10 years working alongside the biggest launches.",
@@ -324,6 +325,7 @@
     "blog_read": "READ →"
   },
   "studio": {
+    "hero_h1": "Portfolio shoots, editorials and image direction in São Paulo",
     "hero_label": "10 YEARS — STUDIO HMZT",
     "hero_slides": [
       {
@@ -416,6 +418,7 @@
     "form_subtitle": "Tell us about your shoot. We respond within 1 business day."
   },
   "produtora_page": {
+    "hero_h1": "Fashion, beauty and advertising production in São Paulo",
     "hero_label": "10 YEARS — PRODUTORA HMZT",
     "hero_slides": [
       {
@@ -808,6 +811,7 @@
     "form_subtitle": "Tell us about your advertising campaign. We respond within 1 business day."
   },
   "agencia": {
+    "hero_h1": "Branding and creative direction agency in São Paulo",
     "hero_label": "10 YEARS — AGENCY HMZT",
     "hero_slides": [
       {
