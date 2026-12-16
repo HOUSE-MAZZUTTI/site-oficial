@@ -456,23 +456,22 @@ export const articles = {
     "keywords": "custo de branding, quanto custa branding, investimento em branding, preço branding SP, projeto de identidade visual preço, orçamento de branding, rebranding custo, House Mazzutti",
     "data": "Setembro 2026",
     "cover": {
-      "src": "/images/blog/custo-de-branding/cover.webp",
-      "alt": "Materiais de um projeto de branding completo dispostos sobre mesa de trabalho",
-      "caption": "Projeto de marca — Agência HMZT",
-      "fallback": "/images/agencia/house-mazzutti/capa.webp"
+      "src": "/images/blog/custo-de-branding/brandbook-samrat-capa-identidade-cores-house-mazzutti.webp",
+      "alt": "Páginas do brandbook da Samrat: capa, construção geométrica do símbolo e esquema de cores",
+      "caption": "Brandbook Samrat · identidade visual desenvolvida pela House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/blog/custo-de-branding/interior-1.webp",
-        "alt": "Manual de marca aberto mostrando diretrizes de aplicação de identidade visual",
-        "caption": "Manual de marca · diretrizes de uso",
-        "fallback": "/images/agencia/house-mazzutti/capa.webp"
+        "src": "/images/blog/custo-de-branding/brandbook-samrat-grafismos-padroes-house-mazzutti.webp",
+        "alt": "Página de grafismos e padrões do brandbook da Samrat",
+        "caption": "Grafismos e padrões · o sistema além do logo",
+        "fit": "contain"
       },
       {
-        "src": "/images/blog/custo-de-branding/interior-2.webp",
-        "alt": "Aplicações de identidade visual em papelaria, embalagem e suporte digital",
-        "caption": "Aplicações · identidade em uso real",
-        "fallback": "/images/agencia/house-mazzutti/capa.webp"
+        "src": "/images/blog/custo-de-branding/brandbook-samrat-embalagem-house-mazzutti.webp",
+        "alt": "Embalagens de joias da Samrat aplicando a identidade visual",
+        "caption": "Aplicação em embalagem · a marca no produto",
+        "fit": "contain"
       }
     ],
     "respostaDireta": "O custo de um projeto de branding em 2026 varia conforme escopo, maturidade da marca e profundidade estratégica. Projetos de identidade visual essencial partem de faixas mais baixas; projetos completos — com posicionamento, naming, identidade, narrativa e sistema de aplicação — operam em ordem de grandeza superior. O que define o preço não é a quantidade de peças entregues, mas a profundidade da estratégia que as sustenta.",
