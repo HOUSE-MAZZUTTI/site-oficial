@@ -215,23 +215,30 @@ dentro dela, não linhas separadas da casa.
 
 **Para o Clutch — as linhas que já operam, somando 100%:**
 
-A Agência ocupa três linhas da taxonomia do Clutch (Branding, Advertising e PR),
-então os 20% dela se distribuem. Os percentuais abaixo dentro da Agência são
-**proposta minha**, não dado seu:
+A Agência ocupa três linhas da taxonomia do Clutch, e a Direção definiu que se
+dividem **por igual** entre elas:
 
 ```
-Photography          44%   ← Studio          (40% reescalado)
-Video Production     33%   ← Produtora       (30% reescalado)
-Branding             12%   ← Agência  ┐
-Advertising           7%   ← Agência  ├ 22% reescalado, divisão a confirmar
-Public Relations      4%   ← Agência  ┘
+Photography          40%   ← Studio
+Video Production     30%   ← Produtora
+Branding             10%   ┐
+Advertising          10%   ├ Agência, em terços iguais
+Public Relations     10%   ┘
                     ----
                     100%
 ```
 
-⬜ **Confirmar:** como os 22% da Agência se dividem entre branding, publicidade e
-comunicação/RP. Pus branding com o maior peso por ser o núcleo declarado da
-unidade, mas é suposição — se publicidade puxa mais, inverte.
+**Por que tudo em dezenas:** o Clutch exige soma 100, e reescalar 40/30/20 para
+três linhas produz 44,4 / 33,3 / 22,2 — número picado que, num perfil público,
+parece precisão que não existe. Com dezenas, **Studio e Produtora mantêm a fatia
+real** (40 e 30) e o arredondamento cai todo na Agência.
+
+**O que isso custa, dito com clareza:** a Agência aparece com 30% quando a fatia
+real dela é 20%. Os 10 pontos de diferença são a cota que a Academy ocupará quando
+começar — ficam estacionados na Agência até lá. É uma distorção de composição, não
+uma alegação de capacidade: a Agência de fato entrega branding, publicidade e
+comunicação. Quando a Academy entrar, ela toma esses 10 pontos de volta e o perfil
+fecha em 40/30/20/10, que é a divisão verdadeira.
 
 **Por que a Academy fica de fora:** os 10% são **expectativa de início**, não
 trabalho em curso. Um perfil de diretório descreve capacidade atual — listar uma
