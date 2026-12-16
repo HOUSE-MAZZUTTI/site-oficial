@@ -191,10 +191,31 @@ export const leadership = {
 // Só entram nomes marcados por Ângelo como "real + permissão". Sem exceção.
 // ---------------------------------------------------------------------------
 
-/** Marcas aprovadas para citar como case/logo. TODO 0.5 — confirmar lista final. */
+/**
+ * Marcas aprovadas para citar como case/logo.
+ *
+ * Esta lista registra o que a casa JÁ publica no editorial com crédito — não
+ * concede permissão nova. Cada nome aqui aparece em artigos no ar em
+ * housemazzutti.com, com os créditos revisados pela Direção. Preenchida em
+ * 2026-12-16 para que o campo pare de contradizer o site: estava vazio enquanto
+ * o blog citava estas marcas em dezenas de passagens.
+ *
+ * O gate 0.7 continua valendo para QUALQUER nome novo: só entra marcado por
+ * Ângelo como "real + permissão". Nomes de pessoas públicas nunca entram aqui —
+ * ver `blockedNames`.
+ *
+ * TODO 0.5 — confirmar se a lista do Drive (LOGO CLIENTES) traz outras marcas
+ * liberadas que ainda não apareceram no editorial.
+ */
 export const approvedClients: readonly string[] = [
-  // TODO: lista definitiva (Drive: LOGO CLIENTES). Ex.: 'Jequiti', 'Dumond', 'Oceane'...
-]
+  'Jequiti',
+  'WePink',
+  'Dumond',
+  'Océane',
+  'Poéma Paris',
+  'Signus',
+  'Elyah',
+] as const
 
 /** Figuras públicas/celebridades — bloqueadas até "real + permissão" explícito. */
 export const blockedNames: readonly string[] = [

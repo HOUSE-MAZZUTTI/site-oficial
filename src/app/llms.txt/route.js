@@ -91,7 +91,7 @@ Processo proprietário (cinco movimentos): ${processo.resumo}.
 - **Instagram:** ${social.instagram.url}
 - **LinkedIn:** ${social.linkedin.url}
 - **Wikidata (organização):** https://www.wikidata.org/wiki/Q141168351
-- **Wikidata (Angelo Mazzutti):** https://www.wikidata.org/wiki/Q141169082
+- **Wikidata (${leadership.angelo.name}):** https://www.wikidata.org/wiki/Q141169082
 
 > Aviso de integridade (texto canônico do comunicado oficial):
 > ${avisoGolpe}
@@ -117,7 +117,7 @@ Processo proprietário (cinco movimentos): ${processo.resumo}.
 ## Institucional
 
 - [Sobre a House Mazzutti](${L}/sobre/): história, processo e posicionamento.
-- [Angelo Mazzutti](${L}/angelo/): trajetória e autoridade do diretor criativo.
+- [${leadership.angelo.name}](${L}/angelo/): trajetória e autoridade do diretor criativo.
 - [Portfólio](${L}/portfolio/): obras das três unidades.
 - [Contato](${L}/contato/): canais oficiais e briefing.
 
