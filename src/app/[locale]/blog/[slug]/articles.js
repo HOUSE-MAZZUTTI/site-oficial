@@ -9,6 +9,113 @@
 // Regenerar após produzir imagens: node scripts/audit-assets.cjs
 
 export const articles = {
+  'cenografia-set-design-campanha-importancia': {
+    slug: 'cenografia-set-design-campanha-importancia',
+    titulo: 'Cenografia e set design em campanhas: por que o cenário vende a coleção',
+    metaTitle: 'Cenografia para Campanha em SP: O Impacto do Set Design | House Mazzutti',
+    metaDescription: 'Por que a cenografia muda o resultado de uma campanha de moda e o que avaliar ao contratar set design em São Paulo. Case ROWA × Hello Kitty, com cenografia da House Mazzutti.',
+    data: 'Dezembro 2026',
+    categoria: 'Produtora — Moda',
+    keywords: [
+      'cenografia para campanha', 'set design são paulo', 'empresa de cenografia sp', 'cenografia para fotografia de moda',
+      'set design campanha de moda', 'produção cenográfica', 'cenário para ensaio fotográfico', 'cenografia publicitária',
+      'luz cenográfica', 'rowa hello kitty campanha', 'contratar cenógrafo são paulo',
+    ],
+    cover: {
+      src: '/images/blog/cenografia-set-design/cenografia-campanha-rowa-hello-kitty-lockers-house-mazzutti-capa.webp',
+      alt: 'Modelo deitada sobre armários de vestiário creme na campanha ROWA × Hello Kitty, com cenografia da House Mazzutti',
+      caption: 'Campanha ROWA × Hello Kitty · cenografia e luz House Mazzutti · Foto: Carol Moschei',
+    },
+    interior: [
+      {
+        src: '/images/blog/cenografia-set-design/set-design-rowa-hello-kitty-vestiario-modelo-house-mazzutti.webp',
+        alt: 'Modelo com bola de pilates rosa encostada nos armários de vestiário cenográficos da campanha ROWA × Hello Kitty',
+        caption: 'O vestiário como território da coleção · Foto: Carol Moschei',
+      },
+      {
+        src: '/images/blog/cenografia-set-design/cenografia-armarios-vestiario-sanrio-rowa-house-mazzutti.webp',
+        alt: 'Armários de vestiário creme com cadeados rosa e personagens Sanrio, cenário construído para a campanha ROWA × Hello Kitty',
+        caption: 'Armários, cadeados e personagens: o cenário sem a modelo · Foto: Carol Moschei',
+      },
+    ],
+    citacao: 'O cenário é a primeira coisa que o público lê e a última que ele percebe. Quando funciona, parece que a roupa sempre morou ali.',
+    respostaDireta: 'Cenografia (ou set design) é o projeto e a construção do espaço onde uma campanha é fotografada ou filmada: objetos, superfícies, cores, escala e luz pensados para contar a história da marca. Ela importa porque define o contexto em que o produto é visto. Uma boa cenografia faz a coleção parecer parte de um mundo coerente, reforça a identidade da marca em todas as peças da campanha e gera imagens que só aquela marca poderia ter. Em São Paulo, a House Mazzutti projeta e executa cenografia e luz cenográfica para campanhas de moda, beleza e lifestyle.',
+    intro: 'Toda campanha acontece em algum lugar. Pode ser um fundo infinito, uma locação real ou um cenário construído do zero. A diferença entre as três escolhas não é só estética: é quanto da história da marca a imagem consegue carregar sozinha. Este texto explica o que a cenografia faz em uma campanha, como ela se traduz em resultado e o que uma marca deve avaliar antes de contratar set design em São Paulo, usando como exemplo a campanha ROWA × Hello Kitty, em que a House Mazzutti assinou a cenografia e a luz do set.',
+    sections: [
+      {
+        h2: 'O que é cenografia em uma campanha de moda',
+        paragraphs: [
+          'Cenografia é a construção intencional do espaço de cena. Em teatro e cinema a palavra é antiga; em publicidade e moda ela aparece também como set design, produção cenográfica ou direção de arte de set. Na prática, envolve escolher ou construir superfícies, móveis e objetos, definir paleta, texturas e escala, prever onde a modelo vai se apoiar, sentar ou deitar, e desenhar a luz que vai revelar tudo isso.',
+          'Ela não é decoração. Decoração enfeita um espaço. Cenografia organiza um espaço para que a câmera leia uma ideia. Cada objeto em cena precisa justificar a sua presença: ou ele conta algo sobre a marca, ou ele atrapalha.',
+        ],
+      },
+      {
+        h2: 'Por que o cenário muda o resultado da campanha',
+        paragraphs: [
+          'O cenário define o contexto de leitura do produto. A mesma peça de roupa comunica coisas diferentes em um fundo branco, numa rua ou num ambiente construído com intenção. O fundo neutro mostra o produto; o cenário mostra o mundo em que o produto existe, e é esse mundo que o público compra junto.',
+          'Ele também dá unidade à campanha. Uma campanha não é uma foto, é um conjunto: capa de e-commerce, post, story, banner, vídeo curto, vitrine. Quando o cenário tem identidade, todas essas peças parecem da mesma família, mesmo com enquadramentos e formatos diferentes.',
+          'E ele protege a originalidade. Fundos e locações conhecidas se repetem em muitas marcas. Um cenário construído para uma coleção produz imagens que não existem em nenhum outro lugar, o que pesa em reconhecimento de marca e na leitura de valor do produto.',
+        ],
+      },
+      {
+        h2: 'Case: a cenografia da campanha ROWA × Hello Kitty',
+        paragraphs: [
+          'A ROWA, marca de moda fitness, lançou uma coleção em parceria com Hello Kitty (licenciamento Sanrio). A House Mazzutti foi contratada para a cenografia e o set design da campanha e também assinou a luz do set. As fotos são de Carol Moschei.',
+          'O conceito do cenário partiu de um lugar que pertence ao universo fitness: o vestiário. Em vez de uma academia literal, o set foi construído como um vestiário estilizado, com armários metálicos em tom creme, cadeados rosa e personagens da Sanrio aplicados nas portas como se fossem adesivos de quem usa aqueles armários todos os dias.',
+          'A paleta foi o centro da decisão. Creme e rosa claro conversam com as peças da coleção e com o universo Hello Kitty sem competir com a roupa. O rosa aparece em pontos pequenos, como cadeados e acessórios de treino, e o creme ocupa a maior área. Assim o produto continua sendo o elemento de maior contraste na imagem.',
+          'Os armários também resolveram a direção de corpo. Eles viram apoio para a modelo deitar, encostar e sentar, o que permite poses de descanso e intervalo de treino, mais próximas do jeito como a coleção é usada fora da academia. O cenário sozinho, sem a modelo, já funciona como imagem de marca para redes e ponto de venda.',
+        ],
+      },
+      {
+        h2: 'Luz cenográfica: a parte do cenário que ninguém vê',
+        paragraphs: [
+          'Um cenário bem construído pode perder metade da força com a luz errada. A luz cenográfica define como as cores aparecem na câmera, quanto as texturas aparecem e qual é o clima da imagem. Em paletas claras como a da ROWA, luz dura demais estoura o creme e achata o rosa; luz suave e bem direcionada mantém a separação entre fundo, roupa e pele.',
+          'Por isso, sempre que possível, cenografia e luz devem ser pensadas juntas. Quem projeta o set sabe onde estão as superfícies que precisam brilhar ou recuar, e quem desenha a luz precisa dessa informação antes do dia de produção, não no set.',
+        ],
+      },
+      {
+        h2: 'Cenário construído, locação ou fundo infinito: como escolher',
+        paragraphs: [
+          'Fundo infinito é a escolha certa quando o objetivo é mostrar o produto com máxima clareza, como em fotos de catálogo e e-commerce. É rápido, previsível e barato de repetir.',
+          'Locação real funciona quando o lugar já carrega a história que a marca quer contar: uma arquitetura, uma cidade, uma paisagem. O limite é o controle, porque horário, luz natural, autorização e circulação de pessoas entram na conta.',
+          'Cenário construído é o caminho quando a campanha precisa de um mundo que não existe pronto, quando a marca quer imagens exclusivas ou quando é preciso controlar cada cor e cada objeto. Muitas campanhas combinam os três: o cenário para as imagens de conceito e o fundo infinito para as fotos de produto.',
+        ],
+      },
+      {
+        h2: 'O que avaliar ao contratar cenografia em São Paulo',
+        paragraphs: [
+          'Leitura de marca antes de desenho. Um bom fornecedor começa perguntando sobre a coleção, o público e os canais em que a campanha vai rodar, e só depois apresenta referências e projeto.',
+          'Projeto aprovado antes da construção. Peça moodboard, planta ou croqui do set, paleta e lista de objetos. Isso evita surpresa no dia e permite ajustar orçamento antes de gastar.',
+          'Integração com fotografia e luz. Pergunte como o cenário vai conversar com a luz e com a câmera, e se o fornecedor pode assinar também a luz cenográfica ou trabalhar junto com o fotógrafo.',
+          'Logística do dia e da desmontagem. Montagem, transporte, tempo de set, troca de looks, segurança das peças e desmontagem precisam estar no escopo. Em estúdios com diária fechada, cada hora de montagem conta.',
+          'Contrato claro. Escopo, prazos, quem fica com os elementos construídos depois da campanha e condições de alteração devem estar por escrito.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Qual a diferença entre cenografia e set design?',
+        a: 'Na publicidade os termos são usados quase como sinônimos. Cenografia vem do teatro e do cinema e se refere ao projeto do espaço de cena; set design é o termo mais usado em moda e fotografia para o mesmo trabalho: desenhar e montar o ambiente onde a campanha é fotografada ou filmada.',
+      },
+      {
+        q: 'Quando vale a pena investir em cenografia para uma campanha?',
+        a: 'Quando a campanha precisa contar uma história que o produto sozinho não conta, quando a marca quer imagens exclusivas ou quando uma coleção tem um conceito forte, como uma collab ou um lançamento sazonal. Para fotos de catálogo puras, o fundo infinito costuma ser suficiente.',
+      },
+      {
+        q: 'Quanto tempo leva para produzir um cenário de campanha?',
+        a: 'Depende da complexidade do set e da disponibilidade de materiais. O processo inclui leitura de briefing, projeto, aprovação, compra ou fabricação de elementos, montagem e desmontagem. Cenários com peças construídas sob medida pedem mais antecedência do que sets montados com objetos e mobiliário existentes.',
+      },
+      {
+        q: 'A House Mazzutti faz cenografia e luz para campanhas em São Paulo?',
+        a: 'Sim. A House Mazzutti projeta e executa cenografia, set design e luz cenográfica para campanhas de moda, beleza e lifestyle em São Paulo. Na campanha ROWA × Hello Kitty, assinou a cenografia e a luz do set.',
+      },
+      {
+        q: 'O cenário pode ser reaproveitado depois da campanha?',
+        a: 'Pode, se isso for previsto no projeto. Elementos construídos podem virar vitrine, ativação em loja ou cenário de conteúdo para redes. O ideal é definir no contrato o destino das peças depois da produção.',
+      },
+    ],
+    conclusao: 'O cenário é o que transforma uma foto de produto em uma campanha. Ele decide o contexto em que a roupa é lida, dá unidade às peças e cria imagens que pertencem a uma só marca. No caso da ROWA × Hello Kitty, um vestiário em creme e rosa traduziu a collab sem disputar atenção com a coleção. Se a sua marca está planejando uma campanha e quer um cenário com essa intenção, a House Mazzutti faz a leitura, o projeto, a montagem e a luz. Fale com a Produtora em housemazzutti.com/contato.',
+  },
   'paredes-de-concreto-lugares-para-fotografar-em-sao-paulo': {
     slug: 'paredes-de-concreto-lugares-para-fotografar-em-sao-paulo',
     titulo: 'Paredes de concreto: lugares para fotografar em São Paulo',
@@ -5320,20 +5427,20 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     keywords: ['curso direção de imagem SP', 'formação produção audiovisual São Paulo', 'Inside Out House Mazzutti', 'curso fotografia profissional SP'],
     data: 'Agosto 2026',
     cover: {
-      src: '/images/blog/formacao-imagem-sp/inside-out-house-mazzutti-academy-sao-paulo.webp',
+      src: '/images/blog/formacao-imagem-sp-v2/workshop-inside-out-celular-ecobag-house-mazzutti-capa.webp',
       fallback: '/images/blog/workshop-inside-out-ita-mazzutti/cover.webp',
       alt: 'Formação presencial em direção de imagem e produção audiovisual na House Mazzutti Academy em São Paulo',
       caption: 'Inside Out — House Mazzutti Academy',
     },
     interior: [
       {
-        src: '/images/blog/formacao-imagem-sp/curso-direcao-imagem-profissional-sao-paulo.webp',
+        src: '/images/blog/formacao-imagem-sp-v2/workshop-inside-out-aula-turma-house-mazzutti.webp',
         fallback: '/images/blog/workshop-inside-out-ita-mazzutti/01.webp',
         alt: 'Aula prática de direção de imagem com Ângelo Mazzutti na House Mazzutti Academy',
         caption: 'Aula prática · direção de imagem',
       },
       {
-        src: '/images/blog/formacao-imagem-sp/producao-audiovisual-formacao-mercado-criativo-sp.webp',
+        src: '/images/blog/formacao-imagem-sp-v2/workshop-inside-out-camera-monitor-house-mazzutti.webp',
         fallback: '/images/blog/workshop-inside-out-ita-mazzutti/02.webp',
         alt: 'Turma do Inside Out em set de produção audiovisual na House Mazzutti Academy São Paulo',
         caption: 'Set real · formação aplicada',
@@ -6335,23 +6442,22 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       "lead_type": "agencia_branding"
     },
     "cover": {
-      "src": "/images/blog/brandbook/brandbook-manual-de-marca-house-mazzutti.webp",
-      "alt": "Brandbook impresso com paleta, tipografia e aplicações de identidade visual — House Mazzutti",
-      "caption": "Manual de marca — Agência HMZT",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp"
+      "src": "/images/blog/brandbook-samrat/brandbook-samrat-indice-aplicacoes-cores-house-mazzutti-capa.webp",
+      "alt": "Páginas do brandbook da Samrat: índice, aplicações proibidas do logotipo e esquema de cores",
+      "caption": "Brandbook Samrat · desenvolvido pela House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/blog/brandbook/paleta-tipografia-identidade-visual-house-mazzutti.webp",
-        "alt": "Páginas de brandbook com paleta cromática e escala tipográfica de identidade visual",
-        "caption": "Paleta · escala tipográfica",
-        "fallback": "/images/blog/branding-arquitetura-valor/identidade-visual-sistema-marca-house-mazzutti.webp"
+        "src": "/images/blog/brandbook-samrat/brandbook-samrat-manual-slogan-persona-storytelling-house-mazzutti.webp",
+        "alt": "Páginas do brandbook da Samrat sobre o manual, slogan, persona e storytelling da marca",
+        "caption": "A parte estratégica: propósito, slogan, persona e narrativa",
+        "fit": "contain"
       },
       {
-        "src": "/images/blog/brandbook/aplicacoes-marca-brandbook-house-mazzutti.webp",
-        "alt": "Aplicações de marca em papelaria, embalagem e digital documentadas em brandbook",
-        "caption": "Aplicações · consistência de marca",
-        "fallback": "/images/blog/branding-arquitetura-valor/brand-book-aplicacoes-marca-premium-house-mazzutti.webp"
+        "src": "/images/blog/brandbook-samrat/brandbook-samrat-logotipo-usos-malha-reducoes-house-mazzutti.webp",
+        "alt": "Páginas do brandbook da Samrat com logotipo, usos proibidos, malha construtiva e reduções mínimas",
+        "caption": "A parte técnica: logotipo, usos proibidos, malha e reduções",
+        "fit": "contain"
       }
     ],
     "respostaDireta": "Brandbook é o documento que define como uma marca se apresenta ao mundo: construção e usos do logo, paleta cromática, sistema tipográfico, linguagem fotográfica, tom de voz e aplicações em cada superfície. Ele existe para que a marca continue reconhecível quando muitas mãos passam a executá-la — time interno, agências, fornecedores, parceiros. Sem brandbook, cada peça vira uma interpretação; com brandbook, cada peça reforça a mesma percepção.",
