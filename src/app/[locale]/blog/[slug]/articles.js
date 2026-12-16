@@ -13,18 +13,18 @@ export const articles = {
     slug: 'paredes-de-concreto-lugares-para-fotografar-em-sao-paulo',
     titulo: 'Paredes de concreto: lugares para fotografar em São Paulo',
     metaTitle: 'Paredes de Concreto em SP: Lugares para Fotografar | House Mazzutti',
-    metaDescription: 'Onde fotografar concreto aparente em São Paulo: Sesc Pompeia, Sesc 24 de Maio, MuBE, FAU-USP, Praça das Artes e Marquise do Ibirapuera. Luz, horário e autorização.',
+    metaDescription: 'Onde fotografar concreto aparente em São Paulo: MuBE, Sesc Pompeia, Sesc 24 de Maio, Tomie Ohtake, IMS Paulista, FAU-USP e fachadas em Pinheiros. Luz, look e autorização.',
     data: 'Dezembro 2026',
     categoria: 'Studio — Ensaio',
     keywords: [
       'paredes de concreto são paulo', 'lugares para fotografar em sp', 'concreto aparente fotografia',
       'arquitetura brutalista são paulo', 'locação para ensaio fotográfico sp', 'ensaio fotográfico urbano',
-      'sesc pompeia ensaio', 'mube fotografia', 'fau usp arquitetura', 'autorização foto espaço público sp',
+      'sesc pompeia ensaio', 'mube fotografia', 'instituto tomie ohtake fotos', 'paredes cinzas pinheiros', 'autorização foto espaço público sp',
     ],
     cover: null,
     interior: [],
     citacao: 'Concreto não é cenário neutro. É uma parede que já tem opinião, e a foto precisa decidir se concorda com ela.',
-    respostaDireta: 'Os lugares mais fortes para fotografar paredes de concreto em São Paulo são as obras da chamada escola paulista: Sesc Pompeia (Lina Bo Bardi), Sesc 24 de Maio (Paulo Mendes da Rocha com MMBB), MuBE (Paulo Mendes da Rocha), o edifício da FAU-USP (Vilanova Artigas e Carlos Cascaldi), a Praça das Artes (Brasil Arquitetura) e a Marquise do Ibirapuera (Oscar Niemeyer). Para foto pessoal, a maioria é de acesso livre no horário de funcionamento. Para ensaio comercial, com equipe e equipamento, é preciso autorização: nos parques municipais, pedido à Secretaria do Verde com no mínimo 10 dias de antecedência e pagamento de preço público; para filmagem em espaço público municipal, pedido à São Paulo Film Commission; nos espaços culturais, à administração de cada um.',
+    respostaDireta: 'Os lugares mais fortes para fotografar paredes de concreto em São Paulo são as obras da chamada escola paulista: Sesc Pompeia (Lina Bo Bardi), Sesc 24 de Maio (Paulo Mendes da Rocha com MMBB), MuBE (Paulo Mendes da Rocha), o edifício da FAU-USP (Vilanova Artigas e Carlos Cascaldi), a Praça das Artes (Brasil Arquitetura) e a Marquise do Ibirapuera (Oscar Niemeyer). Fora desse circuito, o Instituto Tomie Ohtake, o IMS Paulista e fachadas comerciais em Pinheiros também têm paredes cinzas muito fotogênicas. Para foto pessoal, a maioria é de acesso livre no horário de funcionamento. Para ensaio comercial, com equipe e equipamento, é preciso autorização: nos parques municipais, pedido à Secretaria do Verde com no mínimo 10 dias de antecedência e pagamento de preço público; para filmagem em espaço público municipal, pedido à São Paulo Film Commission; nos espaços culturais, à administração de cada um.',
     intro: 'São Paulo tem uma coisa que pouca cidade no mundo tem em tanta quantidade: concreto aparente feito por arquitetos que sabiam exatamente o que estavam fazendo. A parede cinza que aparece em metade dos editoriais de moda da cidade não é acaso de locação barata. É herança de uma geração que transformou estrutura em linguagem. Para quem fotografa, isso muda tudo: o concreto não é fundo, é textura, sombra e escala. Este guia reúne os lugares onde essa parede existe de verdade, o que cada um oferece para a imagem e o que é preciso resolver antes de chegar com equipe.',
     sections: [
       {
@@ -70,6 +70,15 @@ export const articles = {
         ],
       },
       {
+        h2: 'Paredes cinzas fora do circuito dos museus',
+        paragraphs: [
+          'Nem toda parede boa está num museu. Parte desta lista vem do roteiro de paredes cinzas que o criador @guzzzoni publicou no Instagram, com endereços em Pinheiros e na Paulista. Vale a pena justamente porque mostra o concreto do dia a dia, aquele que está na calçada e passa despercebido.',
+          'Instituto Tomie Ohtake (Rua dos Coropés, 88, Pinheiros). O prédio de Ruy Ohtake, inaugurado em 2001, tem concreto com marca de tábua de fôrma e curvas logo na chegada, além do grande letreiro em relevo. Funciona para retrato de corpo inteiro com a textura vertical atrás.',
+          'IMS Paulista (Avenida Paulista, 2424, Bela Vista). Projeto do escritório Andrade Morettin, aberto em 2017. Aqui o cinza é mais noturno: corredores escuros, painéis metálicos perfurados e paredes iluminadas por luz rasante. Bom para imagem de clima, com pouca luz e muito contraste.',
+          'Fachadas comerciais em Pinheiros. Na Avenida Rebouças, 2516, os pilares de concreto em V formam uma moldura gráfica para retrato centralizado. Na Rua Teçaindá, 60, as colunas cilíndricas lisas dão um cinza claro e uniforme, ótimo para detalhe de roupa. Na Rua dos Pinheiros, 248, uma parede de textura ondulada sob a marquise funciona como fundo de estúdio a céu aberto. São prédios privados: da calçada, a foto é livre; para produção com equipe, o caminho é falar antes com a administração do edifício.',
+        ],
+      },
+      {
         h2: 'Autorização: o que resolver antes de chegar com equipe',
         paragraphs: [
           'Foto pessoal, com celular ou câmera e sem estrutura, costuma ser livre nos espaços abertos ao público, respeitando o horário e a circulação. O cenário muda quando entra produção: equipe, luz, rebatedor, tripé grande, figurino e uso comercial da imagem.',
@@ -81,7 +90,8 @@ export const articles = {
         h2: 'Luz, horário e roupa: como fotografar concreto sem cair no clichê',
         paragraphs: [
           'Concreto pede luz lateral. Fim de tarde e começo de manhã revelam a textura; meio-dia achata tudo. Em dia nublado, o concreto vira um grande difusor cinza, ótimo para pele e beleza, ruim para drama.',
-          'A roupa decide se a parede some ou briga. Tons terrosos, preto e branco conversam com o cinza; cor saturada vira o único ponto de atenção, o que pode ser exatamente a intenção. O erro mais comum é tratar o concreto como fundo neutro e esquecer que ele também tem desenho: as linhas da fôrma, os pilares e as juntas precisam estar a favor do enquadramento, não cortando a cabeça de quem está na foto.',
+          'A roupa decide se a parede some ou briga. Tons terrosos, preto e branco conversam com o cinza; cor saturada vira o único ponto de atenção, o que pode ser exatamente a intenção. Um recurso que funciona muito em conteúdo de moda é o tom sobre tom: look inteiro em cinza contra parede cinza, deixando a textura do tecido e a do concreto conversarem. O erro mais comum é tratar o concreto como fundo neutro e esquecer que ele também tem desenho: as linhas da fôrma, os pilares e as juntas precisam estar a favor do enquadramento, não cortando a cabeça de quem está na foto.',
+          'Três enquadramentos rendem em quase toda parede: o corpo inteiro com bastante parede em volta, para dar escala; o detalhe (sapato, barra da calça, mão na textura) com o concreto ocupando o fundo; e a câmera baixa apontando para cima, que transforma pilares e fachadas em linhas diagonais. No MuBE, o sol baixo do fim de tarde ainda acrescenta sombras longas no piso de pedra portuguesa.',
         ],
       },
       {
