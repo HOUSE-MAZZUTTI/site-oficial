@@ -634,7 +634,7 @@ export default function Home() {
                             </div>
                             <Link
                                 href="/comunidade"
-                                className="shrink-0 px-10 py-4 bg-white text-black text-xs font-semibold uppercase tracking-widest hover:bg-neutral-100 transition-colors duration-300"
+                                className="shrink-0 px-10 py-4 bg-white text-black text-xs font-normal uppercase tracking-widest hover:bg-neutral-100 transition-colors duration-300"
                             >
                                 {t('home.comunidade_cta')}
                             </Link>

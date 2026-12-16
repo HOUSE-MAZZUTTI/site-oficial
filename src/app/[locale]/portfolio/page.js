@@ -188,7 +188,7 @@ export default function PortfolioPage() {
           <span className="font-label uppercase tracking-wider text-xs text-neutral-500 mb-3 block">
             {t('headerLabel')}
           </span>
-          <h2 className="font-headline font-bold uppercase text-3xl md:text-5xl leading-tight">
+          <h2 className="font-headline font-light uppercase text-3xl md:text-5xl leading-tight">
             {t('headline')}
           </h2>
         </div>
@@ -246,7 +246,7 @@ export default function PortfolioPage() {
                 <span className="font-label uppercase tracking-wider text-xs text-neutral-500 block">
                   {category.unitLabel}
                 </span>
-                <h3 className="font-headline font-bold text-3xl md:text-5xl mt-2 leading-tight">
+                <h3 className="font-headline font-light text-3xl md:text-5xl mt-2 leading-tight">
                   {category.title}
                 </h3>
                 <p className="font-body text-base text-neutral-600 mt-4 max-w-2xl leading-relaxed">
