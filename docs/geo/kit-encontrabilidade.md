@@ -240,8 +240,9 @@ depoimento, e é o tipo de alegação que derruba a confiança do perfil. Entra 
 a Academy começar, e aí tudo reescala para 40/30/20/10.
 
 **Clientes a listar:** Jequiti, WePink, Dumond, Océane, Poéma Paris, Signus,
-Elyah — são os nomes já publicados com crédito no editorial
-(`approvedClients` em `src/config/site.ts`).
+Elyah, Unique Chic e Natália Beauty — os nove nomes já publicados com crédito no
+editorial (`approvedClients` em `src/config/site.ts`). Ordem de força em
+`depoimentos-e-entrevistas.md`.
 
 > ⚠️ **Não listar nomes de pessoas públicas** (Larissa Manoela, Ana Castela,
 > Adriane Galisteu, Zé Felipe, Simony, Mileide Mihaile, família Abravanel), mesmo
