@@ -40,3 +40,9 @@ atualizacao ux ui hmzt/
 
 # Dados intermediários da auditoria de assets (regeráveis via scripts/audit-assets.cjs)
 .audit-data.json
+
+# Catálogo de confecção — binários pesados ficam fora do git (backup no SSD)
+# Fonte de verdade versionada: scripts/, prompts/, dossies/, catalogo/, publicacao/, modelos/, magnific/
+docs/shop-confeccao/lookbook/
+docs/shop-confeccao/telas-studio/
+docs/shop-confeccao/artes/
