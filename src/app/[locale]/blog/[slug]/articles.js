@@ -5519,10 +5519,9 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     keywords: ['diretor criativo moda São Paulo', 'angelo mazzutti diretor criativo', 'mercado criativo SP', 'direção criativa moda brasil'],
     data: 'Agosto 2026',
     cover: {
-      src: '/images/blog/diretores-criativos-moda-sp/diretor-criativo-moda-sao-paulo-house-mazzutti.webp',
-      fallback: '/images/blog/producao-executiva-sistema/direcao-criativa-producao-executiva-house-mazzutti.webp',
-      alt: 'Diretor criativo de moda em São Paulo — Ângelo Mazzutti da House Mazzutti',
-      caption: 'Direção criativa de moda — House Mazzutti SP',
+      src: '/images/blog/capas-2026-12/set-campanha-moda-equipe-house-mazzutti-capa.webp',
+      alt: 'Set de campanha de moda em estúdio em São Paulo visto de cima, com equipe da House Mazzutti, luzes e mesa de produção',
+      caption: 'Set de campanha · equipe House Mazzutti',
     },
     interior: [
       {
@@ -6545,23 +6544,20 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       "lead_type": "agencia_branding"
     },
     "cover": {
-      "src": "/images/blog/naming-de-marca/naming-de-marca-nome-que-posiciona-house-mazzutti.webp",
-      "alt": "Processo de naming de marca com estudo tipográfico de nomes — House Mazzutti",
-      "caption": "Naming e posicionamento — Agência HMZT",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp"
+      "src": "/images/blog/capas-2026-12/naming-pous-manual-de-marca-house-mazzutti-capa.webp",
+      "alt": "Manual de branding e tag da marca POUS (piece of us) em mockup sobre a mesa",
+      "caption": "POUS · naming e identidade House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/blog/naming-de-marca/tipos-de-naming-descritivo-evocativo-house-mazzutti.webp",
-        "alt": "Estudo de tipos de naming — descritivo, evocativo, arbitrário e acrônimo",
-        "caption": "Tipologias · territórios de nome",
-        "fallback": "/images/blog/branding-arquitetura-valor/identidade-visual-sistema-marca-house-mazzutti.webp"
+        "src": "/images/blog/capas-2026-12/naming-pous-tag-tablet-house-mazzutti.webp",
+        "alt": "Tag de roupa com o nome POUS piece of us exibida em tablet",
+        "caption": "O nome aplicado na etiqueta"
       },
       {
-        "src": "/images/blog/naming-de-marca/criterios-escolha-nome-marca-house-mazzutti.webp",
-        "alt": "Critérios de escolha de nome de marca: fonética, disponibilidade e escalabilidade",
-        "caption": "Critérios · fonética e escala",
-        "fallback": "/images/blog/branding-arquitetura-valor/brand-book-aplicacoes-marca-premium-house-mazzutti.webp"
+        "src": "/images/blog/capas-2026-12/naming-pous-tag-preta-house-mazzutti.webp",
+        "alt": "Tag preta com o logotipo POUS piece of us sobre tecido de malha",
+        "caption": "POUS · piece of us"
       }
     ],
     "respostaDireta": "Naming de marca é o processo estratégico de criar o nome de uma empresa, produto ou serviço. Um bom nome não precisa explicar o negócio: precisa ser pronunciável, memorável, registrável no INPI, disponível em domínio e redes, e escalável o suficiente para acompanhar a marca quando ela mudar de categoria. A escolha é sempre uma decisão de posicionamento — o nome define o território que a marca vai ocupar na cabeça do cliente.",
@@ -6867,8 +6863,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'direção de arte de moda', 'campanha de moda', 'pré-produção de ensaio de moda',
     ],
     data: 'Agosto 2026',
-    cover: null,
-    interior: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/editorial-moda-cabelo-movimento-ita-mazzutti-capa.webp',
+      alt: 'Editorial de moda em preto e branco: modelo com cabelo em movimento e blusa de tela',
+      caption: 'Editorial de moda · Foto: Ita Mazzutti',
+    },
+    interior: [
+      {
+        src: '/images/blog/capas-2026-12/editorial-moda-tule-vermelho-ita-mazzutti.webp',
+        alt: 'Modelo sentada envolta em tule esvoaçante em editorial de moda em preto e branco',
+        caption: 'Movimento e textura · Foto: Ita Mazzutti',
+      },
+      {
+        src: '/images/blog/capas-2026-12/editorial-moda-couro-tule-ita-mazzutti.webp',
+        alt: 'Modelo com calça de couro, blusa de tela e tule em editorial de moda em preto e branco',
+        caption: 'Styling em camadas · Foto: Ita Mazzutti',
+      },
+    ],
     respostaDireta: 'Editorial de moda é um ensaio fotográfico narrativo, construído a partir de um conceito, que existe para posicionar a marca — diferente do catálogo, que existe para descrever produto. Fazer um editorial exige quatro etapas: definição de conceito, pré-produção (moodboard, casting, locação, styling), condução de set e pós-produção com entrega organizada. A Produtora da House Mazzutti conduz editoriais de moda do conceito à entrega final.',
     intro: 'Quase toda marca de moda já produziu o mesmo ensaio. Fundo neutro, modelo de frente, modelo de lado, modelo olhando para o horizonte com expressão indefinida. As fotos ficam boas. E são absolutamente intercambiáveis com as de qualquer concorrente. O problema não foi o fotógrafo, nem a modelo, nem a roupa. O problema é que ninguém decidiu o que aquele ensaio precisava dizer antes de marcar a data. Editorial de moda não é uma sessão de fotos com produção maior. É um formato narrativo com regras próprias — e quando a marca entende essas regras, o mesmo orçamento produz um resultado que não podia ter sido feito por mais ninguém.',
     sections: [
