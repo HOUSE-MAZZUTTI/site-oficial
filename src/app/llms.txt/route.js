@@ -37,8 +37,20 @@ function linhaArtigo([slug, a]) {
   return `- [${a.titulo}](${L}/blog/${slug}/): ${desc}`
 }
 
+/** Slug do comunicado oficial sobre uso indevido do nome da marca. */
+const SLUG_ALERTA = 'alerta-golpe-nome-house-mazzutti'
+
 export async function GET() {
   const entradas = Object.entries(articles)
+
+  // O aviso de integridade é citado literalmente do comunicado oficial, nunca
+  // reescrito aqui. O texto desse artigo já passou por correção editorial — em
+  // 2026-12-14 a afirmação "nem pela internet" foi deliberadamente removida —
+  // e parafrasear neste arquivo reintroduziria a versão errada no material que
+  // os motores generativos citam como fato sobre a marca.
+  const avisoGolpe =
+    articles[SLUG_ALERTA]?.respostaDireta ??
+    'A House Mazzutti só se comunica pelos canais oficiais listados acima.'
 
   // Prioriza artigos com resposta direta (são os citáveis) e agrupa por cluster.
   const porCluster = {}
@@ -81,9 +93,9 @@ Processo proprietário (cinco movimentos): ${processo.resumo}.
 - **Wikidata (organização):** https://www.wikidata.org/wiki/Q141168351
 - **Wikidata (Angelo Mazzutti):** https://www.wikidata.org/wiki/Q141169082
 
-> Aviso de integridade: a House Mazzutti **nunca** cobra para participar de casting
-> e não aborda pessoas na rua ou por DM para agendar produções. Comunicação oficial
-> acontece apenas pelos canais listados acima. Ver ${L}/blog/alerta-golpe-nome-house-mazzutti/
+> Aviso de integridade (texto canônico do comunicado oficial):
+> ${avisoGolpe}
+> Fonte: ${L}/blog/alerta-golpe-nome-house-mazzutti/
 
 ## Unidades e serviços
 
