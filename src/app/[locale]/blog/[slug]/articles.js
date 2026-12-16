@@ -9,6 +9,113 @@
 // Regenerar após produzir imagens: node scripts/audit-assets.cjs
 
 export const articles = {
+  'paredes-de-concreto-lugares-para-fotografar-em-sao-paulo': {
+    slug: 'paredes-de-concreto-lugares-para-fotografar-em-sao-paulo',
+    titulo: 'Paredes de concreto: lugares para fotografar em São Paulo',
+    metaTitle: 'Paredes de Concreto em SP: Lugares para Fotografar | House Mazzutti',
+    metaDescription: 'Onde fotografar concreto aparente em São Paulo: Sesc Pompeia, Sesc 24 de Maio, MuBE, FAU-USP, Praça das Artes e Marquise do Ibirapuera. Luz, horário e autorização.',
+    data: 'Dezembro 2026',
+    categoria: 'Studio — Ensaio',
+    keywords: [
+      'paredes de concreto são paulo', 'lugares para fotografar em sp', 'concreto aparente fotografia',
+      'arquitetura brutalista são paulo', 'locação para ensaio fotográfico sp', 'ensaio fotográfico urbano',
+      'sesc pompeia ensaio', 'mube fotografia', 'fau usp arquitetura', 'autorização foto espaço público sp',
+    ],
+    cover: null,
+    interior: [],
+    citacao: 'Concreto não é cenário neutro. É uma parede que já tem opinião, e a foto precisa decidir se concorda com ela.',
+    respostaDireta: 'Os lugares mais fortes para fotografar paredes de concreto em São Paulo são as obras da chamada escola paulista: Sesc Pompeia (Lina Bo Bardi), Sesc 24 de Maio (Paulo Mendes da Rocha com MMBB), MuBE (Paulo Mendes da Rocha), o edifício da FAU-USP (Vilanova Artigas e Carlos Cascaldi), a Praça das Artes (Brasil Arquitetura) e a Marquise do Ibirapuera (Oscar Niemeyer). Para foto pessoal, a maioria é de acesso livre no horário de funcionamento. Para ensaio comercial, com equipe e equipamento, é preciso autorização: nos parques municipais, pedido à Secretaria do Verde com no mínimo 10 dias de antecedência e pagamento de preço público; para filmagem em espaço público municipal, pedido à São Paulo Film Commission; nos espaços culturais, à administração de cada um.',
+    intro: 'São Paulo tem uma coisa que pouca cidade no mundo tem em tanta quantidade: concreto aparente feito por arquitetos que sabiam exatamente o que estavam fazendo. A parede cinza que aparece em metade dos editoriais de moda da cidade não é acaso de locação barata. É herança de uma geração que transformou estrutura em linguagem. Para quem fotografa, isso muda tudo: o concreto não é fundo, é textura, sombra e escala. Este guia reúne os lugares onde essa parede existe de verdade, o que cada um oferece para a imagem e o que é preciso resolver antes de chegar com equipe.',
+    sections: [
+      {
+        h2: 'Por que o concreto funciona tão bem na fotografia',
+        paragraphs: [
+          'O concreto aparente faz três coisas que um fundo liso não faz. Primeiro, segura a luz: a textura das tábuas de fôrma, os poros e as manchas de tempo aparecem quando a luz bate de lado e somem quando ela vem de frente. Segundo, dá escala: uma pessoa diante de uma empena de vinte metros vira proporção, não só retrato. Terceiro, neutraliza a cor sem apagar a imagem: o cinza deixa a roupa, a pele e o produto como o único ponto de cor do quadro.',
+          'Por isso ele aparece tanto em moda, beleza e retrato corporativo. Mas a mesma qualidade que valoriza também pune: concreto com luz dura do meio-dia fica chapado, e concreto sem direção vira clichê de feed. A parede só trabalha a favor quando a foto decide o que quer dela, seja textura, geometria ou silêncio.',
+        ],
+      },
+      {
+        h2: 'Sesc Pompeia: concreto com memória',
+        paragraphs: [
+          'Projeto de Lina Bo Bardi sobre uma antiga fábrica, o Sesc Pompeia junta tijolo, concreto e as torres com as famosas aberturas irregulares, ligadas por passarelas. É o lugar para quem quer concreto com algum calor: a rua interna, as torres e o deck oferecem planos muito diferentes em poucos metros.',
+          'É um espaço de convivência com muita gente circulando. Foto pessoal faz parte da rotina do lugar; ensaio com equipe, luz e produção deve ser alinhado antes com a administração da unidade. O melhor horário para as torres é o fim da tarde, quando a luz lateral desenha a textura da fôrma.',
+        ],
+      },
+      {
+        h2: 'Sesc 24 de Maio: o concreto vertical do centro',
+        paragraphs: [
+          'Inaugurado em 2017, o Sesc 24 de Maio é uma intervenção de Paulo Mendes da Rocha com o escritório MMBB num edifício existente no centro. As rampas, os pilares e a cobertura com vista para a cidade criam um concreto mais limpo e geométrico, com o centro histórico ao fundo.',
+          'Funciona muito bem para retrato e moda urbana, porque combina estrutura e cidade no mesmo quadro. As mesmas regras valem: visita e foto pessoal no horário de funcionamento, e produção profissional só com conversa prévia com a unidade.',
+        ],
+      },
+      {
+        h2: 'MuBE: a laje que vira horizonte',
+        paragraphs: [
+          'O Museu Brasileiro da Escultura e Ecologia, no Jardim Europa, foi projetado por Paulo Mendes da Rocha e inaugurado em 1995, com jardim de Burle Marx. A grande viga de concreto sobre a praça é uma das imagens mais fotografadas da arquitetura brasileira, e com razão: ela cria uma linha de horizonte artificial que organiza qualquer composição.',
+          'É o lugar para imagem minimalista, de poucos elementos. A praça é aberta, mas o museu é uma instituição com programação própria; para produção, o caminho é consultar o MuBE sobre locação e uso do espaço.',
+        ],
+      },
+      {
+        h2: 'FAU-USP: o concreto como manifesto',
+        paragraphs: [
+          'O edifício da Faculdade de Arquitetura e Urbanismo da USP, projetado por Vilanova Artigas com Carlos Cascaldi nos anos 1960, é um dos marcos do brutalismo paulista. O grande salão central, as rampas e a cobertura com domos de luz natural criam um concreto iluminado de cima, raro em outros lugares da cidade.',
+          'É um prédio universitário em uso, tombado e cuidado como patrimônio. Qualquer produção precisa de contato prévio com a faculdade, e a agenda acadêmica vem antes de qualquer ensaio.',
+        ],
+      },
+      {
+        h2: 'Praça das Artes e Marquise do Ibirapuera',
+        paragraphs: [
+          'A Praça das Artes, do escritório Brasil Arquitetura, foi concluída em 2012 no centro, ao lado do Theatro Municipal. Os volumes de concreto pigmentado, com aberturas recortadas, dão um concreto mais quente e quase escultórico, bom para moda e campanha.',
+          'A Marquise do Ibirapuera, de Oscar Niemeyer, reabriu em janeiro de 2026 depois de uma requalificação. É concreto em escala de parque: longas linhas, colunas e sombra generosa. Por estar dentro de um parque municipal, foto comercial segue a regra dos parques, e qualquer estrutura de produção depende de autorização prévia.',
+        ],
+      },
+      {
+        h2: 'Autorização: o que resolver antes de chegar com equipe',
+        paragraphs: [
+          'Foto pessoal, com celular ou câmera e sem estrutura, costuma ser livre nos espaços abertos ao público, respeitando o horário e a circulação. O cenário muda quando entra produção: equipe, luz, rebatedor, tripé grande, figurino e uso comercial da imagem.',
+          'Nos parques municipais administrados pela Secretaria do Verde e do Meio Ambiente, a foto comercial exige formulário de solicitação enviado com no mínimo 10 dias de antecedência e pagamento de preço público, em espaços definidos pela própria secretaria. Filmagens em espaços públicos municipais, exceto as de cunho pessoal ou jornalístico, são centralizadas na São Paulo Film Commission, da Spcine, conforme o Decreto 56.905/2016. Em espaços culturais como Sesc, museus e universidades, quem autoriza é a administração de cada lugar.',
+          'Na prática, autorização é o item que mais derruba diária de locação externa. Entra no cronograma junto com casting e figurino, não na véspera.',
+        ],
+      },
+      {
+        h2: 'Luz, horário e roupa: como fotografar concreto sem cair no clichê',
+        paragraphs: [
+          'Concreto pede luz lateral. Fim de tarde e começo de manhã revelam a textura; meio-dia achata tudo. Em dia nublado, o concreto vira um grande difusor cinza, ótimo para pele e beleza, ruim para drama.',
+          'A roupa decide se a parede some ou briga. Tons terrosos, preto e branco conversam com o cinza; cor saturada vira o único ponto de atenção, o que pode ser exatamente a intenção. O erro mais comum é tratar o concreto como fundo neutro e esquecer que ele também tem desenho: as linhas da fôrma, os pilares e as juntas precisam estar a favor do enquadramento, não cortando a cabeça de quem está na foto.',
+        ],
+      },
+      {
+        h2: 'Quando vale levar o concreto para o estúdio',
+        paragraphs: [
+          'Nem toda produção cabe numa locação pública. Quando o cronograma é apertado, há muitos looks, a marca precisa de controle de luz ou o lugar não autoriza, o caminho é construir o concreto em estúdio: painéis com textura de concreto, cenografia e luz desenhada para reproduzir a lateralidade do fim de tarde.',
+          'É o mesmo raciocínio de direção: a parede não é o ponto de partida, é a consequência do que a imagem precisa dizer. Na House Mazzutti, a escolha entre locação externa e cenografia em estúdio faz parte da pré-produção de cada ensaio e campanha.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Precisa de autorização para fotografar no Sesc Pompeia ou no Sesc 24 de Maio?',
+        a: 'Para foto pessoal, durante o horário de funcionamento, a circulação é livre. Para ensaio com equipe, iluminação e uso comercial, o certo é alinhar antes com a administração da unidade.',
+      },
+      {
+        q: 'Como pedir autorização para foto comercial no Ibirapuera?',
+        a: 'Nos parques municipais administrados pela Secretaria do Verde e do Meio Ambiente, a foto comercial depende de formulário de solicitação enviado com pelo menos 10 dias de antecedência e do pagamento de preço público. Os espaços liberados são definidos pela secretaria.',
+      },
+      {
+        q: 'Quem autoriza filmagem em espaço público em São Paulo?',
+        a: 'Filmagens em espaços públicos municipais, exceto as pessoais e jornalísticas, são solicitadas à São Paulo Film Commission, da Spcine, conforme o Decreto 56.905/2016.',
+      },
+      {
+        q: 'Qual o melhor horário para fotografar concreto aparente?',
+        a: 'Começo da manhã e fim da tarde, quando a luz vem de lado e revela a textura da fôrma. Ao meio-dia o concreto fica chapado. Dia nublado funciona bem para pele e beleza.',
+      },
+      {
+        q: 'Dá para ter o efeito de parede de concreto em estúdio?',
+        a: 'Sim. Com cenografia de painéis texturizados e luz lateral desenhada, o estúdio reproduz o concreto com controle total de horário, clima e quantidade de looks.',
+      },
+    ],
+    conclusao: 'São Paulo é uma cidade de concreto, mas nem todo concreto vira imagem. As paredes que funcionam são as que têm desenho, luz e escala, e quase todas estão em obras que fizeram da estrutura uma linguagem. Escolher a locação é a parte fácil; resolver autorização, horário e figurino é o que transforma uma parede cinza em fotografia. A House Mazzutti planeja ensaios e campanhas em locações externas e em estúdio, da leitura da marca à escolha da parede certa. Conheça o Studio em housemazzutti.com.',
+  },
   "alerta-golpe-nome-house-mazzutti": {
     "slug": "alerta-golpe-nome-house-mazzutti",
     "categoria": "Produtora — Comunicado",
