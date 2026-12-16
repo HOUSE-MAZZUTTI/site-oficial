@@ -5618,7 +5618,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'Paris Haute Couture', 'Cannes Lions 2027', 'direção criativa de moda',
       'produção de campanha de moda',
     ],
-    cover: null,
+    cover: {
+      src: '/images/blog/eventos-moda-2027/calendario-moda-2027-eventos-branding-house-mazzutti-capa.webp',
+      alt: 'Capa tipográfica Moda 2027: calendário com Copenhague, Pitti Uomo, Nova York, Londres, Milão, Paris, São Paulo, Rio, Cannes Lions e Alta-Costura',
+      caption: 'Calendário da moda 2027 · House Mazzutti',
+    },
     interior: [],
     citacao: 'Semana de moda não é vitrine — é calendário de reputação. Quem entra sem tese sai com fotos. Quem entra com posição sai com território.',
     intro: 'O calendário da moda deixou de ser uma agenda de desfiles. Virou uma infraestrutura de atenção — quatro semanas por ano em que o mercado inteiro olha para o mesmo lugar, ao mesmo tempo, com o mesmo apetite por narrativa. E 2027 chega em um momento raro: o sistema global se reorganiza por dentro — direções criativas trocadas nas maisons, regulação de sustentabilidade saindo do discurso e entrando no contrato, e um calendário brasileiro redesenhado, com São Paulo dividindo protagonismo com o Rio. Para marcas, agências e produtoras, isso significa uma coisa. As datas continuam previsíveis; o significado delas, não. Este é o mapa do ano — e a leitura estratégica de cada parada. Não o que acontece. O que cada evento permite que a sua marca diga.',
