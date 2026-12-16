@@ -5580,7 +5580,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     data: 'Setembro 2026',
     categoria: 'Academy — Formação',
     cluster: 'academy',
-    respostaDireta: 'Para o profissional criativo, repertório tem endereço e data. Em 2027 o eixo é: SP-Arte em abril educando o olho para o mercado de arte, a Bienal reorganizando o ano criativo de São Paulo em setembro, Social Media Week e Design Weekend no eixo digital-material entre setembro e outubro, e Adobe MAX em outubro trazendo a discussão de ferramenta e IA que ninguém pode terceirizar. São Paulo concentra, em poucos quilômetros, Pavilhão da Bienal, MASP, Pinacoteca e IMS — o que torna a formação por frequentação mais acessível aqui do que em qualquer outra cidade brasileira.',
+    respostaDireta: 'Para o profissional criativo, repertório tem endereço e data. Em 2027 o eixo é: SP-Arte em abril educando o olho para o mercado de arte, a Bienal reorganizando o ano criativo de São Paulo em setembro, Social Media Week e Design Weekend no eixo digital-material entre setembro e outubro, e o Adobe MAX, no segundo semestre, trazendo a discussão de ferramenta e IA que ninguém pode terceirizar. São Paulo concentra, em poucos quilômetros, Pavilhão da Bienal, MASP, Pinacoteca e IMS — o que torna a formação por frequentação mais acessível aqui do que em qualquer outra cidade brasileira.',
     keywords: [
       'eventos de arte e design 2027', 'SP-Arte 2027', 'Bienal de São Paulo 2027',
       'Design Weekend São Paulo', 'direção criativa', 'formação em fotografia São Paulo',
@@ -5680,7 +5680,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     data: 'Setembro 2026',
     categoria: 'Produtora — Publicidade',
     cluster: 'produtora',
-    respostaDireta: 'Em 2027 a pergunta sobre vídeo de marca deixa de ser "produzir ou não" e passa a ser o que se constrói ao produzir. O calendário que importa para produtoras e marcas: CES em janeiro e SXSW em março definindo régua técnica e narrativa, NAB Show em abril reorganizando o fluxo de produção, Cannes Lions em junho com a leitura do Film Grand Prix, Adobe MAX em novembro tratando de IA generativa na pós-produção, e CCXP e The Game Awards em dezembro no território da narrativa. O que a IA derrubou não foi o custo: foi a barreira técnica — e isso muda o que diferencia uma produção.',
+    respostaDireta: 'Em 2027 a pergunta sobre vídeo de marca deixa de ser "produzir ou não" e passa a ser o que se constrói ao produzir. O calendário que importa para produtoras e marcas: CES em janeiro e SXSW em março definindo régua técnica e narrativa, NAB Show em abril reorganizando o fluxo de produção, Cannes Lions em junho com a leitura do Film Grand Prix, Adobe MAX no segundo semestre tratando de IA generativa na pós-produção, e CCXP e The Game Awards em dezembro no território da narrativa. O que a IA derrubou não foi o custo: foi a barreira técnica — e isso muda o que diferencia uma produção.',
     keywords: [
       'produção audiovisual para marcas', 'produtora de vídeo São Paulo', 'direção criativa audiovisual',
       'IA na produção de vídeo', 'NAB Show 2027', 'Cannes Lions 2027',
@@ -5771,7 +5771,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     data: 'Setembro 2026',
     categoria: 'Produtora — Publicidade',
     cluster: 'produtora',
-    respostaDireta: 'A Semana de Moda de Milão acontece de 22 a 28 de setembro de 2026, apresentando a temporada Primavera-Verão 2027 com cerca de sessenta desfiles, abertura da Prada, o segundo capítulo de Demna na Gucci e um Vogue World dedicado ao toque humano na era da tecnologia. Para marcas brasileiras, o que importa não é a tendência da passarela — é o ciclo de defasagem com que Milão chega ao Brasil e o que se faz com essa leitura na segunda-feira seguinte: ofício, material e ritmo de coleção viram briefing antes de virarem cópia tardia.',
+    respostaDireta: 'A Semana de Moda de Milão aconteceu de 22 a 28 de setembro de 2026, apresentando a temporada Primavera-Verão 2027 com cerca de sessenta desfiles, abertura da Prada e o segundo desfile de Demna à frente da Gucci. Para marcas brasileiras, o que importa não é a tendência da passarela — é o ciclo de defasagem com que Milão chega ao Brasil e o que se faz com essa leitura na segunda-feira seguinte: ofício, material e ritmo de coleção viram briefing antes de virarem cópia tardia.',
     keywords: [
       'semana de moda de milão 2026', 'milão SS27', 'campanha de moda', 'direção criativa',
       'narrativa de marca', 'produtora audiovisual de moda', 'posicionamento de marca',
@@ -8753,7 +8753,7 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     data: 'Outubro 2026',
     categoria: 'Produtora — Publicidade',
     cluster: 'produtora',
-    respostaDireta: 'A House Mazzutti estrutura uma campanha de moda em seis etapas: Imersão (antes do briefing formal, para entender o negócio), Leitura (interpretação do problema de percepção), Conceito (da tese à gramática visual), Tratamento (decupagem, casting e locação — o que não pode ser improviso), Produção (o set, que só parece fluido porque foi decidido antes) e Fine Art com entrega do master. O processo começa semanas antes da primeira diária e termina semanas depois da última. A leveza do resultado final é consequência das decisões tomadas longe da câmera.',
+    respostaDireta: 'A House Mazzutti estrutura uma campanha de moda pelos cinco movimentos do processo da casa: Imersão (antes do briefing formal, para entender o negócio), Leitura (interpretação do problema de percepção), Conceito (da tese à gramática visual), Execução — que se desdobra em tratamento (decupagem, casting e locação, o que não pode ser improviso) e produção no set, que só parece fluido porque foi decidido antes — e Fine Art, com a entrega do master. O processo começa semanas antes da primeira diária e termina semanas depois da última. A leveza do resultado final é consequência das decisões tomadas longe da câmera.',
     keywords: [
       'campanha de moda',
       'produtora de campanha de moda',

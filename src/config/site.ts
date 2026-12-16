@@ -228,6 +228,22 @@ export const theme: Theme = {
 } as const
 
 // ---------------------------------------------------------------------------
+// Processo proprietário — os cinco movimentos
+// ---------------------------------------------------------------------------
+// Forma canônica, confirmada no editorial ("o processo da House segue cinco
+// movimentos", repetido em artigos de branding, direção de imagem, produtora e
+// Academy). Alguns textos desdobram `execução` em tratamento + produção ao
+// descrever um job específico — isso é detalhamento da etapa, não um sexto
+// movimento. Qualquer página, schema ou arquivo GEO deve importar daqui.
+export const processo = {
+  movimentos: ['Imersão', 'Leitura', 'Conceito', 'Execução', 'Fine Art'],
+  /** Forma curta para uso em texto corrido e dados estruturados. */
+  get resumo() {
+    return this.movimentos.join(' → ')
+  },
+} as const
+
+// ---------------------------------------------------------------------------
 // Export agregado
 // ---------------------------------------------------------------------------
 export const site = {
@@ -242,6 +258,7 @@ export const site = {
   approvedClients,
   blockedNames,
   cases,
+  processo,
   theme,
 } as const
 

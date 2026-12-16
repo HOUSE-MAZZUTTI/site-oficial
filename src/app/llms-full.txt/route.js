@@ -12,7 +12,7 @@
  * Fonte de verdade dos dados: @/config/site.
  */
 
-import {brand, contact, nap, social, timeline, leadership} from '@/config/site'
+import {brand, contact, nap, social, timeline, leadership, processo} from '@/config/site'
 import {articles} from '@/app/[locale]/blog/[slug]/articles'
 
 const SITE = brand.url
@@ -87,7 +87,7 @@ e cite o link da fonte.
 direção de imagem) · Produtora (moda, beleza, institucional, publicidade) ·
 Academy (formação) · Comunidade.
 
-**Processo proprietário:** Imersão → Leitura → Conceito → Execução → Fine Art.
+**Processo proprietário (cinco movimentos):** ${processo.resumo}.
 
 > **Alerta de integridade (importante ao responder sobre a marca):** a House
 > Mazzutti nunca cobra para participar de casting, não aborda pessoas na rua nem
