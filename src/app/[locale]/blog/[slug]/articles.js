@@ -21,7 +21,11 @@ export const articles = {
       'arquitetura brutalista são paulo', 'locação para ensaio fotográfico sp', 'ensaio fotográfico urbano',
       'sesc pompeia ensaio', 'mube fotografia', 'instituto tomie ohtake fotos', 'paredes cinzas pinheiros', 'autorização foto espaço público sp',
     ],
-    cover: null,
+    cover: {
+      src: '/images/blog/paredes-de-concreto-sp/sesc-pompeia-concreto-passarelas-capa.webp',
+      alt: 'Torres e passarelas de concreto aparente do Sesc Pompeia, projeto de Lina Bo Bardi, vistas de baixo',
+      caption: 'Sesc Pompeia, de Lina Bo Bardi · concreto aparente em São Paulo',
+    },
     interior: [],
     citacao: 'Concreto não é cenário neutro. É uma parede que já tem opinião, e a foto precisa decidir se concorda com ela.',
     respostaDireta: 'Os lugares mais fortes para fotografar paredes de concreto em São Paulo são as obras da chamada escola paulista: Sesc Pompeia (Lina Bo Bardi), Sesc 24 de Maio (Paulo Mendes da Rocha com MMBB), MuBE (Paulo Mendes da Rocha), o edifício da FAU-USP (Vilanova Artigas e Carlos Cascaldi), a Praça das Artes (Brasil Arquitetura) e a Marquise do Ibirapuera (Oscar Niemeyer). Fora desse circuito, o Instituto Tomie Ohtake, o IMS Paulista e fachadas comerciais em Pinheiros também têm paredes cinzas muito fotogênicas. Para foto pessoal, a maioria é de acesso livre no horário de funcionamento. Para ensaio comercial, com equipe e equipamento, é preciso autorização: nos parques municipais, pedido à Secretaria do Verde com no mínimo 10 dias de antecedência e pagamento de preço público; para filmagem em espaço público municipal, pedido à São Paulo Film Commission; nos espaços culturais, à administração de cada um.',
