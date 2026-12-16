@@ -136,9 +136,39 @@ basta para existir no diretório.
 **Nome:** House Mazzutti
 **Localização:** São Paulo, Brazil
 **Fundação:** 2016
-**Tamanho:** ⬜ DECIDIR (nº de pessoas — o config não registra)
-**Valor mínimo de projeto:** ⬜ DECIDIR
-**Valor/hora:** ⬜ DECIDIR
+**Tamanho:** `2 - 9` employees
+
+A Direção informou em 16/12/2026: equipe média de 5 a 10 pessoas, variando por
+unidade — Studio até 5, Produtora de 10 a 20 por job.
+
+O Clutch usa faixas fixas (`2 - 9`, `10 - 49`, `50 - 249`…) e pergunta pela
+**equipe fixa**, não pelo crew de um job. As 10 a 20 pessoas de uma produção são
+equipe montada para aquele set, não folha. Por isso `2 - 9`: `10 - 49` sugere ao
+comprador uma casa de até 49 pessoas permanentes.
+
+⬜ **Conferir ao preencher:** se a folha fixa passar de 9, trocar para `10 - 49`.
+
+**Valores — decidido pela Direção em 16/12/2026: não divulgar.**
+
+```
+Valor/hora            Undisclosed
+Valor mínimo          Undisclosed (ver ressalva abaixo)
+```
+
+Sobre a viabilidade: `Undisclosed` no **valor/hora** está confirmado — há perfis
+no ar do Clutch exibindo exatamente isso. Para o **valor mínimo de projeto** não
+achei confirmação de que o campo aceita ficar em branco; pode ser obrigatório no
+formulário. Descubra ao preencher. Se o Clutch exigir, volte para decidir: uma
+faixa ampla (`$10,000+`) revela menos que um número fechado.
+
+**A ressalva, para a decisão ser informada:** a própria documentação do Clutch diz
+que valor mínimo e valor/hora estão entre os **filtros mais usados** pelos
+compradores. Perfil sem esses dados tende a ficar de fora de buscas filtradas por
+orçamento — o comprador não vê o perfil para decidir. Em troca, você não ancora a
+conversa em preço antes de apresentar o trabalho, o que é coerente com vender
+direção criativa e não hora de produção. O custo existe, mas a decisão é
+defensável; fica registrada aqui para ser revista se o perfil render pouco
+contato.
 
 **Linha de resumo (tagline):**
 
@@ -156,19 +186,70 @@ basta para existir no diretório.
 > aesthetics. Creative direction by Ângelo Mazzutti, with 20 years in audiovisual
 > and image direction.
 
-**Service lines e distribuição** — ⬜ DECIDIR os percentuais (o Clutch exige que
-somem 100%). Sugestão a partir das três unidades, para você ajustar:
+### Service lines e distribuição
+
+**Divisão real do trabalho**, informada pela Direção em 16/12/2026:
+
+| Unidade | Fatia | Equipe típica |
+|---|--:|---|
+| **Studio** — book, ensaio, cobertura | **40%** | até 5 pessoas |
+| **Produtora** — moda, beleza, institucional, publicidade | **30%** | 10 a 20 por job |
+| **Agência** — branding, comunicação, RP, web | **20%** | — |
+| **Academy** — formação e mentoria | *10% (projetado)* | — |
+
+> Corrige a estimativa anterior deste documento, que punha Photography em 20%. O
+> Studio é a linha **dominante**, não a terceira. Vale registrar porque contraria
+> a intuição de quem olha só o site: a Produtora tem 7 páginas de serviço contra 3
+> do Studio, então o build-out sugere o contrário do que o trabalho mostra.
+
+**O que cada unidade cobre** (esclarecido pela Direção em 16/12/2026):
+a Agência reúne **publicidade, branding e comunicação** — os três são fatores
+dentro dela, não linhas separadas da casa.
+
+> ⚠️ **Divergência com a arquitetura do site.** O site hoje coloca `publicidade`
+> sob **`/produtora/publicidade/`**, e não existe `/agencia/publicidade/`. As duas
+> leituras se sustentam — a Produtora *produz* o filme publicitário, a Agência faz
+> a *estratégia* de publicidade —, mas o cadastro no diretório deve bater com o que
+> o site mostra, senão o comprador que clica encontra outra divisão. **Decidir:**
+> ou a página muda de lugar, ou o cadastro segue a estrutura do site.
+
+**Para o Clutch — as linhas que já operam, somando 100%:**
+
+A Agência ocupa três linhas da taxonomia do Clutch, e a Direção definiu que se
+dividem **por igual** entre elas:
 
 ```
-Branding                  ⬜%
-Video Production          ⬜%
-Photography               ⬜%
-Advertising               ⬜%
+Photography          40%   ← Studio
+Video Production     30%   ← Produtora
+Branding             10%   ┐
+Advertising          10%   ├ Agência, em terços iguais
+Public Relations     10%   ┘
+                    ----
+                    100%
 ```
+
+**Por que tudo em dezenas:** o Clutch exige soma 100, e reescalar 40/30/20 para
+três linhas produz 44,4 / 33,3 / 22,2 — número picado que, num perfil público,
+parece precisão que não existe. Com dezenas, **Studio e Produtora mantêm a fatia
+real** (40 e 30) e o arredondamento cai todo na Agência.
+
+**O que isso custa, dito com clareza:** a Agência aparece com 30% quando a fatia
+real dela é 20%. Os 10 pontos de diferença são a cota que a Academy ocupará quando
+começar — ficam estacionados na Agência até lá. É uma distorção de composição, não
+uma alegação de capacidade: a Agência de fato entrega branding, publicidade e
+comunicação. Quando a Academy entrar, ela toma esses 10 pontos de volta e o perfil
+fecha em 40/30/20/10, que é a divisão verdadeira.
+
+**Por que a Academy fica de fora:** os 10% são **expectativa de início**, não
+trabalho em curso. Um perfil de diretório descreve capacidade atual — listar uma
+linha que ainda não rodou é um número que você não sustenta com case nem
+depoimento, e é o tipo de alegação que derruba a confiança do perfil. Entra quando
+a Academy começar, e aí tudo reescala para 40/30/20/10.
 
 **Clientes a listar:** Jequiti, WePink, Dumond, Océane, Poéma Paris, Signus,
-Elyah — são os nomes já publicados com crédito no editorial
-(`approvedClients` em `src/config/site.ts`).
+Elyah, Unique Chic e Natália Beauty — os nove nomes já publicados com crédito no
+editorial (`approvedClients` em `src/config/site.ts`). Ordem de força em
+`depoimentos-e-entrevistas.md`.
 
 > ⚠️ **Não listar nomes de pessoas públicas** (Larissa Manoela, Ana Castela,
 > Adriane Galisteu, Zé Felipe, Simony, Mileide Mihaile, família Abravanel), mesmo

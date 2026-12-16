@@ -4444,9 +4444,9 @@ export const articles = {
     "keywords": "produtora fashion film São Paulo, fashion film SP, produção audiovisual moda São Paulo, Produtora HMZT, House Mazzutti, vídeo moda editorial",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/produtora-fashion-film-sao-paulo/cover.webp",
-      "fallback": "/images/blog/fashion-film-sao-paulo-guia-de-producao/cover.webp",
-      "alt": "Produção de fashion film em São Paulo com direção criativa Produtora HMZT House Mazzutti"
+      "src": "/images/blog/produtora-fashion-film-sao-paulo/bastidor-set-wepink-fashion-film-house-mazzutti-capa.webp",
+      "alt": "Bastidor de set da WePink com a equipe da House Mazzutti captando a cena",
+      "caption": "Bastidor de set WePink · produção executiva House Mazzutti"
     },
     "respostaDireta": "Fashion film é um formato audiovisual que cria o universo de uma coleção — não apenas documenta as peças. Uma boa produtora para esse formato precisa ter sensibilidade estética de moda e competência técnica de cinema trabalhando juntas. A Produtora HMZT, da House Mazzutti, opera nessa intersecção: conceito criativo, pré-produção e pós-produção integrados em um processo único.",
     "intro": "Fashion film não é comercial de moda. Também não é lookbook em vídeo. É um formato com gramática própria — que constrói universo de marca antes de mostrar produto, que cria desejo antes da decisão de compra e que exige uma produtora com capacidade de ler o DNA de uma coleção e traduzi-lo em movimento, luz e ritmo. Em São Paulo, esse serviço existe, mas a qualidade varia muito. Saber o que avaliar antes de contratar é o que separa um resultado de alto impacto de um vídeo bonito sem função estratégica.",
@@ -4663,9 +4663,9 @@ export const articles = {
     "keywords": "casa criativa São Paulo, o que é casa criativa, House Mazzutti, hub criativo SP, agência integrada São Paulo, branding moda comunicação integrada",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/casa-criativa-sao-paulo/cover.webp",
-      "fallback": "/images/agencia/house-mazzutti/capa.webp",
-      "alt": "Casa criativa House Mazzutti em São Paulo — branding, studio e produtora integrados"
+      "src": "/images/blog/casa-criativa-sao-paulo/estudio-casa-criativa-sao-paulo-house-mazzutti-capa.webp",
+      "alt": "Equipe da House Mazzutti trabalhando em produção no estúdio em São Paulo",
+      "caption": "A casa em produção · House Mazzutti, São Paulo"
     },
     "respostaDireta": "Uma casa criativa é uma estrutura que integra diferentes disciplinas criativas — branding, fotografia, audiovisual, estratégia — sob uma mesma direção. Difere de agência porque não terceiriza execução, e de produtora porque não se limita a um formato. A House Mazzutti é uma casa criativa em São Paulo: Agência, Studio e Produtora operando com direção criativa unificada de Ângelo Mazzutti.",
     "intro": "O mercado criativo brasileiro ainda opera, em grande parte, em silos: a agência faz marca, o studio faz foto, a produtora faz vídeo. Cada um entrega bem — dentro do seu escopo. O problema aparece na junção: o que a agência definiu como posicionamento não está na foto do studio, e o fashion film da produtora usa uma linguagem diferente da campanha da agência. O resultado é uma marca fragmentada, mesmo quando cada peça é boa individualmente. A casa criativa existe para eliminar esse problema pela raiz.",
@@ -6540,23 +6540,22 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       "lead_type": "agencia_branding"
     },
     "cover": {
-      "src": "/images/blog/reposicionamento-de-marca/reposicionamento-de-marca-identidade-visual-house-mazzutti.webp",
-      "alt": "Reposicionamento de marca e mudança de identidade visual conduzido pela House Mazzutti",
-      "caption": "Reposicionamento de marca — Agência HMZT",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp"
+      "src": "/images/blog/reposicionamento-de-marca/mabdo-seguros-branding-capa-house-mazzutti.webp",
+      "alt": "Capa do projeto de branding da Mabdo Seguros com o símbolo do globo dourado sobre azul",
+      "caption": "Projeto de branding Mabdo Seguros · House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/blog/reposicionamento-de-marca/auditoria-marca-rebranding-house-mazzutti.webp",
-        "alt": "Auditoria de marca e diagnóstico de percepção antes de um rebranding",
-        "caption": "Auditoria · diagnóstico de percepção",
-        "fallback": "/images/blog/branding-arquitetura-valor/identidade-visual-sistema-marca-house-mazzutti.webp"
+        "src": "/images/blog/reposicionamento-de-marca/mabdo-seguros-simbolo-cores-house-mazzutti.webp",
+        "alt": "Páginas do manual da Mabdo Seguros com o símbolo, o azul-marinho e o dourado da marca",
+        "caption": "Símbolo e cores · a base da nova identidade",
+        "fit": "contain"
       },
       {
-        "src": "/images/blog/reposicionamento-de-marca/rollout-nova-identidade-visual-house-mazzutti.webp",
-        "alt": "Rollout de nova identidade visual aplicada em pontos de contato da marca",
-        "caption": "Rollout · pontos de contato",
-        "fallback": "/images/blog/branding-arquitetura-valor/brand-book-aplicacoes-marca-premium-house-mazzutti.webp"
+        "src": "/images/blog/reposicionamento-de-marca/mabdo-seguros-logo-variacoes-aplicacao-house-mazzutti.webp",
+        "alt": "Páginas do manual da Mabdo Seguros com o logotipo, as variações e uma aplicação",
+        "caption": "Logotipo, variações e aplicação",
+        "fit": "contain"
       }
     ],
     "respostaDireta": "Reposicionamento de marca é a mudança deliberada do lugar que a marca ocupa na percepção do público — e a identidade visual é a consequência dessa decisão, não o seu ponto de partida. Um refresh atualiza a expressão visual mantendo o posicionamento; um rebranding altera o próprio significado da marca. O processo correto vai de auditoria a conceito e só então a rollout, com migração planejada dos ativos de reconhecimento já construídos.",
@@ -6860,7 +6859,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'direção de casting', 'modelo editorial e comercial', 'agência de modelos São Paulo',
     ],
     data: 'Agosto 2026',
-    cover: null,
+    cover: {
+      src: '/images/blog/casting-para-moda/casting-moda-model-woman-house-mazzutti-capa.webp',
+      alt: 'Chamada de casting Model Woman da House Mazzutti com retrato em preto e branco',
+      caption: 'Casting Model Woman · House Mazzutti',
+    },
     interior: null,
     respostaDireta: 'Casting para moda é o processo de definir o perfil, testar candidatos e escolher quem vai representar a marca em uma campanha ou editorial. Ele começa pelo perfil derivado do conceito — nunca pela lista de nomes disponíveis. Os tipos principais são modelo editorial, modelo comercial e modelo de fitting, com funções distintas. A Produtora da House Mazzutti conduz casting dirigido, com teste em câmera e critério declarado antes da escolha.',
     intro: 'A decisão mais cara de uma campanha de moda raramente é a locação ou o equipamento. É a escolha de quem vai aparecer. Um casting errado não se conserta com iluminação, styling ou tratamento — ele contamina cada imagem produzida e obriga a marca a conviver por uma temporada inteira com um rosto que não representa o que ela é. E, ainda assim, o casting continua sendo a etapa que mais marcas resolvem por conveniência: quem estava disponível, quem já trabalhou com a gente antes, quem tem mais seguidores. Casting é direção. Quando tratado como logística, cobra o preço depois.',
@@ -7427,8 +7430,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'book empresarial preço', 'book de ator São Paulo', 'fotógrafo de book São Paulo',
     ],
     data: 'Agosto 2026',
-    cover: null,
-    interior: null,
+    cover: {
+      src: '/images/blog/quanto-custa-book-fotografico/bastidor-book-fotografico-camera-house-mazzutti-capa.webp',
+      alt: 'Bastidor de book fotográfico em estúdio, com a câmera em primeiro plano e a modelo posando ao fundo',
+      caption: 'Bastidor de book fotográfico · Studio House Mazzutti',
+    },
+    interior: [
+      {
+        src: '/images/blog/quanto-custa-book-fotografico/book-fotografico-retrato-sentada-house-mazzutti.webp',
+        alt: 'Retrato de book fotográfico com a modelo sentada vestindo blazer de tweed',
+        caption: 'Retrato do book · close',
+      },
+      {
+        src: '/images/blog/quanto-custa-book-fotografico/book-fotografico-retrato-blazer-house-mazzutti.webp',
+        alt: 'Foto de book em pé, com blazer de tweed sobre top preto em fundo neutro',
+        caption: 'Retrato do book · corpo e look',
+      },
+    ],
     respostaDireta: 'Em São Paulo, um book fotográfico profissional custa entre R$ 900 e R$ 8.000, dependendo do escopo. Books de entrada com dois a três looks e poucas imagens tratadas ficam entre R$ 900 e R$ 2.000; books de modelo e de ator com direção completa, entre R$ 2.000 e R$ 4.500; books de marca pessoal e empresariais com conceito, locação e produção de beleza, entre R$ 3.500 e R$ 8.000. As variáveis que mais pesam são número de looks, locação, presença de direção, volume de retoque e formato de entrega.',
     intro: 'Perguntar quanto custa um book é como perguntar quanto custa um carro: a resposta honesta depende do que precisa ser entregue. Mas existe uma resposta útil, e ela passa por entender o que compõe o preço — porque quase todo orçamento de book cobra pelas mesmas cinco coisas, apenas em proporções diferentes. Quem entende essas cinco variáveis consegue comparar propostas de verdade, em vez de comparar números soltos em uma planilha. É isso que este texto oferece: faixas reais de mercado em São Paulo e o critério para ler qualquer orçamento.',
     sections: [
