@@ -15,6 +15,7 @@
 
 import {brand, contact, nap, social, timeline, leadership, processo} from '@/config/site'
 import {articles} from '@/app/[locale]/blog/[slug]/articles'
+import {CLUSTER_LABEL, agruparPorCluster} from '@/lib/seo/cluster'
 
 const SITE = brand.url
 const L = `${SITE}/pt`
@@ -23,13 +24,6 @@ const L = `${SITE}/pt`
 export const revalidate = 86400
 
 /** Clusters editoriais → rótulo humano usado no índice. */
-const CLUSTER_LABEL = {
-  agencia: 'Agência — branding, comunicação, web e RP',
-  studio: 'Studio — book, ensaio e direção de imagem',
-  produtora: 'Produtora — moda, beleza, institucional e publicidade',
-  academy: 'Academy — formação e mentoria',
-}
-
 function linhaArtigo([slug, a]) {
   const desc = a.respostaDireta
     ? a.respostaDireta.slice(0, 180).replace(/\s+\S*$/, '') + '…'
@@ -52,20 +46,11 @@ export async function GET() {
     articles[SLUG_ALERTA]?.respostaDireta ??
     'A House Mazzutti só se comunica pelos canais oficiais listados acima.'
 
-  // Prioriza artigos com resposta direta (são os citáveis) e agrupa por cluster.
-  const porCluster = {}
-  for (const entrada of entradas) {
-    const [, a] = entrada
-    const c = a.cluster || 'outros'
-    ;(porCluster[c] ??= []).push(entrada)
-  }
-  for (const c of Object.keys(porCluster)) {
-    porCluster[c].sort((x, y) => Number(Boolean(y[1].respostaDireta)) - Number(Boolean(x[1].respostaDireta)))
-  }
-
-  const secoesBlog = Object.entries(CLUSTER_LABEL)
-    .filter(([c]) => porCluster[c]?.length)
-    .map(([c, label]) => `### ${label}\n\n${porCluster[c].slice(0, 12).map(linhaArtigo).join('\n')}`)
+  // Agrupa por unidade. O helper deriva o cluster da `categoria` quando o campo
+  // não está preenchido e garante que nenhum artigo caia fora da taxonomia — era
+  // assim que 79 dos 92 sumiam daqui.
+  const secoesBlog = agruparPorCluster(entradas)
+    .map(([c, lista]) => `### ${CLUSTER_LABEL[c]}\n\n${lista.slice(0, 12).map(linhaArtigo).join('\n')}`)
     .join('\n\n')
 
   const body = `# ${brand.name}
