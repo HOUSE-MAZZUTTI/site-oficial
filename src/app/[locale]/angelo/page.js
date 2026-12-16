@@ -108,7 +108,7 @@ export default function AngeloPage() {
                 {/* 2. Diferenciais */}
                 <section className="bg-black text-white py-40 overflow-hidden relative">
                     <div className="absolute inset-0 flex items-center justify-center">
-                        <span className="text-[20vw] select-none ghost-text font-headline tracking-[-0.05em] font-bold">{t("diferenciais_ghost")}</span>
+                        <span className="text-[20vw] select-none ghost-text font-headline tracking-[-0.05em] font-light">{t("diferenciais_ghost")}</span>
                     </div>
                     <div className="relative z-10 max-w-7xl mx-auto px-8 md:px-24">
                         <h2 className="text-h2 text-center mb-32 max-w-3xl mx-auto text-white">
@@ -189,7 +189,7 @@ export default function AngeloPage() {
                 {/* 5. Estrutura */}
                 <section className="bg-[#000000] px-12 relative overflow-hidden flex items-center justify-center min-h-[600px] py-[131px]">
                     <div className="absolute bottom-0 left-0 right-0 flex justify-center pointer-events-none select-none overflow-hidden">
-                        <span className="font-bold text-[18vw] tracking-[-0.05em] leading-none translate-y-[40%] opacity-50" style={{ color: "transparent", WebkitTextStroke: "1px rgba(255,255,255,0.1)" }}>{t("estrutura_ghost")}</span>
+                        <span className="font-light text-[18vw] tracking-[-0.05em] leading-none translate-y-[40%] opacity-50" style={{ color: "transparent", WebkitTextStroke: "1px rgba(255,255,255,0.1)" }}>{t("estrutura_ghost")}</span>
                     </div>
                     <div className="relative z-10 max-w-6xl mx-auto w-full">
                         <div className="text-center mb-20">
@@ -257,7 +257,7 @@ export default function AngeloPage() {
                 {/* 7. Depoimentos */}
                 <section className="bg-[#000000] px-12 relative overflow-hidden flex items-center justify-center h-[480px] max-h-[480px]">
                     <div className="absolute bottom-0 left-0 right-0 flex justify-center pointer-events-none select-none overflow-hidden">
-                        <span className="font-bold text-[18vw] tracking-[-0.05em] text-[#3a3a3a] leading-none translate-y-[40%] opacity-40 font-headline">{t("dep_ghost")}</span>
+                        <span className="font-light text-[18vw] tracking-[-0.05em] text-[#3a3a3a] leading-none translate-y-[40%] opacity-40 font-headline">{t("dep_ghost")}</span>
                     </div>
 
                     {/* Navigation */}

@@ -114,7 +114,7 @@ export default function ScamAlertBanner() {
 
                 <p className="font-label uppercase tracking-[0.3em] text-[10px] text-black/60 mb-4">{c.eyebrow}</p>
 
-                <h2 id="hm-alert-title" className="font-label uppercase tracking-[0.12em] text-[18px] md:text-[20px] font-bold leading-snug mb-5">
+                <h2 id="hm-alert-title" className="font-label uppercase tracking-[0.12em] text-[18px] md:text-[20px] font-normal leading-snug mb-5">
                     {c.title}
                 </h2>
 
