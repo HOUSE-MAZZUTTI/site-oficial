@@ -20,7 +20,7 @@ export default function StudioEnsaioPage() {
     const t = useTranslations('studio_ensaio');
     const [formCta, setFormCta] = useState(null);
     const openForm = (ctaLocation, packageSelected = null) => {
-        track('Lead', { lead_type: 'studio_ensaio', content_name: `Ensaio Form — ${ctaLocation}` });
+        track('FormOpen', { lead_type: 'studio_ensaio', content_name: `Ensaio Form — ${ctaLocation}` });
         setFormCta({ ctaLocation, packageSelected });
     };
     const closeForm = () => setFormCta(null);

@@ -20,7 +20,7 @@ export default function StudioBookPage() {
     const t = useTranslations('studio_book');
     const [formCta, setFormCta] = useState(null);
     const openForm = (ctaLocation, packageSelected = null) => {
-        track('Lead', { lead_type: 'studio_book', content_name: `Book Form — ${ctaLocation}` });
+        track('FormOpen', { lead_type: 'studio_book', content_name: `Book Form — ${ctaLocation}` });
         setFormCta({ ctaLocation, packageSelected });
     };
     const closeForm = () => setFormCta(null);

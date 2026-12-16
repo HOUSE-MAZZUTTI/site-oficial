@@ -1,19 +1,10 @@
 // Registra clique no WhatsApp no banco + abre o link.
 // Fire-and-forget: nunca bloqueia a abertura do WA por erro de rede/banco.
 
-const HOUSE_WHATSAPP = '5511952347533'
-const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']
+import { getAttribution } from '@/lib/attribution'
+import { track } from '@/components/analytics/Tracking'
 
-function getUtmFromUrl() {
-  if (typeof window === 'undefined') return {}
-  const params = new URLSearchParams(window.location.search)
-  const utm = {}
-  for (const key of UTM_KEYS) {
-    const value = params.get(key)
-    if (value) utm[key] = value
-  }
-  return utm
-}
+const HOUSE_WHATSAPP = '5511952347533'
 
 /**
  * Registra o clique em banco e abre o WhatsApp da House.
@@ -25,11 +16,14 @@ function getUtmFromUrl() {
  */
 export async function trackAndOpenWhatsApp({ location, message = '', source } = {}) {
   const currentSource = source ?? (typeof window !== 'undefined' ? window.location.pathname : null)
-  const utm = getUtmFromUrl()
+  const utm = getAttribution()
 
   // Abre o WA imediatamente — não aguarda o registro
   const encodedMsg = message ? `?text=${encodeURIComponent(message)}` : ''
   window.open(`https://wa.me/${HOUSE_WHATSAPP}${encodedMsg}`, '_blank', 'noopener,noreferrer')
+
+  // GA4, Meta e Google Ads (se houver label e consentimento)
+  track('Contact', { method: 'whatsapp', location, source: currentSource })
 
   // Registra em background — ignora erros silenciosamente
   try {

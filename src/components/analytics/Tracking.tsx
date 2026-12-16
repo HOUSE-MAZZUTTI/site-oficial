@@ -7,7 +7,14 @@
  * o pageview GA4 (que foi desativado no layout para evitar double-count).
  *
  * Conversões Google Ads: defina NEXT_PUBLIC_GADS_LEAD_LABEL e
- * NEXT_PUBLIC_GADS_PURCHASE_LABEL nas env vars com os labels da conta.
+ * NEXT_PUBLIC_GADS_PURCHASE_LABEL (e NEXT_PUBLIC_GADS_WHATSAPP_LABEL) nas env
+ * vars com os labels da conta. Precisam existir NO BUILD.
+ *
+ * O que conta como quê:
+ *   Lead     → formulário ENVIADO (disparado só em src/lib/submitLead.js)
+ *   Contact  → clique que abre o WhatsApp
+ *   FormOpen → abriu o formulário (não é conversão)
+ *   CtaClick → clicou em chamada que leva a outra página (não é conversão)
  *   track('Lead',     { lead_type: 'contato', value: 0 })
  *   track('Purchase', { value: 149, currency: 'BRL', transaction_id: 'xxx' })
  */
@@ -16,12 +23,14 @@
 import Script from 'next/script'
 import { useEffect } from 'react'
 import { useConsent } from '@/components/consent/ConsentProvider'
+import { syncAttribution } from '@/lib/attribution'
 
 const FB_PIXEL_ID = process.env.NEXT_PUBLIC_FB_PIXEL_ID
 const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
 const GADS_ID = 'AW-10839122958'
 const GADS_LEAD_LABEL = process.env.NEXT_PUBLIC_GADS_LEAD_LABEL ?? ''
 const GADS_PURCHASE_LABEL = process.env.NEXT_PUBLIC_GADS_PURCHASE_LABEL ?? ''
+const GADS_WHATSAPP_LABEL = process.env.NEXT_PUBLIC_GADS_WHATSAPP_LABEL ?? ''
 
 declare global {
   interface Window {
@@ -32,7 +41,18 @@ declare global {
 }
 
 export type TrackEvent =
-  'ViewContent' | 'InitiateCheckout' | 'AddToCart' | 'Purchase' | 'Lead' | 'CompleteRegistration'
+  | 'ViewContent'
+  | 'InitiateCheckout'
+  | 'AddToCart'
+  | 'Purchase'
+  | 'Lead'
+  | 'CompleteRegistration'
+  | 'Contact'
+  | 'FormOpen'
+  | 'CtaClick'
+
+// Eventos que não existem no padrão da Meta → trackCustom.
+const META_CUSTOM = new Set<TrackEvent>(['FormOpen', 'CtaClick'])
 
 export interface TrackPayload {
   content_name?: string
@@ -50,7 +70,7 @@ export function track(event: TrackEvent, payload: TrackPayload = {}) {
   // Meta Pixel
   try {
     if (typeof window.fbq === 'function') {
-      window.fbq('track', event, payload)
+      window.fbq(META_CUSTOM.has(event) ? 'trackCustom' : 'track', event, payload)
     }
   } catch {}
 
@@ -64,6 +84,9 @@ export function track(event: TrackEvent, payload: TrackPayload = {}) {
         Purchase: 'purchase',
         Lead: 'generate_lead',
         CompleteRegistration: 'sign_up',
+        Contact: 'whatsapp_click',
+        FormOpen: 'form_open',
+        CtaClick: 'cta_click',
       }
       const gaEvent = gaEventMap[event]
       window.gtag('event', gaEvent, {
@@ -77,12 +100,16 @@ export function track(event: TrackEvent, payload: TrackPayload = {}) {
       })
 
       // Google Ads conversions específicas (Smart Bidding)
-      if (event === 'Lead' && GADS_LEAD_LABEL) {
+      // Cadastro de talento não é cliente: não entra como conversão de anúncio.
+      if (event === 'Lead' && GADS_LEAD_LABEL && payload.segment !== 'talents') {
         window.gtag('event', 'conversion', {
           send_to: `${GADS_ID}/${GADS_LEAD_LABEL}`,
           value: payload.value ?? 0,
           currency: payload.currency ?? 'BRL',
         })
+      }
+      if (event === 'Contact' && GADS_WHATSAPP_LABEL) {
+        window.gtag('event', 'conversion', { send_to: `${GADS_ID}/${GADS_WHATSAPP_LABEL}` })
       }
       if (event === 'Purchase' && GADS_PURCHASE_LABEL) {
         window.gtag('event', 'conversion', {
@@ -107,6 +134,7 @@ export default function Tracking() {
   // Este useEffect atualiza o sinal assim que o ConsentProvider tem a decisão.
   useEffect(() => {
     if (consent === null) return // ainda sem decisão
+    syncAttribution()
     if (typeof window === 'undefined' || typeof window.gtag !== 'function') return
     window.gtag('consent', 'update', {
       ad_storage: allowMarketing ? 'granted' : 'denied',

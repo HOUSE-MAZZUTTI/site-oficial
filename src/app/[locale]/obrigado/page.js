@@ -98,8 +98,7 @@ export default async function ObrigadoPage({ searchParams }) {
 
   return (
     <main className="min-h-screen bg-background flex items-center justify-center px-6">
-      {/* Lead — dispara conversão de lead (formulários studio/produtora/agencia/default) */}
-      <ConversionOnMount event="Lead" payload={{ lead_type: from || 'default' }} />
+      {/* O Lead já foi contado em submitLead(); contar aqui de novo duplicaria. */}
       <div className="flex flex-col items-center text-center max-w-2xl">
         <h2 className="font-headline text-5xl md:text-7xl text-black">{t('title')}</h2>
         <p className="font-body text-lg md:text-xl text-zinc-600 mt-4 max-w-xl">{t(subKey)}</p>

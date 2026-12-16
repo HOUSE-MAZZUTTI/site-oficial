@@ -287,7 +287,7 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
                                 <h3 className="font-headline italic text-2xl text-zinc-900 mb-8">{cta.headline}</h3>
                                 <Link
                                     href={cta.href}
-                                    onClick={() => track('Lead', { lead_type: cta.lead_type, content_name: article.titulo })}
+                                    onClick={() => track('CtaClick', { lead_type: cta.lead_type, content_name: article.titulo })}
                                     className="inline-block px-12 py-4 bg-black text-white font-label uppercase tracking-[0.3em] text-[11px] hover:bg-zinc-800 transition-colors"
                                 >
                                     {cta.label}

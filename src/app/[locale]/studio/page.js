@@ -247,7 +247,7 @@ export default function StudioPage() {
                                     <p className="hero-animate text-body text-white/80 mb-12 measure-editorial" style={{ opacity: 0, transform: 'translateY(30px)' }}>
                                         {heroSlides[currentBannerSlide].texto}
                                     </p>
-                                    <button type="button" onClick={() => { track('Lead', { lead_type: 'studio', content_name: 'Studio Form' }); setIsStudioFormOpen(true); }} className="hero-animate group relative px-12 py-4 border-[0.5px] border-white/40 text-white text-button hover:bg-white hover:text-black transition-all duration-500" style={{ opacity: 0, transform: 'translateY(30px)' }}>
+                                    <button type="button" onClick={() => { track('FormOpen', { lead_type: 'studio', content_name: 'Studio Form' }); setIsStudioFormOpen(true); }} className="hero-animate group relative px-12 py-4 border-[0.5px] border-white/40 text-white text-button hover:bg-white hover:text-black transition-all duration-500" style={{ opacity: 0, transform: 'translateY(30px)' }}>
                                         {t('hero_cta')}
                                     </button>
                                 </div>
@@ -581,7 +581,7 @@ export default function StudioPage() {
                             </div>
                         </div>
                         <div className="flex flex-col items-center space-y-10">
-                            <button type="button" onClick={() => { track('Lead', { lead_type: 'studio', content_name: 'Studio Form' }); setIsStudioFormOpen(true); }} className="inline-block px-16 py-6 border-[0.5px] border-white text-white text-button hover:bg-white hover:text-black transition-all duration-500">
+                            <button type="button" onClick={() => { track('FormOpen', { lead_type: 'studio', content_name: 'Studio Form' }); setIsStudioFormOpen(true); }} className="inline-block px-16 py-6 border-[0.5px] border-white text-white text-button hover:bg-white hover:text-black transition-all duration-500">
                                 {t('cta_btn')}
                             </button>
                             <div className="flex flex-col items-center gap-2">

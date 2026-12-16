@@ -7,6 +7,8 @@
 // Centralizar aqui protege TODOS os formulários de lead sem alterar cada um.
 
 import { getRecaptchaToken } from '@/lib/recaptcha/client'
+import { getAttribution } from '@/lib/attribution'
+import { track } from '@/components/analytics/Tracking'
 import { clientLog as logger } from '@/lib/logger-client'
 
 const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL
@@ -42,7 +44,11 @@ export async function submitLead(payload) {
         'content-type': 'application/json',
         'Authorization': `Bearer ${SUPABASE_ANON_KEY}`
       },
-      body: JSON.stringify({ ...payload, recaptchaToken }),
+      body: JSON.stringify({
+        ...payload,
+        utm: { ...getAttribution(), ...(payload.utm ?? {}) },
+        recaptchaToken,
+      }),
     })
   } catch (networkErr) {
     logger.error({ err: networkErr }, '[submitLead] network error')
@@ -53,6 +59,16 @@ export async function submitLead(payload) {
     const detail = data?.error || `HTTP ${res.status}`
     logger.error({ status: res.status, detail, payload }, '[submitLead] falhou')
     throw new Error(`Falha ao enviar (${detail}). Se persistir, fale com contato@housemazzutti.com.`)
+  }
+  // Único ponto em que um formulário conta como Lead: depois de salvo no banco.
+  track('Lead', {
+    lead_type: payload.lead_type,
+    segment: payload.segment,
+    content_name: payload.source,
+  })
+  // Os formulários saem do site logo em seguida (WhatsApp): dá tempo de o evento partir.
+  if (typeof window !== 'undefined' && (window.gtag || window.fbq)) {
+    await new Promise((resolve) => setTimeout(resolve, 300))
   }
   return data
 }

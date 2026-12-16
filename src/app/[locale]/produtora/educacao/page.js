@@ -15,7 +15,7 @@ import BlogSection from '@/app/components/BlogSection';
 export default function ProdutoraEducacaoPage() {
     const t = useTranslations('produtora_educacao');
     const [formCta, setFormCta] = useState(null);
-    const openForm = (ctaLocation) => { track('Lead', { lead_type: 'produtora_educacao', content_name: `Educação Form — ${ctaLocation}` }); setFormCta({ ctaLocation }); };
+    const openForm = (ctaLocation) => { track('FormOpen', { lead_type: 'produtora_educacao', content_name: `Educação Form — ${ctaLocation}` }); setFormCta({ ctaLocation }); };
     const closeForm = () => setFormCta(null);
 
     useEffect(() => {

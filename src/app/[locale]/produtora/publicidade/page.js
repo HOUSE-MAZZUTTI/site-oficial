@@ -18,7 +18,7 @@ import {useTranslations} from 'next-intl';
 export default function ProdutoraPublicidadePage() {
     const t = useTranslations('produtora_publicidade');
     const [formCta, setFormCta] = useState(null);
-    const openForm = (ctaLocation, packageSelected = null) => { track('Lead', { lead_type: 'produtora_publicidade', content_name: `produtora_publicidade Form — ${ctaLocation}` }); setFormCta({ ctaLocation, packageSelected }); };
+    const openForm = (ctaLocation, packageSelected = null) => { track('FormOpen', { lead_type: 'produtora_publicidade', content_name: `produtora_publicidade Form — ${ctaLocation}` }); setFormCta({ ctaLocation, packageSelected }); };
     const closeForm = () => setFormCta(null);
 
     useEffect(() => {

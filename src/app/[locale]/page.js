@@ -29,7 +29,7 @@ export default function Home() {
     // não baixa nada. Sem isso, o `autoPlay` fazia o desktop puxar também o vídeo
     // vertical de 72 MB escondido em `display:none` — medido: 11,2s já bufferizados.
     const [isMobileHero, setIsMobileHero] = useState(null);
-    const openHomeForm = () => { track('Lead', { lead_type: 'home', content_name: 'Home Form' }); setIsHomeFormOpen(true); };
+    const openHomeForm = () => { track('FormOpen', { lead_type: 'home', content_name: 'Home Form' }); setIsHomeFormOpen(true); };
 
     const heroSlides = [
         {

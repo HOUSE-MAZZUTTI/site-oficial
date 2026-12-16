@@ -19,7 +19,7 @@ export default function ProdutoraPage() {
     const tFooter = useTranslations('footer')
     const [formCta, setFormCta] = useState(null)
     const openForm = (ctaLocation) => {
-        track('Lead', { lead_type: 'produtora', content_name: `Produtora Form — ${ctaLocation}` })
+        track('FormOpen', { lead_type: 'produtora', content_name: `Produtora Form — ${ctaLocation}` })
         setFormCta({ ctaLocation })
     }
     const closeForm = () => setFormCta(null)

@@ -42,6 +42,8 @@ export default async function sitemap() {
     {p: '/produtora/institucional', priority: 0.8},
     {p: '/produtora/moda', priority: 0.8},
     {p: '/produtora/publicidade', priority: 0.8},
+    // Polos de moda (uma página por polo, com conteúdo próprio)
+    {p: '/polos/agreste-pernambuco', priority: 0.7},
     {p: '/produtora/direcao', priority: 0.7},
     {p: '/produtora/executiva', priority: 0.7},
     {p: '/produtora/eventos', priority: 0.7},

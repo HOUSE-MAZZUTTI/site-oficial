@@ -16,7 +16,7 @@ export default function AngeloPage() {
     const t = useTranslations("angelo_page");
     const tFooter = useTranslations('footer');
     const [formCta, setFormCta] = useState(null);
-    const openForm = (ctaLocation) => { track('Lead', { lead_type: 'angelo', content_name: `Ângelo Form — ${ctaLocation}` }); setFormCta({ ctaLocation }); };
+    const openForm = (ctaLocation) => { track('FormOpen', { lead_type: 'angelo', content_name: `Ângelo Form — ${ctaLocation}` }); setFormCta({ ctaLocation }); };
     const closeForm = () => setFormCta(null);
     const [currentSlide, setCurrentSlide] = useState(0);
 

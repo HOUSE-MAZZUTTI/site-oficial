@@ -23,7 +23,7 @@ export default function AgenciaPage() {
     const [currentBannerSlide, setCurrentBannerSlide] = useState(0)
 
     const openForm = () => {
-        track('Lead', { lead_type: 'agencia', content_name: 'Agência Form' })
+        track('FormOpen', { lead_type: 'agencia', content_name: 'Agência Form' })
         setFormOpen(true)
     }
     const closeForm = () => setFormOpen(false)
