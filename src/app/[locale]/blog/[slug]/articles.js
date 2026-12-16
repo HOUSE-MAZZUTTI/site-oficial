@@ -4405,9 +4405,9 @@ export const articles = {
     "keywords": "onde fazer book fotográfico São Paulo, studio book profissional SP, book fotográfico profissional, Studio HMZT, House Mazzutti, book editorial São Paulo",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/onde-fazer-book-fotografico-sao-paulo/cover.webp",
-      "fallback": "/images/blog/book-para-modelos/book-fotografico-profissional-mood-editorial-house-mazzutti.webp",
-      "alt": "Studio fotográfico profissional para book em São Paulo com direção criativa House Mazzutti"
+      "src": "/images/blog/capas-2026-12/bastidor-book-fotografico-estudio-sao-paulo-house-mazzutti-capa.webp",
+      "alt": "Bastidor de book fotográfico em estúdio em São Paulo: equipe ajusta cabelo e figurino enquanto o fotógrafo clica",
+      "caption": "Bastidor de book · Studio House Mazzutti"
     },
     "respostaDireta": "Para fazer um book fotográfico profissional em São Paulo, a escolha do studio é a decisão mais crítica — mais do que o fotógrafo isolado. O studio certo oferece direção criativa, não apenas câmera. O Studio HMZT, da House Mazzutti, trabalha com briefing de marca pessoal, moodboard e direção de imagem antes de abrir qualquer obturador.",
     "intro": "São Paulo tem centenas de fotógrafos e dezenas de studios. O problema não é a falta de opção — é a falta de critério para distinguir o que entrega resultado do que entrega foto. A diferença entre um book que trabalha por você e um book que fica numa pasta do celular está, quase sempre, em uma decisão anterior à primeira imagem: a escolha de onde e com quem fazer.",
@@ -4478,9 +4478,9 @@ export const articles = {
     "keywords": "agência de branding premium São Paulo, branding estratégico SP, agência de marca São Paulo, House Mazzutti, identidade visual premium, branding posicionamento",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/agencia-branding-premium-sao-paulo/cover.webp",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp",
-      "alt": "Agência de branding premium em São Paulo — processo estratégico House Mazzutti"
+      "src": "/images/blog/capas-2026-12/fita-vhs-hmzt-branding-house-mazzutti-capa.webp",
+      "alt": "Fita VHS com etiqueta HMZT House Mazzutti e fita magnética solta formando um emaranhado",
+      "caption": "HMZT · Agência House Mazzutti"
     },
     "respostaDireta": "Uma agência de branding premium se distingue pela profundidade estratégica antes de qualquer execução visual. Branding de alto nível começa com diagnóstico de posicionamento, análise de mercado e definição de território de marca — não com escolha de paleta. A Agência House Mazzutti, em São Paulo, opera nesse modelo: estratégia como base, identidade visual como consequência.",
     "intro": "Existe uma confusão cara no mercado: chamar de branding o que é apenas design. Design resolve forma. Branding resolve posição. Contratar uma agência que faz o segundo pensando que faz o primeiro é um dos erros mais comuns — e mais custosos — de quem está construindo marca em São Paulo. A diferença aparece cedo: no briefing, na metodologia e nos resultados que permanecem depois que a paleta de cores já foi esquecida.",
@@ -4624,9 +4624,9 @@ export const articles = {
     "keywords": "o que é direção criativa, diretor criativo, direção criativa para marcas, House Mazzutti, Ângelo Mazzutti diretor criativo, branding criativo São Paulo",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/direcao-criativa-o-que-e/cover.webp",
-      "fallback": "/images/blog/producao-executiva-sistema/direcao-criativa-producao-executiva-house-mazzutti.webp",
-      "alt": "Direção criativa de marca — Ângelo Mazzutti diretor criativo House Mazzutti São Paulo"
+      "src": "/images/blog/capas-2026-12/mesa-direcao-criativa-apresentacao-house-mazzutti-capa.webp",
+      "alt": "Páginas de apresentação de direção criativa impressas e espalhadas sobre uma mesa ao lado de um notebook",
+      "caption": "Direção criativa na mesa · House Mazzutti"
     },
     "respostaDireta": "Direção criativa é a disciplina responsável por garantir que todas as expressões de uma marca — visual, verbal, comportamental — comunicam o mesmo posicionamento. O diretor criativo não executa: define o que deve ser feito, por quê e como. Toda marca que precisa ser coerente ao longo do tempo e através de diferentes canais precisa de direção criativa.",
     "intro": "Existe um ponto na trajetória de uma marca onde os problemas deixam de ser de execução e passam a ser de coerência. O logo foi feito por um designer, o site por uma agência, as redes por um social media e o catálogo por um fotógrafo. Cada um entregou um bom trabalho — mas ninguém garantiu que o conjunto fala a mesma coisa. Esse ponto é onde a direção criativa entra. E onde a maioria das marcas percebe que precisava dela desde o início.",
