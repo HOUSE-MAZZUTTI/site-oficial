@@ -204,6 +204,14 @@ export const leadership = {
  * Ângelo como "real + permissão". Nomes de pessoas públicas nunca entram aqui —
  * ver `blockedNames`.
  *
+ * Contagem de aparições no editorial em 2026-12-16, sobre 92 matérias
+ * (matérias / menções):
+ * Jequiti 7/40 · WePink 8/26 · Dumond 6/9 · Océane 5/8 · Poéma Paris 4/5 ·
+ * Signus 3/4 · Elyah 2/2 · Unique Chic 1/3 · Natália Beauty 1/1.
+ *
+ * Beatco, Saue e Camilla Scarpa aparecem em anotações antigas mas têm ZERO
+ * menção no editorial — ficam de fora até a Direção confirmar.
+ *
  * TODO 0.5 — confirmar se a lista do Drive (LOGO CLIENTES) traz outras marcas
  * liberadas que ainda não apareceram no editorial.
  */
@@ -215,6 +223,8 @@ export const approvedClients: readonly string[] = [
   'Poéma Paris',
   'Signus',
   'Elyah',
+  'Unique Chic',
+  'Natália Beauty',
 ] as const
 
 /** Figuras públicas/celebridades — bloqueadas até "real + permissão" explícito. */
