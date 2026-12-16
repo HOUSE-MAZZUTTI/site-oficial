@@ -15,8 +15,6 @@ beforeEach(() => {
   vi.resetModules()
   vi.stubEnv('NEXT_PUBLIC_SUPABASE_URL', 'https://x.test')
   vi.stubEnv('NEXT_PUBLIC_SUPABASE_ANON_KEY', 'k')
-  vi.stubEnv('NEXT_PUBLIC_GADS_LEAD_LABEL', 'LEAD')
-  vi.stubEnv('NEXT_PUBLIC_GADS_WHATSAPP_LABEL', 'WA')
   window.sessionStorage.clear()
   window.gtag = vi.fn()
   window.open = vi.fn()
@@ -26,6 +24,8 @@ beforeEach(() => {
 afterEach(() => vi.unstubAllEnvs())
 
 const events = () => (window.gtag as ReturnType<typeof vi.fn>).mock.calls.map((c) => c[1])
+const sentTo = () =>
+  (window.gtag as ReturnType<typeof vi.fn>).mock.calls.find((c) => c[1] === 'conversion')?.[2].send_to
 const reply = (ok: boolean) =>
   vi.stubGlobal('fetch', vi.fn(async () => ({ ok, status: ok ? 201 : 400, json: async () => ({}) })))
 const body = () => JSON.parse((fetch as ReturnType<typeof vi.fn>).mock.calls[0][1].body)
@@ -36,6 +36,7 @@ describe('contagem de leads', () => {
     const { submitLead } = await import('@/lib/submitLead')
     await submitLead({ segment: 'commercial', lead_type: 'cliente_produtora', name: 'Teste' })
     expect(events()).toEqual(['generate_lead', 'conversion'])
+    expect(sentTo()).toBe('AW-16938050518/Lq6TCOHSic4dENbH2Iw_')
   })
 
   it('envio com erro não conta nada', async () => {
@@ -60,6 +61,7 @@ describe('contagem de leads', () => {
     const { trackAndOpenWhatsApp } = await import('@/lib/trackWhatsAppClick')
     await trackAndOpenWhatsApp({ location: 'teste' })
     expect(events()).toEqual(['whatsapp_click', 'conversion'])
+    expect(sentTo()).toBe('AW-16938050518/gEG0COTSic4dENbH2Iw_')
     expect(body().utm).toEqual({ gclid: 'abc', utm_campaign: 'agreste' })
   })
 
