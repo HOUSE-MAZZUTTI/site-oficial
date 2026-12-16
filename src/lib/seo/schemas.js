@@ -2015,7 +2015,36 @@ export function blogPostingSchema({slug, titulo, metaDescription, data, cover, r
     },
     inLanguage: 'pt-BR',
     mainEntityOfPage: url,
-    ...(respostaDireta && {abstract: respostaDireta}),
+    // Liga o artigo ao Blog e à entidade-mãe: dá ao motor generativo o caminho
+    // de volta para QUEM respondeu, não só O QUE foi respondido.
+    isPartOf: {
+      '@type': 'Blog',
+      '@id': `${SITE}/pt/blog/#blog`,
+      name: `Editorial ${brand.name}`,
+      publisher: {'@id': ORG_ID},
+    },
+    about: {'@id': ORG_ID},
+    ...(respostaDireta && {
+      abstract: respostaDireta,
+      // O bloco "Resposta rápida" (id="article-speakable" em ArticleContent.js)
+      // é o trecho desenhado para ser extraído e citado. Marcá-lo como speakable
+      // diz ao motor exatamente qual parágrafo é a resposta canônica.
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['#article-speakable'],
+      },
+      // Mesmo conteúdo exposto como par pergunta/resposta: é o formato que os
+      // motores generativos extraem com mais fidelidade.
+      mainEntity: {
+        '@type': 'Question',
+        name: titulo,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: respostaDireta,
+          url,
+        },
+      },
+    }),
     ...(keywords && {keywords: Array.isArray(keywords) ? keywords.join(', ') : keywords}),
   }
 }

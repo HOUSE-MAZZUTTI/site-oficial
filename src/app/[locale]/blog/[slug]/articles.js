@@ -4964,6 +4964,8 @@ export const articles = {
   metaDescription: 'Ângelo Mazzutti sobre direção criativa: por que ela é decisão e processo, não gosto visual — e o que separa uma marca bonita de uma marca que move algo.',
   data: 'Outubro 2026',
   categoria: 'Agência — Branding',
+  cluster: 'agencia',
+  respostaDireta: 'Direção criativa não é acabamento visual: é a decisão que vem antes da imagem. Ela define o que a marca está tentando resolver, que percepção precisa mudar e qual gramática visual sustenta essa mudança — e só então trata de estética. É por isso que uma comunicação pode estar bonita e, ainda assim, não mover nada: o que falta não é talento de execução, é direção. Na prática, dirigir é escolher o que entra, o que fica de fora e por quê, do briefing ao master. Quem contrata direção criativa deve avaliar processo e critério de decisão, não portfólio bonito.',
   keywords: [
     'direção criativa',
     'o que é direção criativa',
@@ -5381,6 +5383,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     metaDescription: 'O calendário completo da moda em 2027 — de Copenhague a São Paulo — e a leitura estratégica de cada evento para marcas, agências e produtoras.',
     data: 'Setembro 2026',
     categoria: 'Agência — Branding',
+    cluster: 'agencia',
+    respostaDireta: 'O calendário da moda em 2027 funciona como infraestrutura de atenção: janeiro abre com Copenhague e Pitti Uomo, fevereiro concentra as quatro capitais na temporada de inverno, março traz o novo desenho do calendário brasileiro, junho leva a moda à régua da criatividade em Cannes Lions e julho fecha o teto da direção criativa com a Alta-Costura em Paris. Para marcas, agências e produtoras, o valor de cada evento não está no ingresso — está em saber, com antecedência, onde a atenção do mercado vai se concentrar e o que produzir a partir disso.',
     keywords: [
       'calendário da moda 2027', 'eventos de moda 2027', 'branding estratégico',
       'posicionamento de marca', 'São Paulo Fashion Week 2027', 'Copenhagen Fashion Week',
@@ -5474,6 +5478,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     metaDescription: 'Guia completo dos eventos de publicidade e marketing digital em 2027 — Super Bowl LXI, Cannes Lions, Digitalks, RD Summit — com leitura estratégica de posicionamento de marca.',
     data: 'Setembro 2026',
     categoria: 'Agência — Branding',
+    cluster: 'agencia',
+    respostaDireta: 'Os eventos que movem publicidade e marketing em 2027 incluem o Super Bowl LXI em fevereiro, Digitalks entre maio e junho, Cannes Lions em junho como régua global de criatividade, Spikes Asia e Dubai Lynx como parâmetros que o mercado brasileiro costuma ignorar, e Social Media Week, RD Summit e Adobe MAX no segundo semestre. A diferença entre a marca que aparece e a que apenas assiste não está em quem compra ingresso: está em quem lê, com doze meses de antecedência, onde a atenção vai se concentrar e transforma isso em plano de posicionamento.',
     keywords: [
       'eventos de publicidade 2027', 'eventos de marketing digital 2027', 'Cannes Lions 2027',
       'Super Bowl LXI publicidade', 'RD Summit 2027', 'branding estratégico',
@@ -5573,6 +5579,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     metaDescription: 'SP-Arte, Bienal, Design Weekend, Adobe MAX, Milan e Miami: o calendário criativo de 2027 lido como formação, repertório e posicionamento de marca.',
     data: 'Setembro 2026',
     categoria: 'Academy — Formação',
+    cluster: 'academy',
+    respostaDireta: 'Para o profissional criativo, repertório tem endereço e data. Em 2027 o eixo é: SP-Arte em abril educando o olho para o mercado de arte, a Bienal reorganizando o ano criativo de São Paulo em setembro, Social Media Week e Design Weekend no eixo digital-material entre setembro e outubro, e Adobe MAX em outubro trazendo a discussão de ferramenta e IA que ninguém pode terceirizar. São Paulo concentra, em poucos quilômetros, Pavilhão da Bienal, MASP, Pinacoteca e IMS — o que torna a formação por frequentação mais acessível aqui do que em qualquer outra cidade brasileira.',
     keywords: [
       'eventos de arte e design 2027', 'SP-Arte 2027', 'Bienal de São Paulo 2027',
       'Design Weekend São Paulo', 'direção criativa', 'formação em fotografia São Paulo',
@@ -5671,6 +5679,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     metaDescription: 'CES, SXSW, NAB, Cannes Lions, Adobe MAX, CCXP e The Game Awards: o calendário de 2027 lido por quem dirige produção audiovisual de marca.',
     data: 'Setembro 2026',
     categoria: 'Produtora — Publicidade',
+    cluster: 'produtora',
+    respostaDireta: 'Em 2027 a pergunta sobre vídeo de marca deixa de ser "produzir ou não" e passa a ser o que se constrói ao produzir. O calendário que importa para produtoras e marcas: CES em janeiro e SXSW em março definindo régua técnica e narrativa, NAB Show em abril reorganizando o fluxo de produção, Cannes Lions em junho com a leitura do Film Grand Prix, Adobe MAX em novembro tratando de IA generativa na pós-produção, e CCXP e The Game Awards em dezembro no território da narrativa. O que a IA derrubou não foi o custo: foi a barreira técnica — e isso muda o que diferencia uma produção.',
     keywords: [
       'produção audiovisual para marcas', 'produtora de vídeo São Paulo', 'direção criativa audiovisual',
       'IA na produção de vídeo', 'NAB Show 2027', 'Cannes Lions 2027',
@@ -5760,6 +5770,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     metaDescription: 'Milão SS27 acontece de 22 a 28 de setembro de 2026. Uma leitura estratégica de ofício, material e ritmo de coleção — e como isso chega ao briefing brasileiro.',
     data: 'Setembro 2026',
     categoria: 'Produtora — Publicidade',
+    cluster: 'produtora',
+    respostaDireta: 'A Semana de Moda de Milão acontece de 22 a 28 de setembro de 2026, apresentando a temporada Primavera-Verão 2027 com cerca de sessenta desfiles, abertura da Prada, o segundo capítulo de Demna na Gucci e um Vogue World dedicado ao toque humano na era da tecnologia. Para marcas brasileiras, o que importa não é a tendência da passarela — é o ciclo de defasagem com que Milão chega ao Brasil e o que se faz com essa leitura na segunda-feira seguinte: ofício, material e ritmo de coleção viram briefing antes de virarem cópia tardia.',
     keywords: [
       'semana de moda de milão 2026', 'milão SS27', 'campanha de moda', 'direção criativa',
       'narrativa de marca', 'produtora audiovisual de moda', 'posicionamento de marca',
@@ -8218,6 +8230,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   metaDescription: 'Análise estratégica da presença da Reserva no São Paulo Fashion Week: como uma marca de moda usa evento para afirmar posicionamento, não para vender.',
   data: 'Outubro 2026',
   categoria: 'Agência — Branding',
+  cluster: 'agencia',
+  respostaDireta: 'A Reserva não foi ao São Paulo Fashion Week para vender roupa — foi para declarar território. Essa diferença entre vender e declarar é o que separa uma marca de moda que cresce de uma que apenas gira estoque. O caso mostra como uma marca acessível constrói território simbólico sem se descaracterizar: usa o evento como afirmação de posicionamento, integra a campanha à presença física e sustenta a leitura depois que a passarela acaba. A lição para outras marcas é que evento de moda é plataforma de percepção, não ponto de venda.',
   keywords: [
     'branding de moda',
     'posicionamento de marca',
@@ -8334,6 +8348,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   metaDescription: 'Por que São Paulo concentra talento, cliente premium e cadeia criativa completa — e o que isso muda para marcas que decidem onde operar.',
   data: 'Outubro 2026',
   categoria: 'Agência — Branding',
+  cluster: 'agencia',
+  respostaDireta: 'São Paulo concentra de forma estruturalmente desproporcional a criatividade profissional brasileira por três razões combinadas: densidade de talento, presença do cliente premium e uma cadeia criativa completa que vai do conceito à produção e à distribuição, sem precisar sair da cidade. A isso se soma seu papel de laboratório de comportamento do país. Para quem constrói marca, isso significa que operar em São Paulo encurta o caminho entre ideia e execução — e que marcas de fora ganham ao buscar aqui a etapa de direção e produção, mesmo mantendo operação em outra praça.',
   keywords: [
     'branding estratégico São Paulo',
     'posicionamento de marca',
@@ -8465,6 +8481,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   metaDescription: 'Dupes e masstige democratizaram a estética de luxo. O que separa premium de acessível hoje não é imagem — é narrativa de marca. Uma leitura estratégica.',
   data: 'Outubro 2026',
   categoria: 'Agência — Branding',
+  cluster: 'agencia',
+  respostaDireta: 'Dupes e masstige democratizaram a estética de luxo: a consumidora aprendeu a reconhecer a superfície do premium sem precisar comprá-la. O efeito é que imagem bonita deixou de ser vantagem competitiva — e o que diferencia uma marca premium hoje é narrativa, não visual. Para o editorial de moda, isso muda o briefing: a campanha precisa carregar ponto de vista, origem e critério, não apenas produção caprichada. Marcas premium respondem ao movimento aprofundando história e coerência de marca, não se rebaixando ao preço nem subindo o acabamento.',
   keywords: [
     'dupes',
     'masstige',
@@ -8597,6 +8615,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
   metaDescription: 'Análise estratégica do posicionamento de marca de Sabrina Sato: consistência, expansão de mercado e as lições para fundadores e executivos.',
   data: 'Outubro 2026',
   categoria: 'Agência — Branding',
+  cluster: 'agencia',
+  respostaDireta: 'Sabrina Sato costuma ser lida como fenômeno de popularidade quando deveria ser lida como arquitetura de marca. Três décadas de exposição sustentadas por decisões repetidas, território defendido e expansão sem diluição: há um núcleo de percepção que ela nunca muda, e é ele que permite transitar entre plataformas e mercados sem perder identidade. Para fundadores e executivos, a lição é que marca pessoal não se constrói com volume de aparições, e sim com consistência como sistema — o que se recusa a fazer define a marca tanto quanto o que se faz.',
   keywords: [
     'marca pessoal',
     'posicionamento de marca',
@@ -8732,6 +8752,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     metaDescription: 'Ângelo Mazzutti abre o processo real de uma campanha de moda na House Mazzutti — da imersão à entrega do master, e o que acontece longe da câmera.',
     data: 'Outubro 2026',
     categoria: 'Produtora — Publicidade',
+    cluster: 'produtora',
+    respostaDireta: 'A House Mazzutti estrutura uma campanha de moda em seis etapas: Imersão (antes do briefing formal, para entender o negócio), Leitura (interpretação do problema de percepção), Conceito (da tese à gramática visual), Tratamento (decupagem, casting e locação — o que não pode ser improviso), Produção (o set, que só parece fluido porque foi decidido antes) e Fine Art com entrega do master. O processo começa semanas antes da primeira diária e termina semanas depois da última. A leveza do resultado final é consequência das decisões tomadas longe da câmera.',
     keywords: [
       'campanha de moda',
       'produtora de campanha de moda',

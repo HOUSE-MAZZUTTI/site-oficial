@@ -1,8 +1,21 @@
 export default function robots() {
-  // AI crawlers explicitamente permitidos para indexação GEO/AEO.
-  // GPTBot (OpenAI), Google-Extended (Gemini/SGE), CCBot (Common Crawl / Anthropic),
-  // ClaudeBot (Anthropic), PerplexityBot, meta-externalagent (Meta AI), Applebot-Extended (Apple AI).
+  // AI crawlers explicitamente permitidos para GEO/AEO.
+  //
+  // Duas famílias, e as duas importam:
+  //
+  // 1) CRAWLERS DE TREINO/ÍNDICE — alimentam o modelo e a base de busca.
+  //    GPTBot (OpenAI), Google-Extended (Gemini), CCBot (Common Crawl),
+  //    ClaudeBot (Anthropic), PerplexityBot, meta-externalagent (Meta AI),
+  //    Applebot-Extended (Apple), Amazonbot (Alexa), cohere-ai, Bytespider (TikTok).
+  //
+  // 2) FETCHERS EM TEMPO REAL — buscam a página NO MOMENTO em que um usuário
+  //    pergunta ao assistente. São eles que produzem a citação com link que o
+  //    usuário vê. Omiti-los custa citação imediata, e eram a lacuna aqui.
+  //    OAI-SearchBot e ChatGPT-User (ChatGPT Search / navegação),
+  //    Claude-User e Claude-SearchBot (Claude), Perplexity-User,
+  //    GoogleOther (Gemini sob demanda), DuckAssistBot, MistralAI-User.
   const aiCrawlerRules = [
+    // Treino / índice
     'GPTBot',
     'Google-Extended',
     'CCBot',
@@ -10,6 +23,18 @@ export default function robots() {
     'PerplexityBot',
     'meta-externalagent',
     'Applebot-Extended',
+    'Amazonbot',
+    'cohere-ai',
+    'Bytespider',
+    // Fetchers em tempo real (geram a citação com link)
+    'OAI-SearchBot',
+    'ChatGPT-User',
+    'Claude-User',
+    'Claude-SearchBot',
+    'Perplexity-User',
+    'GoogleOther',
+    'DuckAssistBot',
+    'MistralAI-User',
   ].map((userAgent) => ({
     userAgent,
     allow: '/',
