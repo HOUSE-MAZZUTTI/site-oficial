@@ -174,32 +174,14 @@ Elyah — são os nomes já publicados com crédito no editorial
 > Adriane Galisteu, Zé Felipe, Simony, Mileide Mihaile, família Abravanel), mesmo
 > em jobs reais — é a regra `blockedNames` do config.
 
-### ⬜ DECIDIR — depoimentos: quais clientes indicar
+### Depoimentos — documento à parte
 
-É o que mais pesa no ranking do Clutch. Há **três caminhos**, e a diferença está
-no esforço que cai sobre o cliente:
+Quais clientes pedir, por qual dos três caminhos do Clutch, e quais matérias
+mandar junto como lastro: **`depoimentos-e-entrevistas.md`**.
 
-| Caminho | Como funciona | Esforço do cliente |
-|---|---|---|
-| **Formulário online** | Você manda o link; o cliente preenche sozinho. O Clutch verifica e edita para clareza antes de publicar. | Baixo — alguns minutos |
-| **Entrevista com analista** | Você indica o contato; um analista do Clutch liga e entrevista. 15–20 min. Publicação em ~2 dias úteis após a ligação. | Médio — agendar e atender |
-| **Review Enrichment** | Você preenche os detalhes do projeto e convida o cliente a editar e dar a nota. O cliente aprova e só ele submete. | Baixo — revisar e aprovar |
-
-Nos três, **a nota e o texto são do cliente** — você não escreve o depoimento.
-
-**Verificação:** o cliente precisa entrar com LinkedIn, Google ou e-mail
-corporativo; o Clutch confere identidade e vínculo de trabalho. Por isso o contato
-indicado tem que ser alguém com e-mail da empresa, não um contato pessoal.
-
-**Recomendação prática:** comece pelo **formulário online** ou pelo **Review
-Enrichment** com 2–3 clientes de relação mais próxima. A entrevista por analista
-rende um depoimento mais rico, mas depende de o cliente agendar uma ligação — é
-onde o processo costuma travar.
-
-Candidatos (dos liberados em `approvedClients`): Jequiti, WePink, Dumond, Océane,
-Poéma Paris, Signus, Elyah.
-
-⬜ **Falta decidir:** quais 2–3 clientes e por qual caminho.
+Resumo: começar por **Jequiti, WePink e Dumond** — são os que têm matéria no ar
+sustentando o trabalho. Nos diretórios, **nunca citar nomes de pessoas públicas**
+(regra `blockedNames`); o cliente é a marca.
 
 ---
 
