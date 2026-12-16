@@ -3367,21 +3367,20 @@ export const articles = {
     'agência de branding São Paulo'
   ],
   cover: {
-    "src": "/images/blog/identidade-visual/identidade-visual-o-que-e-quando-refazer-house-mazzutti.webp",
-    "alt": "Projeto de identidade visual de marca na agência House Mazzutti em São Paulo",
-    "caption": "Identidade visual de marca — Agência House Mazzutti",
-    "fallback": "/images/agencia/mabdo/capa.webp"
+    "src": "/images/blog/identidade-visual/identidade-visual-papelaria-caderno-house-mazzutti-capa.webp",
+    "alt": "Papelaria e caderno com o símbolo da identidade visual da House Mazzutti",
+    "caption": "Identidade visual aplicada · House Mazzutti"
   },
   interior: [
     {
-      "src": "/images/blog/identidade-visual/identidade-visual-alem-do-logo-house-mazzutti.webp",
-      "alt": "Sistema de identidade visual completo além do logo em São Paulo",
-      "caption": "Além do logo · sistema de marca"
+      "src": "/images/blog/identidade-visual/identidade-visual-ecobag-house-mazzutti.webp",
+      "alt": "Ecobag com a marca House Mazzutti pendurada em uma poltrona de aço",
+      "caption": "A marca fora do papel · ecobag"
     },
     {
-      "src": "/images/blog/identidade-visual/quando-refazer-identidade-visual-house-mazzutti.webp",
-      "alt": "Processo de reconstrução de identidade visual na House Mazzutti",
-      "caption": "Reposicionamento visual · processo HMZT"
+      "src": "/images/blog/identidade-visual/identidade-visual-cartao-brandbook-house-mazzutti.webp",
+      "alt": "Cartão de visita HMZT sobre o brandbook da House Mazzutti",
+      "caption": "Cartão de visita e brandbook · sistema de marca"
     }
   ],
   citacao: 'Identidade visual não é o que a marca mostra. É o que as pessoas conseguem reconhecer sem precisar ler.',
