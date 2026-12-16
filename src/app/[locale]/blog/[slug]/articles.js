@@ -7427,8 +7427,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'book empresarial preço', 'book de ator São Paulo', 'fotógrafo de book São Paulo',
     ],
     data: 'Agosto 2026',
-    cover: null,
-    interior: null,
+    cover: {
+      src: '/images/blog/quanto-custa-book-fotografico/bastidor-book-fotografico-camera-house-mazzutti-capa.webp',
+      alt: 'Bastidor de book fotográfico em estúdio, com a câmera em primeiro plano e a modelo posando ao fundo',
+      caption: 'Bastidor de book fotográfico · Studio House Mazzutti',
+    },
+    interior: [
+      {
+        src: '/images/blog/quanto-custa-book-fotografico/book-fotografico-retrato-sentada-house-mazzutti.webp',
+        alt: 'Retrato de book fotográfico com a modelo sentada vestindo blazer de tweed',
+        caption: 'Retrato do book · close',
+      },
+      {
+        src: '/images/blog/quanto-custa-book-fotografico/book-fotografico-retrato-blazer-house-mazzutti.webp',
+        alt: 'Foto de book em pé, com blazer de tweed sobre top preto em fundo neutro',
+        caption: 'Retrato do book · corpo e look',
+      },
+    ],
     respostaDireta: 'Em São Paulo, um book fotográfico profissional custa entre R$ 900 e R$ 8.000, dependendo do escopo. Books de entrada com dois a três looks e poucas imagens tratadas ficam entre R$ 900 e R$ 2.000; books de modelo e de ator com direção completa, entre R$ 2.000 e R$ 4.500; books de marca pessoal e empresariais com conceito, locação e produção de beleza, entre R$ 3.500 e R$ 8.000. As variáveis que mais pesam são número de looks, locação, presença de direção, volume de retoque e formato de entrega.',
     intro: 'Perguntar quanto custa um book é como perguntar quanto custa um carro: a resposta honesta depende do que precisa ser entregue. Mas existe uma resposta útil, e ela passa por entender o que compõe o preço — porque quase todo orçamento de book cobra pelas mesmas cinco coisas, apenas em proporções diferentes. Quem entende essas cinco variáveis consegue comparar propostas de verdade, em vez de comparar números soltos em uma planilha. É isso que este texto oferece: faixas reais de mercado em São Paulo e o critério para ler qualquer orçamento.',
     sections: [
