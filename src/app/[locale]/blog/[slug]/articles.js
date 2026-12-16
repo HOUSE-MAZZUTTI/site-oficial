@@ -4444,9 +4444,9 @@ export const articles = {
     "keywords": "produtora fashion film São Paulo, fashion film SP, produção audiovisual moda São Paulo, Produtora HMZT, House Mazzutti, vídeo moda editorial",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/produtora-fashion-film-sao-paulo/cover.webp",
-      "fallback": "/images/blog/fashion-film-sao-paulo-guia-de-producao/cover.webp",
-      "alt": "Produção de fashion film em São Paulo com direção criativa Produtora HMZT House Mazzutti"
+      "src": "/images/blog/produtora-fashion-film-sao-paulo/bastidor-set-wepink-fashion-film-house-mazzutti-capa.webp",
+      "alt": "Bastidor de set da WePink com a equipe da House Mazzutti captando a cena",
+      "caption": "Bastidor de set WePink · produção executiva House Mazzutti"
     },
     "respostaDireta": "Fashion film é um formato audiovisual que cria o universo de uma coleção — não apenas documenta as peças. Uma boa produtora para esse formato precisa ter sensibilidade estética de moda e competência técnica de cinema trabalhando juntas. A Produtora HMZT, da House Mazzutti, opera nessa intersecção: conceito criativo, pré-produção e pós-produção integrados em um processo único.",
     "intro": "Fashion film não é comercial de moda. Também não é lookbook em vídeo. É um formato com gramática própria — que constrói universo de marca antes de mostrar produto, que cria desejo antes da decisão de compra e que exige uma produtora com capacidade de ler o DNA de uma coleção e traduzi-lo em movimento, luz e ritmo. Em São Paulo, esse serviço existe, mas a qualidade varia muito. Saber o que avaliar antes de contratar é o que separa um resultado de alto impacto de um vídeo bonito sem função estratégica.",
@@ -4663,9 +4663,9 @@ export const articles = {
     "keywords": "casa criativa São Paulo, o que é casa criativa, House Mazzutti, hub criativo SP, agência integrada São Paulo, branding moda comunicação integrada",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/casa-criativa-sao-paulo/cover.webp",
-      "fallback": "/images/agencia/house-mazzutti/capa.webp",
-      "alt": "Casa criativa House Mazzutti em São Paulo — branding, studio e produtora integrados"
+      "src": "/images/blog/casa-criativa-sao-paulo/estudio-casa-criativa-sao-paulo-house-mazzutti-capa.webp",
+      "alt": "Equipe da House Mazzutti trabalhando em produção no estúdio em São Paulo",
+      "caption": "A casa em produção · House Mazzutti, São Paulo"
     },
     "respostaDireta": "Uma casa criativa é uma estrutura que integra diferentes disciplinas criativas — branding, fotografia, audiovisual, estratégia — sob uma mesma direção. Difere de agência porque não terceiriza execução, e de produtora porque não se limita a um formato. A House Mazzutti é uma casa criativa em São Paulo: Agência, Studio e Produtora operando com direção criativa unificada de Ângelo Mazzutti.",
     "intro": "O mercado criativo brasileiro ainda opera, em grande parte, em silos: a agência faz marca, o studio faz foto, a produtora faz vídeo. Cada um entrega bem — dentro do seu escopo. O problema aparece na junção: o que a agência definiu como posicionamento não está na foto do studio, e o fashion film da produtora usa uma linguagem diferente da campanha da agência. O resultado é uma marca fragmentada, mesmo quando cada peça é boa individualmente. A casa criativa existe para eliminar esse problema pela raiz.",
