@@ -102,15 +102,25 @@ referência ao preencher):
 | Produção de campanha de moda | `/pt/produtora/moda/` |
 | Produção audiovisual publicitária | `/pt/produtora/` |
 
-⬜ **DECIDIR — horário de funcionamento.** O NAP diz "atendimento sob
-agendamento". No GBP isso pode ser: (a) horário comercial declarado, (b) "somente
-sob agendamento". A opção (a) costuma render mais exibição; a (b) é mais fiel.
-Escolha antes de publicar, porque o horário aparece na ficha.
+**Horário de funcionamento** — decidido pela Direção em 16/12/2026:
 
-⬜ **DECIDIR — endereço visível.** `nap.isPublic = true` no config, então o
-endereço pode aparecer. No GBP, mostrar endereço exige receber cliente no local;
-se não for o caso, cadastre como **área de atendimento** (São Paulo e região) com
-o endereço oculto.
+```
+Segunda a sexta, 09:00 às 18:00
+Sábado e domingo: fechado
+```
+
+Bate com o `openingHoursSpecification` que o schema do site já declara, então o
+GBP e os dados estruturados dizem a mesma coisa — que é o ponto.
+
+**Endereço** — decidido pela Direção em 16/12/2026: cadastrar como
+**área de atendimento**, São Paulo e região, com o **endereço oculto**.
+
+Na prática, no formulário do GBP: informe o endereço completo (o Google exige para
+verificar, e envia o cartão-postal para lá), e então marque a opção de **não
+exibir o endereço aos clientes**, definindo São Paulo como área atendida.
+
+O endereço continua aparecendo no site e no schema — isso é esperado e não
+conflita. O schema já traz `areaServed: São Paulo` ao lado do `address`.
 
 **Primeiras fotos:** logo, fachada ou estúdio, e 3–5 trabalhos. Use as imagens
 que já estão no site — mesma direção visual, sem foto genérica de banco.
@@ -164,8 +174,32 @@ Elyah — são os nomes já publicados com crédito no editorial
 > Adriane Galisteu, Zé Felipe, Simony, Mileide Mihaile, família Abravanel), mesmo
 > em jobs reais — é a regra `blockedNames` do config.
 
-⬜ **DECIDIR — depoimentos.** O Clutch verifica por entrevista com o cliente e é
-o que mais pesa no ranking deles. Vale escolher 2–3 clientes para indicar.
+### ⬜ DECIDIR — depoimentos: quais clientes indicar
+
+É o que mais pesa no ranking do Clutch. Há **três caminhos**, e a diferença está
+no esforço que cai sobre o cliente:
+
+| Caminho | Como funciona | Esforço do cliente |
+|---|---|---|
+| **Formulário online** | Você manda o link; o cliente preenche sozinho. O Clutch verifica e edita para clareza antes de publicar. | Baixo — alguns minutos |
+| **Entrevista com analista** | Você indica o contato; um analista do Clutch liga e entrevista. 15–20 min. Publicação em ~2 dias úteis após a ligação. | Médio — agendar e atender |
+| **Review Enrichment** | Você preenche os detalhes do projeto e convida o cliente a editar e dar a nota. O cliente aprova e só ele submete. | Baixo — revisar e aprovar |
+
+Nos três, **a nota e o texto são do cliente** — você não escreve o depoimento.
+
+**Verificação:** o cliente precisa entrar com LinkedIn, Google ou e-mail
+corporativo; o Clutch confere identidade e vínculo de trabalho. Por isso o contato
+indicado tem que ser alguém com e-mail da empresa, não um contato pessoal.
+
+**Recomendação prática:** comece pelo **formulário online** ou pelo **Review
+Enrichment** com 2–3 clientes de relação mais próxima. A entrevista por analista
+rende um depoimento mais rico, mas depende de o cliente agendar uma ligação — é
+onde o processo costuma travar.
+
+Candidatos (dos liberados em `approvedClients`): Jequiti, WePink, Dumond, Océane,
+Poéma Paris, Signus, Elyah.
+
+⬜ **Falta decidir:** quais 2–3 clientes e por qual caminho.
 
 ---
 
