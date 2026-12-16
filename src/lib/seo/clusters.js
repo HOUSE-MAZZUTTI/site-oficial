@@ -22,6 +22,7 @@ export const clusters = {
       'quanto-custa-book-modelo-sao-paulo',
       'como-se-preparar-ensaio-fotografico',
       'diferenca-book-ensaio-fotografico',
+      'paredes-de-concreto-lugares-para-fotografar-em-sao-paulo',
     ],
   },
   agencia: {
@@ -233,6 +234,8 @@ export const postTitles = {
   // Produtora — pillar geo-localizada
   'fashion-film-sao-paulo-guia-de-producao': 'Fashion Film em São Paulo: guia completo de produção',
   'o-que-e-fashion-film-e-como-ele-vende-sem-parecer-propaganda': 'O que é fashion film e como ele vende sem parecer propaganda',
+  // Studio — locações
+  'paredes-de-concreto-lugares-para-fotografar-em-sao-paulo': 'Paredes de concreto: lugares para fotografar em SP',
 }
 
 /**
