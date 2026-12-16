@@ -72,7 +72,7 @@ export const articles = {
       {
         h2: 'Paredes cinzas fora do circuito dos museus',
         paragraphs: [
-          'Nem toda parede boa está num museu. Parte desta lista vem do roteiro de paredes cinzas que o criador @guzzzoni publicou no Instagram, com endereços em Pinheiros e na Paulista. Vale a pena justamente porque mostra o concreto do dia a dia, aquele que está na calçada e passa despercebido.',
+          'Nem toda parede boa está num museu. Em Pinheiros e na Paulista, o concreto do dia a dia aparece em centros culturais e em fachadas comerciais, aquele cinza que está na calçada e passa despercebido por quem não está procurando uma foto.',
           'Instituto Tomie Ohtake (Rua dos Coropés, 88, Pinheiros). O prédio de Ruy Ohtake, inaugurado em 2001, tem concreto com marca de tábua de fôrma e curvas logo na chegada, além do grande letreiro em relevo. Funciona para retrato de corpo inteiro com a textura vertical atrás.',
           'IMS Paulista (Avenida Paulista, 2424, Bela Vista). Projeto do escritório Andrade Morettin, aberto em 2017. Aqui o cinza é mais noturno: corredores escuros, painéis metálicos perfurados e paredes iluminadas por luz rasante. Bom para imagem de clima, com pouca luz e muito contraste.',
           'Fachadas comerciais em Pinheiros. Na Avenida Rebouças, 2516, os pilares de concreto em V formam uma moldura gráfica para retrato centralizado. Na Rua Teçaindá, 60, as colunas cilíndricas lisas dão um cinza claro e uniforme, ótimo para detalhe de roupa. Na Rua dos Pinheiros, 248, uma parede de textura ondulada sob a marquise funciona como fundo de estúdio a céu aberto. São prédios privados: da calçada, a foto é livre; para produção com equipe, o caminho é falar antes com a administração do edifício.',
