@@ -137,8 +137,28 @@ basta para existir no diretório.
 **Localização:** São Paulo, Brazil
 **Fundação:** 2016
 **Tamanho:** ⬜ DECIDIR (nº de pessoas — o config não registra)
-**Valor mínimo de projeto:** ⬜ DECIDIR
-**Valor/hora:** ⬜ DECIDIR
+
+**Valores — decidido pela Direção em 16/12/2026: não divulgar.**
+
+```
+Valor/hora            Undisclosed
+Valor mínimo          Undisclosed (ver ressalva abaixo)
+```
+
+Sobre a viabilidade: `Undisclosed` no **valor/hora** está confirmado — há perfis
+no ar do Clutch exibindo exatamente isso. Para o **valor mínimo de projeto** não
+achei confirmação de que o campo aceita ficar em branco; pode ser obrigatório no
+formulário. Descubra ao preencher. Se o Clutch exigir, volte para decidir: uma
+faixa ampla (`$10,000+`) revela menos que um número fechado.
+
+**A ressalva, para a decisão ser informada:** a própria documentação do Clutch diz
+que valor mínimo e valor/hora estão entre os **filtros mais usados** pelos
+compradores. Perfil sem esses dados tende a ficar de fora de buscas filtradas por
+orçamento — o comprador não vê o perfil para decidir. Em troca, você não ancora a
+conversa em preço antes de apresentar o trabalho, o que é coerente com vender
+direção criativa e não hora de produção. O custo existe, mas a decisão é
+defensável; fica registrada aqui para ser revista se o perfil render pouco
+contato.
 
 **Linha de resumo (tagline):**
 
