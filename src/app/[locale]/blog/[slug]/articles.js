@@ -6540,23 +6540,22 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       "lead_type": "agencia_branding"
     },
     "cover": {
-      "src": "/images/blog/reposicionamento-de-marca/reposicionamento-de-marca-identidade-visual-house-mazzutti.webp",
-      "alt": "Reposicionamento de marca e mudança de identidade visual conduzido pela House Mazzutti",
-      "caption": "Reposicionamento de marca — Agência HMZT",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp"
+      "src": "/images/blog/reposicionamento-de-marca/mabdo-seguros-branding-capa-house-mazzutti.webp",
+      "alt": "Capa do projeto de branding da Mabdo Seguros com o símbolo do globo dourado sobre azul",
+      "caption": "Projeto de branding Mabdo Seguros · House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/blog/reposicionamento-de-marca/auditoria-marca-rebranding-house-mazzutti.webp",
-        "alt": "Auditoria de marca e diagnóstico de percepção antes de um rebranding",
-        "caption": "Auditoria · diagnóstico de percepção",
-        "fallback": "/images/blog/branding-arquitetura-valor/identidade-visual-sistema-marca-house-mazzutti.webp"
+        "src": "/images/blog/reposicionamento-de-marca/mabdo-seguros-simbolo-cores-house-mazzutti.webp",
+        "alt": "Páginas do manual da Mabdo Seguros com o símbolo, o azul-marinho e o dourado da marca",
+        "caption": "Símbolo e cores · a base da nova identidade",
+        "fit": "contain"
       },
       {
-        "src": "/images/blog/reposicionamento-de-marca/rollout-nova-identidade-visual-house-mazzutti.webp",
-        "alt": "Rollout de nova identidade visual aplicada em pontos de contato da marca",
-        "caption": "Rollout · pontos de contato",
-        "fallback": "/images/blog/branding-arquitetura-valor/brand-book-aplicacoes-marca-premium-house-mazzutti.webp"
+        "src": "/images/blog/reposicionamento-de-marca/mabdo-seguros-logo-variacoes-aplicacao-house-mazzutti.webp",
+        "alt": "Páginas do manual da Mabdo Seguros com o logotipo, as variações e uma aplicação",
+        "caption": "Logotipo, variações e aplicação",
+        "fit": "contain"
       }
     ],
     "respostaDireta": "Reposicionamento de marca é a mudança deliberada do lugar que a marca ocupa na percepção do público — e a identidade visual é a consequência dessa decisão, não o seu ponto de partida. Um refresh atualiza a expressão visual mantendo o posicionamento; um rebranding altera o próprio significado da marca. O processo correto vai de auditoria a conceito e só então a rollout, com migração planejada dos ativos de reconhecimento já construídos.",
@@ -6860,7 +6859,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'direção de casting', 'modelo editorial e comercial', 'agência de modelos São Paulo',
     ],
     data: 'Agosto 2026',
-    cover: null,
+    cover: {
+      src: '/images/blog/casting-para-moda/casting-moda-model-woman-house-mazzutti-capa.webp',
+      alt: 'Chamada de casting Model Woman da House Mazzutti com retrato em preto e branco',
+      caption: 'Casting Model Woman · House Mazzutti',
+    },
     interior: null,
     respostaDireta: 'Casting para moda é o processo de definir o perfil, testar candidatos e escolher quem vai representar a marca em uma campanha ou editorial. Ele começa pelo perfil derivado do conceito — nunca pela lista de nomes disponíveis. Os tipos principais são modelo editorial, modelo comercial e modelo de fitting, com funções distintas. A Produtora da House Mazzutti conduz casting dirigido, com teste em câmera e critério declarado antes da escolha.',
     intro: 'A decisão mais cara de uma campanha de moda raramente é a locação ou o equipamento. É a escolha de quem vai aparecer. Um casting errado não se conserta com iluminação, styling ou tratamento — ele contamina cada imagem produzida e obriga a marca a conviver por uma temporada inteira com um rosto que não representa o que ela é. E, ainda assim, o casting continua sendo a etapa que mais marcas resolvem por conveniência: quem estava disponível, quem já trabalhou com a gente antes, quem tem mais seguidores. Casting é direção. Quando tratado como logística, cobra o preço depois.',
