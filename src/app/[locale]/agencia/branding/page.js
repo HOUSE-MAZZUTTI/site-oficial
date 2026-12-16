@@ -18,7 +18,7 @@ export default function AgenciaBrandingPage() {
     const t = useTranslations('agencia_branding');
     const [formOpen, setFormOpen] = useState(false);
     const [faqOpen, setFaqOpen] = useState(null);
-    const openForm = () => { track('Lead', { lead_type: 'agencia_branding', content_name: 'Branding Form' }); setFormOpen(true); };
+    const openForm = () => { track('FormOpen', { lead_type: 'agencia_branding', content_name: 'Branding Form' }); setFormOpen(true); };
 
     useEffect(() => {
         const cleanup = initAosNative(); return cleanup;

@@ -1,6 +1,7 @@
 import {pageMetadata} from '@/lib/seo/metadata'
 import {agenciaServiceSchema, agenciaFaqSchema, breadcrumbSchema, speakableSchema} from '@/lib/seo/schemas'
 import {brand} from '@/config/site'
+import ExactPath from '@/app/components/ExactPath'
 
 export async function generateMetadata({params}) {
   const {locale} = await params
@@ -23,22 +24,24 @@ export default function AgenciaLayout({children}) {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify(agenciaServiceSchema)}}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify(agenciaFaqSchema)}}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify(speakable)}}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify(crumbs)}}
-      />
+      <ExactPath path="/agencia">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(agenciaServiceSchema)}}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(agenciaFaqSchema)}}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(speakable)}}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(crumbs)}}
+        />
+      </ExactPath>
       {children}
     </>
   )

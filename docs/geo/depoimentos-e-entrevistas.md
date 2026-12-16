@@ -3,8 +3,8 @@
 > Documento separado do `kit-encontrabilidade.md` porque esta parte não é texto
 > para colar: é decisão sobre a quem pedir, e depende de relação comercial.
 >
-> Apurado em 16/12/2026 cruzando `approvedClients` com as 91 matérias do
-> editorial. **Nenhum nome aqui é suposição** — cada um aparece publicado no site
+> Apurado em 16/12/2026 cruzando `approvedClients` com todo o editorial
+> (92 matérias naquela data). **Nenhum nome aqui é suposição** — cada um aparece publicado no site
 > com crédito revisado pela Direção.
 
 ---

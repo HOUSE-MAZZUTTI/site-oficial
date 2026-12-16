@@ -1,6 +1,7 @@
 import {pageMetadata} from '@/lib/seo/metadata'
 import {produtoraServiceSchema, produtoraFaqSchema, breadcrumbSchema, speakableSchema, videoObjectBarbaraPorto, videoObjectJequiti, videoObjectOceane} from '@/lib/seo/schemas'
 import {brand} from '@/config/site'
+import ExactPath from '@/app/components/ExactPath'
 
 export async function generateMetadata({params}) {
   const {locale} = await params
@@ -23,34 +24,36 @@ export default function ProdutoraLayout({children}) {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify(produtoraServiceSchema)}}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify(produtoraFaqSchema)}}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify(videoObjectBarbaraPorto)}}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify(videoObjectJequiti)}}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify(videoObjectOceane)}}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify(speakable)}}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify(crumbs)}}
-      />
+      <ExactPath path="/produtora">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(produtoraServiceSchema)}}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(produtoraFaqSchema)}}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(videoObjectBarbaraPorto)}}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(videoObjectJequiti)}}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(videoObjectOceane)}}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(speakable)}}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{__html: JSON.stringify(crumbs)}}
+        />
+      </ExactPath>
       {children}
     </>
   )

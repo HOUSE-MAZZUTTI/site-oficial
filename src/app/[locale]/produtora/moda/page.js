@@ -19,7 +19,7 @@ export default function ProdutoraModaPage() {
     const t = useTranslations('produtora_moda');
     const [formCta, setFormCta] = useState(null);
     const openForm = (ctaLocation, packageSelected = null) => {
-        track('Lead', { lead_type: 'produtora_moda', content_name: `Moda Form — ${ctaLocation}` });
+        track('FormOpen', { lead_type: 'produtora_moda', content_name: `Moda Form — ${ctaLocation}` });
         setFormCta({ ctaLocation, packageSelected });
     };
     const closeForm = () => setFormCta(null);
@@ -179,6 +179,13 @@ export default function ProdutoraModaPage() {
                     >
                         {t('cta_btn')}
                     </button>
+            </section>
+
+            {/* POLOS */}
+            <section className="bg-white py-20 px-6 text-center">
+                <h2 className="font-headline text-2xl md:text-3xl text-black mb-4">Confecções do Agreste de Pernambuco</h2>
+                <p className="font-body text-base text-zinc-600 max-w-xl mx-auto mb-6">Campanha, catálogo e filme para marcas de Santa Cruz do Capibaribe, Caruaru e Toritama.</p>
+                <Link href="/polos/agreste-pernambuco" className="inline-block py-2 text-black underline underline-offset-4 hover:opacity-60">Ver como funciona</Link>
             </section>
 
             {/* BLOG */}

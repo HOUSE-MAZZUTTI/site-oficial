@@ -16,7 +16,7 @@ import BlogSection from '@/app/components/BlogSection';
 export default function AgenciaRpPage() {
     const t = useTranslations('agencia_rp');
     const [formOpen, setFormOpen] = useState(false);
-    const openForm = () => { track('Lead', { lead_type: 'agencia_rp', content_name: 'RP Form' }); setFormOpen(true); };
+    const openForm = () => { track('FormOpen', { lead_type: 'agencia_rp', content_name: 'RP Form' }); setFormOpen(true); };
 
     useEffect(() => {
         const cleanup = initAosNative(); return cleanup;

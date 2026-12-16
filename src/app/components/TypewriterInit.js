@@ -14,20 +14,25 @@ export default function TypewriterInit() {
     const animate = (el) => {
       const text = el.dataset.twText || el.textContent;
       el.dataset.twText = text;
-      el.textContent = '';
-
+      // Texto inteiro continua no DOM; a animação só revela (sem mudança de layout).
+      const shown = document.createTextNode('');
       const cursor = document.createElement('span');
       cursor.className = 'hmzt-cursor';
-      cursor.textContent = '|';
-      el.appendChild(cursor);
+      cursor.setAttribute('aria-hidden', 'true');
+      const rest = document.createElement('span');
+      rest.style.opacity = '0';
+      rest.textContent = text;
+      el.replaceChildren(shown, cursor, rest);
 
       let i = 0;
       const type = () => {
         if (i < text.length) {
-          el.insertBefore(document.createTextNode(text[i++]), cursor);
+          i++;
+          shown.data = text.slice(0, i);
+          rest.textContent = text.slice(i);
           timers.push(setTimeout(type, 30));
         } else {
-          cursor.remove();
+          el.textContent = text;
         }
       };
       // Delay to let fade-in animation play first

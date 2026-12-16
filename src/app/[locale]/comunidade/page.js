@@ -18,7 +18,7 @@ export default function ComunidadePage() {
     const tFooter = useTranslations('footer');
     const [currentSlide, setCurrentSlide] = useState(0);
     const [talentsForm, setTalentsForm] = useState(null); // { ctaLocation }
-    const openTalentsForm = (ctaLocation) => { track('Lead', { lead_type: 'comunidade', content_name: `Comunidade Form — ${ctaLocation}` }); setTalentsForm({ ctaLocation }); };
+    const openTalentsForm = (ctaLocation) => { track('FormOpen', { lead_type: 'comunidade', content_name: `Comunidade Form — ${ctaLocation}` }); setTalentsForm({ ctaLocation }); };
     const closeTalentsForm = () => setTalentsForm(null);
 
 

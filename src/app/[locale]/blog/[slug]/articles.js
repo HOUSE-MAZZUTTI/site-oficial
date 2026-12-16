@@ -9,6 +9,234 @@
 // Regenerar após produzir imagens: node scripts/audit-assets.cjs
 
 export const articles = {
+  'cenografia-set-design-campanha-importancia': {
+    slug: 'cenografia-set-design-campanha-importancia',
+    titulo: 'Cenografia e set design em campanhas: por que o cenário vende a coleção',
+    metaTitle: 'Cenografia para Campanha em SP: O Impacto do Set Design | House Mazzutti',
+    metaDescription: 'Por que a cenografia muda o resultado de uma campanha de moda e o que avaliar ao contratar set design em São Paulo. Case ROWA × Hello Kitty, com cenografia da House Mazzutti.',
+    data: 'Dezembro 2026',
+    categoria: 'Produtora — Moda',
+    keywords: [
+      'cenografia para campanha', 'set design são paulo', 'empresa de cenografia sp', 'cenografia para fotografia de moda',
+      'set design campanha de moda', 'produção cenográfica', 'cenário para ensaio fotográfico', 'cenografia publicitária',
+      'luz cenográfica', 'rowa hello kitty campanha', 'contratar cenógrafo são paulo',
+    ],
+    cover: {
+      src: '/images/blog/cenografia-set-design/cenografia-campanha-rowa-hello-kitty-lockers-house-mazzutti-capa.webp',
+      alt: 'Modelo deitada sobre armários de vestiário creme na campanha ROWA × Hello Kitty, com cenografia da House Mazzutti',
+      caption: 'Campanha ROWA × Hello Kitty · cenografia e luz House Mazzutti · Foto: Carol Moschei',
+    },
+    interior: [
+      {
+        src: '/images/blog/cenografia-set-design/set-design-rowa-hello-kitty-vestiario-modelo-house-mazzutti.webp',
+        alt: 'Modelo com bola de pilates rosa encostada nos armários de vestiário cenográficos da campanha ROWA × Hello Kitty',
+        caption: 'O vestiário como território da coleção · Foto: Carol Moschei',
+      },
+      {
+        src: '/images/blog/cenografia-set-design/cenografia-armarios-vestiario-sanrio-rowa-house-mazzutti.webp',
+        alt: 'Armários de vestiário creme com cadeados rosa e personagens Sanrio, cenário construído para a campanha ROWA × Hello Kitty',
+        caption: 'Armários, cadeados e personagens: o cenário sem a modelo · Foto: Carol Moschei',
+      },
+    ],
+    citacao: 'O cenário é a primeira coisa que o público lê e a última que ele percebe. Quando funciona, parece que a roupa sempre morou ali.',
+    respostaDireta: 'Cenografia (ou set design) é o projeto e a construção do espaço onde uma campanha é fotografada ou filmada: objetos, superfícies, cores, escala e luz pensados para contar a história da marca. Ela importa porque define o contexto em que o produto é visto. Uma boa cenografia faz a coleção parecer parte de um mundo coerente, reforça a identidade da marca em todas as peças da campanha e gera imagens que só aquela marca poderia ter. Em São Paulo, a House Mazzutti projeta e executa cenografia e luz cenográfica para campanhas de moda, beleza e lifestyle.',
+    intro: 'Toda campanha acontece em algum lugar. Pode ser um fundo infinito, uma locação real ou um cenário construído do zero. A diferença entre as três escolhas não é só estética: é quanto da história da marca a imagem consegue carregar sozinha. Este texto explica o que a cenografia faz em uma campanha, como ela se traduz em resultado e o que uma marca deve avaliar antes de contratar set design em São Paulo, usando como exemplo a campanha ROWA × Hello Kitty, em que a House Mazzutti assinou a cenografia e a luz do set.',
+    sections: [
+      {
+        h2: 'O que é cenografia em uma campanha de moda',
+        paragraphs: [
+          'Cenografia é a construção intencional do espaço de cena. Em teatro e cinema a palavra é antiga; em publicidade e moda ela aparece também como set design, produção cenográfica ou direção de arte de set. Na prática, envolve escolher ou construir superfícies, móveis e objetos, definir paleta, texturas e escala, prever onde a modelo vai se apoiar, sentar ou deitar, e desenhar a luz que vai revelar tudo isso.',
+          'Ela não é decoração. Decoração enfeita um espaço. Cenografia organiza um espaço para que a câmera leia uma ideia. Cada objeto em cena precisa justificar a sua presença: ou ele conta algo sobre a marca, ou ele atrapalha.',
+        ],
+      },
+      {
+        h2: 'Por que o cenário muda o resultado da campanha',
+        paragraphs: [
+          'O cenário define o contexto de leitura do produto. A mesma peça de roupa comunica coisas diferentes em um fundo branco, numa rua ou num ambiente construído com intenção. O fundo neutro mostra o produto; o cenário mostra o mundo em que o produto existe, e é esse mundo que o público compra junto.',
+          'Ele também dá unidade à campanha. Uma campanha não é uma foto, é um conjunto: capa de e-commerce, post, story, banner, vídeo curto, vitrine. Quando o cenário tem identidade, todas essas peças parecem da mesma família, mesmo com enquadramentos e formatos diferentes.',
+          'E ele protege a originalidade. Fundos e locações conhecidas se repetem em muitas marcas. Um cenário construído para uma coleção produz imagens que não existem em nenhum outro lugar, o que pesa em reconhecimento de marca e na leitura de valor do produto.',
+        ],
+      },
+      {
+        h2: 'Case: a cenografia da campanha ROWA × Hello Kitty',
+        paragraphs: [
+          'A ROWA, marca de moda fitness, lançou uma coleção em parceria com Hello Kitty (licenciamento Sanrio). A House Mazzutti foi contratada para a cenografia e o set design da campanha e também assinou a luz do set. As fotos são de Carol Moschei.',
+          'O conceito do cenário partiu de um lugar que pertence ao universo fitness: o vestiário. Em vez de uma academia literal, o set foi construído como um vestiário estilizado, com armários metálicos em tom creme, cadeados rosa e personagens da Sanrio aplicados nas portas como se fossem adesivos de quem usa aqueles armários todos os dias.',
+          'A paleta foi o centro da decisão. Creme e rosa claro conversam com as peças da coleção e com o universo Hello Kitty sem competir com a roupa. O rosa aparece em pontos pequenos, como cadeados e acessórios de treino, e o creme ocupa a maior área. Assim o produto continua sendo o elemento de maior contraste na imagem.',
+          'Os armários também resolveram a direção de corpo. Eles viram apoio para a modelo deitar, encostar e sentar, o que permite poses de descanso e intervalo de treino, mais próximas do jeito como a coleção é usada fora da academia. O cenário sozinho, sem a modelo, já funciona como imagem de marca para redes e ponto de venda.',
+        ],
+      },
+      {
+        h2: 'Luz cenográfica: a parte do cenário que ninguém vê',
+        paragraphs: [
+          'Um cenário bem construído pode perder metade da força com a luz errada. A luz cenográfica define como as cores aparecem na câmera, quanto as texturas aparecem e qual é o clima da imagem. Em paletas claras como a da ROWA, luz dura demais estoura o creme e achata o rosa; luz suave e bem direcionada mantém a separação entre fundo, roupa e pele.',
+          'Por isso, sempre que possível, cenografia e luz devem ser pensadas juntas. Quem projeta o set sabe onde estão as superfícies que precisam brilhar ou recuar, e quem desenha a luz precisa dessa informação antes do dia de produção, não no set.',
+        ],
+      },
+      {
+        h2: 'Cenário construído, locação ou fundo infinito: como escolher',
+        paragraphs: [
+          'Fundo infinito é a escolha certa quando o objetivo é mostrar o produto com máxima clareza, como em fotos de catálogo e e-commerce. É rápido, previsível e barato de repetir.',
+          'Locação real funciona quando o lugar já carrega a história que a marca quer contar: uma arquitetura, uma cidade, uma paisagem. O limite é o controle, porque horário, luz natural, autorização e circulação de pessoas entram na conta.',
+          'Cenário construído é o caminho quando a campanha precisa de um mundo que não existe pronto, quando a marca quer imagens exclusivas ou quando é preciso controlar cada cor e cada objeto. Muitas campanhas combinam os três: o cenário para as imagens de conceito e o fundo infinito para as fotos de produto.',
+        ],
+      },
+      {
+        h2: 'O que avaliar ao contratar cenografia em São Paulo',
+        paragraphs: [
+          'Leitura de marca antes de desenho. Um bom fornecedor começa perguntando sobre a coleção, o público e os canais em que a campanha vai rodar, e só depois apresenta referências e projeto.',
+          'Projeto aprovado antes da construção. Peça moodboard, planta ou croqui do set, paleta e lista de objetos. Isso evita surpresa no dia e permite ajustar orçamento antes de gastar.',
+          'Integração com fotografia e luz. Pergunte como o cenário vai conversar com a luz e com a câmera, e se o fornecedor pode assinar também a luz cenográfica ou trabalhar junto com o fotógrafo.',
+          'Logística do dia e da desmontagem. Montagem, transporte, tempo de set, troca de looks, segurança das peças e desmontagem precisam estar no escopo. Em estúdios com diária fechada, cada hora de montagem conta.',
+          'Contrato claro. Escopo, prazos, quem fica com os elementos construídos depois da campanha e condições de alteração devem estar por escrito.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Qual a diferença entre cenografia e set design?',
+        a: 'Na publicidade os termos são usados quase como sinônimos. Cenografia vem do teatro e do cinema e se refere ao projeto do espaço de cena; set design é o termo mais usado em moda e fotografia para o mesmo trabalho: desenhar e montar o ambiente onde a campanha é fotografada ou filmada.',
+      },
+      {
+        q: 'Quando vale a pena investir em cenografia para uma campanha?',
+        a: 'Quando a campanha precisa contar uma história que o produto sozinho não conta, quando a marca quer imagens exclusivas ou quando uma coleção tem um conceito forte, como uma collab ou um lançamento sazonal. Para fotos de catálogo puras, o fundo infinito costuma ser suficiente.',
+      },
+      {
+        q: 'Quanto tempo leva para produzir um cenário de campanha?',
+        a: 'Depende da complexidade do set e da disponibilidade de materiais. O processo inclui leitura de briefing, projeto, aprovação, compra ou fabricação de elementos, montagem e desmontagem. Cenários com peças construídas sob medida pedem mais antecedência do que sets montados com objetos e mobiliário existentes.',
+      },
+      {
+        q: 'A House Mazzutti faz cenografia e luz para campanhas em São Paulo?',
+        a: 'Sim. A House Mazzutti projeta e executa cenografia, set design e luz cenográfica para campanhas de moda, beleza e lifestyle em São Paulo. Na campanha ROWA × Hello Kitty, assinou a cenografia e a luz do set.',
+      },
+      {
+        q: 'O cenário pode ser reaproveitado depois da campanha?',
+        a: 'Pode, se isso for previsto no projeto. Elementos construídos podem virar vitrine, ativação em loja ou cenário de conteúdo para redes. O ideal é definir no contrato o destino das peças depois da produção.',
+      },
+    ],
+    conclusao: 'O cenário é o que transforma uma foto de produto em uma campanha. Ele decide o contexto em que a roupa é lida, dá unidade às peças e cria imagens que pertencem a uma só marca. No caso da ROWA × Hello Kitty, um vestiário em creme e rosa traduziu a collab sem disputar atenção com a coleção. Se a sua marca está planejando uma campanha e quer um cenário com essa intenção, a House Mazzutti faz a leitura, o projeto, a montagem e a luz. Fale com a Produtora em housemazzutti.com/contato.',
+  },
+  'paredes-de-concreto-lugares-para-fotografar-em-sao-paulo': {
+    slug: 'paredes-de-concreto-lugares-para-fotografar-em-sao-paulo',
+    titulo: 'Paredes de concreto: lugares para fotografar em São Paulo',
+    metaTitle: 'Paredes de Concreto em SP: Lugares para Fotografar | House Mazzutti',
+    metaDescription: 'Onde fotografar concreto aparente em São Paulo: MuBE, Sesc Pompeia, Sesc 24 de Maio, Tomie Ohtake, IMS Paulista, FAU-USP e fachadas em Pinheiros. Luz, look e autorização.',
+    data: 'Dezembro 2026',
+    categoria: 'Studio — Ensaio',
+    keywords: [
+      'paredes de concreto são paulo', 'lugares para fotografar em sp', 'concreto aparente fotografia',
+      'arquitetura brutalista são paulo', 'locação para ensaio fotográfico sp', 'ensaio fotográfico urbano',
+      'sesc pompeia ensaio', 'mube fotografia', 'instituto tomie ohtake fotos', 'paredes cinzas pinheiros', 'autorização foto espaço público sp',
+    ],
+    cover: {
+      src: '/images/blog/paredes-de-concreto-sp/sesc-pompeia-concreto-passarelas-capa.webp',
+      alt: 'Torres e passarelas de concreto aparente do Sesc Pompeia, projeto de Lina Bo Bardi, vistas de baixo',
+      caption: 'Sesc Pompeia, de Lina Bo Bardi · concreto aparente em São Paulo',
+    },
+    interior: [],
+    citacao: 'Concreto não é cenário neutro. É uma parede que já tem opinião, e a foto precisa decidir se concorda com ela.',
+    respostaDireta: 'Os lugares mais fortes para fotografar paredes de concreto em São Paulo são as obras da chamada escola paulista: Sesc Pompeia (Lina Bo Bardi), Sesc 24 de Maio (Paulo Mendes da Rocha com MMBB), MuBE (Paulo Mendes da Rocha), o edifício da FAU-USP (Vilanova Artigas e Carlos Cascaldi), a Praça das Artes (Brasil Arquitetura) e a Marquise do Ibirapuera (Oscar Niemeyer). Fora desse circuito, o Instituto Tomie Ohtake, o IMS Paulista e fachadas comerciais em Pinheiros também têm paredes cinzas muito fotogênicas. Para foto pessoal, a maioria é de acesso livre no horário de funcionamento. Para ensaio comercial, com equipe e equipamento, é preciso autorização: nos parques municipais, pedido à Secretaria do Verde com no mínimo 10 dias de antecedência e pagamento de preço público; para filmagem em espaço público municipal, pedido à São Paulo Film Commission; nos espaços culturais, à administração de cada um.',
+    intro: 'São Paulo tem uma coisa que pouca cidade no mundo tem em tanta quantidade: concreto aparente feito por arquitetos que sabiam exatamente o que estavam fazendo. A parede cinza que aparece em metade dos editoriais de moda da cidade não é acaso de locação barata. É herança de uma geração que transformou estrutura em linguagem. Para quem fotografa, isso muda tudo: o concreto não é fundo, é textura, sombra e escala. Este guia reúne os lugares onde essa parede existe de verdade, o que cada um oferece para a imagem e o que é preciso resolver antes de chegar com equipe.',
+    sections: [
+      {
+        h2: 'Por que o concreto funciona tão bem na fotografia',
+        paragraphs: [
+          'O concreto aparente faz três coisas que um fundo liso não faz. Primeiro, segura a luz: a textura das tábuas de fôrma, os poros e as manchas de tempo aparecem quando a luz bate de lado e somem quando ela vem de frente. Segundo, dá escala: uma pessoa diante de uma empena de vinte metros vira proporção, não só retrato. Terceiro, neutraliza a cor sem apagar a imagem: o cinza deixa a roupa, a pele e o produto como o único ponto de cor do quadro.',
+          'Por isso ele aparece tanto em moda, beleza e retrato corporativo. Mas a mesma qualidade que valoriza também pune: concreto com luz dura do meio-dia fica chapado, e concreto sem direção vira clichê de feed. A parede só trabalha a favor quando a foto decide o que quer dela, seja textura, geometria ou silêncio.',
+        ],
+      },
+      {
+        h2: 'Sesc Pompeia: concreto com memória',
+        paragraphs: [
+          'Projeto de Lina Bo Bardi sobre uma antiga fábrica, o Sesc Pompeia junta tijolo, concreto e as torres com as famosas aberturas irregulares, ligadas por passarelas. É o lugar para quem quer concreto com algum calor: a rua interna, as torres e o deck oferecem planos muito diferentes em poucos metros.',
+          'É um espaço de convivência com muita gente circulando. Foto pessoal faz parte da rotina do lugar; ensaio com equipe, luz e produção deve ser alinhado antes com a administração da unidade. O melhor horário para as torres é o fim da tarde, quando a luz lateral desenha a textura da fôrma.',
+        ],
+      },
+      {
+        h2: 'Sesc 24 de Maio: o concreto vertical do centro',
+        paragraphs: [
+          'Inaugurado em 2017, o Sesc 24 de Maio é uma intervenção de Paulo Mendes da Rocha com o escritório MMBB num edifício existente no centro. As rampas, os pilares e a cobertura com vista para a cidade criam um concreto mais limpo e geométrico, com o centro histórico ao fundo.',
+          'Funciona muito bem para retrato e moda urbana, porque combina estrutura e cidade no mesmo quadro. As mesmas regras valem: visita e foto pessoal no horário de funcionamento, e produção profissional só com conversa prévia com a unidade.',
+        ],
+      },
+      {
+        h2: 'MuBE: a laje que vira horizonte',
+        paragraphs: [
+          'O Museu Brasileiro da Escultura e Ecologia, no Jardim Europa, foi projetado por Paulo Mendes da Rocha e inaugurado em 1995, com jardim de Burle Marx. A grande viga de concreto sobre a praça é uma das imagens mais fotografadas da arquitetura brasileira, e com razão: ela cria uma linha de horizonte artificial que organiza qualquer composição.',
+          'É o lugar para imagem minimalista, de poucos elementos. A praça é aberta, mas o museu é uma instituição com programação própria; para produção, o caminho é consultar o MuBE sobre locação e uso do espaço.',
+        ],
+      },
+      {
+        h2: 'FAU-USP: o concreto como manifesto',
+        paragraphs: [
+          'O edifício da Faculdade de Arquitetura e Urbanismo da USP, projetado por Vilanova Artigas com Carlos Cascaldi nos anos 1960, é um dos marcos do brutalismo paulista. O grande salão central, as rampas e a cobertura com domos de luz natural criam um concreto iluminado de cima, raro em outros lugares da cidade.',
+          'É um prédio universitário em uso, tombado e cuidado como patrimônio. Qualquer produção precisa de contato prévio com a faculdade, e a agenda acadêmica vem antes de qualquer ensaio.',
+        ],
+      },
+      {
+        h2: 'Praça das Artes e Marquise do Ibirapuera',
+        paragraphs: [
+          'A Praça das Artes, do escritório Brasil Arquitetura, foi concluída em 2012 no centro, ao lado do Theatro Municipal. Os volumes de concreto pigmentado, com aberturas recortadas, dão um concreto mais quente e quase escultórico, bom para moda e campanha.',
+          'A Marquise do Ibirapuera, de Oscar Niemeyer, reabriu em janeiro de 2026 depois de uma requalificação. É concreto em escala de parque: longas linhas, colunas e sombra generosa. Por estar dentro de um parque municipal, foto comercial segue a regra dos parques, e qualquer estrutura de produção depende de autorização prévia.',
+        ],
+      },
+      {
+        h2: 'Paredes cinzas fora do circuito dos museus',
+        paragraphs: [
+          'Nem toda parede boa está num museu. Em Pinheiros e na Paulista, o concreto do dia a dia aparece em centros culturais e em fachadas comerciais, aquele cinza que está na calçada e passa despercebido por quem não está procurando uma foto.',
+          'Instituto Tomie Ohtake (Rua dos Coropés, 88, Pinheiros). O prédio de Ruy Ohtake, inaugurado em 2001, tem concreto com marca de tábua de fôrma e curvas logo na chegada, além do grande letreiro em relevo. Funciona para retrato de corpo inteiro com a textura vertical atrás.',
+          'IMS Paulista (Avenida Paulista, 2424, Bela Vista). Projeto do escritório Andrade Morettin, aberto em 2017. Aqui o cinza é mais noturno: corredores escuros, painéis metálicos perfurados e paredes iluminadas por luz rasante. Bom para imagem de clima, com pouca luz e muito contraste.',
+          'Fachadas comerciais em Pinheiros. Na Avenida Rebouças, 2516, os pilares de concreto em V formam uma moldura gráfica para retrato centralizado. Na Rua Teçaindá, 60, as colunas cilíndricas lisas dão um cinza claro e uniforme, ótimo para detalhe de roupa. Na Rua dos Pinheiros, 248, uma parede de textura ondulada sob a marquise funciona como fundo de estúdio a céu aberto. São prédios privados: da calçada, a foto é livre; para produção com equipe, o caminho é falar antes com a administração do edifício.',
+        ],
+      },
+      {
+        h2: 'Autorização: o que resolver antes de chegar com equipe',
+        paragraphs: [
+          'Foto pessoal, com celular ou câmera e sem estrutura, costuma ser livre nos espaços abertos ao público, respeitando o horário e a circulação. O cenário muda quando entra produção: equipe, luz, rebatedor, tripé grande, figurino e uso comercial da imagem.',
+          'Nos parques municipais administrados pela Secretaria do Verde e do Meio Ambiente, a foto comercial exige formulário de solicitação enviado com no mínimo 10 dias de antecedência e pagamento de preço público, em espaços definidos pela própria secretaria. Filmagens em espaços públicos municipais, exceto as de cunho pessoal ou jornalístico, são centralizadas na São Paulo Film Commission, da Spcine, conforme o Decreto 56.905/2016. Em espaços culturais como Sesc, museus e universidades, quem autoriza é a administração de cada lugar.',
+          'Na prática, autorização é o item que mais derruba diária de locação externa. Entra no cronograma junto com casting e figurino, não na véspera.',
+        ],
+      },
+      {
+        h2: 'Luz, horário e roupa: como fotografar concreto sem cair no clichê',
+        paragraphs: [
+          'Concreto pede luz lateral. Fim de tarde e começo de manhã revelam a textura; meio-dia achata tudo. Em dia nublado, o concreto vira um grande difusor cinza, ótimo para pele e beleza, ruim para drama.',
+          'A roupa decide se a parede some ou briga. Tons terrosos, preto e branco conversam com o cinza; cor saturada vira o único ponto de atenção, o que pode ser exatamente a intenção. Um recurso que funciona muito em conteúdo de moda é o tom sobre tom: look inteiro em cinza contra parede cinza, deixando a textura do tecido e a do concreto conversarem. O erro mais comum é tratar o concreto como fundo neutro e esquecer que ele também tem desenho: as linhas da fôrma, os pilares e as juntas precisam estar a favor do enquadramento, não cortando a cabeça de quem está na foto.',
+          'Três enquadramentos rendem em quase toda parede: o corpo inteiro com bastante parede em volta, para dar escala; o detalhe (sapato, barra da calça, mão na textura) com o concreto ocupando o fundo; e a câmera baixa apontando para cima, que transforma pilares e fachadas em linhas diagonais. No MuBE, o sol baixo do fim de tarde ainda acrescenta sombras longas no piso de pedra portuguesa.',
+        ],
+      },
+      {
+        h2: 'Quando vale levar o concreto para o estúdio',
+        paragraphs: [
+          'Nem toda produção cabe numa locação pública. Quando o cronograma é apertado, há muitos looks, a marca precisa de controle de luz ou o lugar não autoriza, o caminho é construir o concreto em estúdio: painéis com textura de concreto, cenografia e luz desenhada para reproduzir a lateralidade do fim de tarde.',
+          'É o mesmo raciocínio de direção: a parede não é o ponto de partida, é a consequência do que a imagem precisa dizer. Na House Mazzutti, a escolha entre locação externa e cenografia em estúdio faz parte da pré-produção de cada ensaio e campanha.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Precisa de autorização para fotografar no Sesc Pompeia ou no Sesc 24 de Maio?',
+        a: 'Para foto pessoal, durante o horário de funcionamento, a circulação é livre. Para ensaio com equipe, iluminação e uso comercial, o certo é alinhar antes com a administração da unidade.',
+      },
+      {
+        q: 'Como pedir autorização para foto comercial no Ibirapuera?',
+        a: 'Nos parques municipais administrados pela Secretaria do Verde e do Meio Ambiente, a foto comercial depende de formulário de solicitação enviado com pelo menos 10 dias de antecedência e do pagamento de preço público. Os espaços liberados são definidos pela secretaria.',
+      },
+      {
+        q: 'Quem autoriza filmagem em espaço público em São Paulo?',
+        a: 'Filmagens em espaços públicos municipais, exceto as pessoais e jornalísticas, são solicitadas à São Paulo Film Commission, da Spcine, conforme o Decreto 56.905/2016.',
+      },
+      {
+        q: 'Qual o melhor horário para fotografar concreto aparente?',
+        a: 'Começo da manhã e fim da tarde, quando a luz vem de lado e revela a textura da fôrma. Ao meio-dia o concreto fica chapado. Dia nublado funciona bem para pele e beleza.',
+      },
+      {
+        q: 'Dá para ter o efeito de parede de concreto em estúdio?',
+        a: 'Sim. Com cenografia de painéis texturizados e luz lateral desenhada, o estúdio reproduz o concreto com controle total de horário, clima e quantidade de looks.',
+      },
+    ],
+    conclusao: 'São Paulo é uma cidade de concreto, mas nem todo concreto vira imagem. As paredes que funcionam são as que têm desenho, luz e escala, e quase todas estão em obras que fizeram da estrutura uma linguagem. Escolher a locação é a parte fácil; resolver autorização, horário e figurino é o que transforma uma parede cinza em fotografia. A House Mazzutti planeja ensaios e campanhas em locações externas e em estúdio, da leitura da marca à escolha da parede certa. Conheça o Studio em housemazzutti.com.',
+  },
   "alerta-golpe-nome-house-mazzutti": {
     "slug": "alerta-golpe-nome-house-mazzutti",
     "categoria": "Produtora — Comunicado",
@@ -335,23 +563,22 @@ export const articles = {
     "keywords": "custo de branding, quanto custa branding, investimento em branding, preço branding SP, projeto de identidade visual preço, orçamento de branding, rebranding custo, House Mazzutti",
     "data": "Setembro 2026",
     "cover": {
-      "src": "/images/blog/custo-de-branding/cover.webp",
-      "alt": "Materiais de um projeto de branding completo dispostos sobre mesa de trabalho",
-      "caption": "Projeto de marca — Agência HMZT",
-      "fallback": "/images/agencia/house-mazzutti/capa.webp"
+      "src": "/images/blog/custo-de-branding/brandbook-samrat-capa-identidade-cores-house-mazzutti.webp",
+      "alt": "Páginas do brandbook da Samrat: capa, construção geométrica do símbolo e esquema de cores",
+      "caption": "Brandbook Samrat · identidade visual desenvolvida pela House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/blog/custo-de-branding/interior-1.webp",
-        "alt": "Manual de marca aberto mostrando diretrizes de aplicação de identidade visual",
-        "caption": "Manual de marca · diretrizes de uso",
-        "fallback": "/images/agencia/house-mazzutti/capa.webp"
+        "src": "/images/blog/custo-de-branding/brandbook-samrat-grafismos-padroes-house-mazzutti.webp",
+        "alt": "Página de grafismos e padrões do brandbook da Samrat",
+        "caption": "Grafismos e padrões · o sistema além do logo",
+        "fit": "contain"
       },
       {
-        "src": "/images/blog/custo-de-branding/interior-2.webp",
-        "alt": "Aplicações de identidade visual em papelaria, embalagem e suporte digital",
-        "caption": "Aplicações · identidade em uso real",
-        "fallback": "/images/agencia/house-mazzutti/capa.webp"
+        "src": "/images/blog/custo-de-branding/brandbook-samrat-embalagem-house-mazzutti.webp",
+        "alt": "Embalagens de joias da Samrat aplicando a identidade visual",
+        "caption": "Aplicação em embalagem · a marca no produto",
+        "fit": "contain"
       }
     ],
     "respostaDireta": "O custo de um projeto de branding em 2026 varia conforme escopo, maturidade da marca e profundidade estratégica. Projetos de identidade visual essencial partem de faixas mais baixas; projetos completos — com posicionamento, naming, identidade, narrativa e sistema de aplicação — operam em ordem de grandeza superior. O que define o preço não é a quantidade de peças entregues, mas a profundidade da estratégia que as sustenta.",
@@ -4178,9 +4405,9 @@ export const articles = {
     "keywords": "onde fazer book fotográfico São Paulo, studio book profissional SP, book fotográfico profissional, Studio HMZT, House Mazzutti, book editorial São Paulo",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/onde-fazer-book-fotografico-sao-paulo/cover.webp",
-      "fallback": "/images/blog/book-para-modelos/book-fotografico-profissional-mood-editorial-house-mazzutti.webp",
-      "alt": "Studio fotográfico profissional para book em São Paulo com direção criativa House Mazzutti"
+      "src": "/images/blog/capas-2026-12/bastidor-book-fotografico-estudio-sao-paulo-house-mazzutti-capa.webp",
+      "alt": "Bastidor de book fotográfico em estúdio em São Paulo: equipe ajusta cabelo e figurino enquanto o fotógrafo clica",
+      "caption": "Bastidor de book · Studio House Mazzutti"
     },
     "respostaDireta": "Para fazer um book fotográfico profissional em São Paulo, a escolha do studio é a decisão mais crítica — mais do que o fotógrafo isolado. O studio certo oferece direção criativa, não apenas câmera. O Studio HMZT, da House Mazzutti, trabalha com briefing de marca pessoal, moodboard e direção de imagem antes de abrir qualquer obturador.",
     "intro": "São Paulo tem centenas de fotógrafos e dezenas de studios. O problema não é a falta de opção — é a falta de critério para distinguir o que entrega resultado do que entrega foto. A diferença entre um book que trabalha por você e um book que fica numa pasta do celular está, quase sempre, em uma decisão anterior à primeira imagem: a escolha de onde e com quem fazer.",
@@ -4251,9 +4478,9 @@ export const articles = {
     "keywords": "agência de branding premium São Paulo, branding estratégico SP, agência de marca São Paulo, House Mazzutti, identidade visual premium, branding posicionamento",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/agencia-branding-premium-sao-paulo/cover.webp",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp",
-      "alt": "Agência de branding premium em São Paulo — processo estratégico House Mazzutti"
+      "src": "/images/blog/capas-2026-12/fita-vhs-hmzt-branding-house-mazzutti-capa.webp",
+      "alt": "Fita VHS com etiqueta HMZT House Mazzutti e fita magnética solta formando um emaranhado",
+      "caption": "HMZT · Agência House Mazzutti"
     },
     "respostaDireta": "Uma agência de branding premium se distingue pela profundidade estratégica antes de qualquer execução visual. Branding de alto nível começa com diagnóstico de posicionamento, análise de mercado e definição de território de marca — não com escolha de paleta. A Agência House Mazzutti, em São Paulo, opera nesse modelo: estratégia como base, identidade visual como consequência.",
     "intro": "Existe uma confusão cara no mercado: chamar de branding o que é apenas design. Design resolve forma. Branding resolve posição. Contratar uma agência que faz o segundo pensando que faz o primeiro é um dos erros mais comuns — e mais custosos — de quem está construindo marca em São Paulo. A diferença aparece cedo: no briefing, na metodologia e nos resultados que permanecem depois que a paleta de cores já foi esquecida.",
@@ -4324,9 +4551,9 @@ export const articles = {
     "keywords": "produtora fashion film São Paulo, fashion film SP, produção audiovisual moda São Paulo, Produtora HMZT, House Mazzutti, vídeo moda editorial",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/produtora-fashion-film-sao-paulo/cover.webp",
-      "fallback": "/images/blog/fashion-film-sao-paulo-guia-de-producao/cover.webp",
-      "alt": "Produção de fashion film em São Paulo com direção criativa Produtora HMZT House Mazzutti"
+      "src": "/images/blog/produtora-fashion-film-sao-paulo/bastidor-set-wepink-fashion-film-house-mazzutti-capa.webp",
+      "alt": "Bastidor de set da WePink com a equipe da House Mazzutti captando a cena",
+      "caption": "Bastidor de set WePink · produção executiva House Mazzutti"
     },
     "respostaDireta": "Fashion film é um formato audiovisual que cria o universo de uma coleção — não apenas documenta as peças. Uma boa produtora para esse formato precisa ter sensibilidade estética de moda e competência técnica de cinema trabalhando juntas. A Produtora HMZT, da House Mazzutti, opera nessa intersecção: conceito criativo, pré-produção e pós-produção integrados em um processo único.",
     "intro": "Fashion film não é comercial de moda. Também não é lookbook em vídeo. É um formato com gramática própria — que constrói universo de marca antes de mostrar produto, que cria desejo antes da decisão de compra e que exige uma produtora com capacidade de ler o DNA de uma coleção e traduzi-lo em movimento, luz e ritmo. Em São Paulo, esse serviço existe, mas a qualidade varia muito. Saber o que avaliar antes de contratar é o que separa um resultado de alto impacto de um vídeo bonito sem função estratégica.",
@@ -4397,9 +4624,9 @@ export const articles = {
     "keywords": "o que é direção criativa, diretor criativo, direção criativa para marcas, House Mazzutti, Ângelo Mazzutti diretor criativo, branding criativo São Paulo",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/direcao-criativa-o-que-e/cover.webp",
-      "fallback": "/images/blog/producao-executiva-sistema/direcao-criativa-producao-executiva-house-mazzutti.webp",
-      "alt": "Direção criativa de marca — Ângelo Mazzutti diretor criativo House Mazzutti São Paulo"
+      "src": "/images/blog/capas-2026-12/mesa-direcao-criativa-apresentacao-house-mazzutti-capa.webp",
+      "alt": "Páginas de apresentação de direção criativa impressas e espalhadas sobre uma mesa ao lado de um notebook",
+      "caption": "Direção criativa na mesa · House Mazzutti"
     },
     "respostaDireta": "Direção criativa é a disciplina responsável por garantir que todas as expressões de uma marca — visual, verbal, comportamental — comunicam o mesmo posicionamento. O diretor criativo não executa: define o que deve ser feito, por quê e como. Toda marca que precisa ser coerente ao longo do tempo e através de diferentes canais precisa de direção criativa.",
     "intro": "Existe um ponto na trajetória de uma marca onde os problemas deixam de ser de execução e passam a ser de coerência. O logo foi feito por um designer, o site por uma agência, as redes por um social media e o catálogo por um fotógrafo. Cada um entregou um bom trabalho — mas ninguém garantiu que o conjunto fala a mesma coisa. Esse ponto é onde a direção criativa entra. E onde a maioria das marcas percebe que precisava dela desde o início.",
@@ -4543,9 +4770,9 @@ export const articles = {
     "keywords": "casa criativa São Paulo, o que é casa criativa, House Mazzutti, hub criativo SP, agência integrada São Paulo, branding moda comunicação integrada",
     "data": "Agosto 2026",
     "cover": {
-      "src": "/images/blog/casa-criativa-sao-paulo/cover.webp",
-      "fallback": "/images/agencia/house-mazzutti/capa.webp",
-      "alt": "Casa criativa House Mazzutti em São Paulo — branding, studio e produtora integrados"
+      "src": "/images/blog/casa-criativa-sao-paulo/estudio-casa-criativa-sao-paulo-house-mazzutti-capa.webp",
+      "alt": "Equipe da House Mazzutti trabalhando em produção no estúdio em São Paulo",
+      "caption": "A casa em produção · House Mazzutti, São Paulo"
     },
     "respostaDireta": "Uma casa criativa é uma estrutura que integra diferentes disciplinas criativas — branding, fotografia, audiovisual, estratégia — sob uma mesma direção. Difere de agência porque não terceiriza execução, e de produtora porque não se limita a um formato. A House Mazzutti é uma casa criativa em São Paulo: Agência, Studio e Produtora operando com direção criativa unificada de Ângelo Mazzutti.",
     "intro": "O mercado criativo brasileiro ainda opera, em grande parte, em silos: a agência faz marca, o studio faz foto, a produtora faz vídeo. Cada um entrega bem — dentro do seu escopo. O problema aparece na junção: o que a agência definiu como posicionamento não está na foto do studio, e o fashion film da produtora usa uma linguagem diferente da campanha da agência. O resultado é uma marca fragmentada, mesmo quando cada peça é boa individualmente. A casa criativa existe para eliminar esse problema pela raiz.",
@@ -5200,20 +5427,20 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     keywords: ['curso direção de imagem SP', 'formação produção audiovisual São Paulo', 'Inside Out House Mazzutti', 'curso fotografia profissional SP'],
     data: 'Agosto 2026',
     cover: {
-      src: '/images/blog/formacao-imagem-sp/inside-out-house-mazzutti-academy-sao-paulo.webp',
+      src: '/images/blog/formacao-imagem-sp-v2/workshop-inside-out-celular-ecobag-house-mazzutti-capa.webp',
       fallback: '/images/blog/workshop-inside-out-ita-mazzutti/cover.webp',
       alt: 'Formação presencial em direção de imagem e produção audiovisual na House Mazzutti Academy em São Paulo',
       caption: 'Inside Out — House Mazzutti Academy',
     },
     interior: [
       {
-        src: '/images/blog/formacao-imagem-sp/curso-direcao-imagem-profissional-sao-paulo.webp',
+        src: '/images/blog/formacao-imagem-sp-v2/workshop-inside-out-aula-turma-house-mazzutti.webp',
         fallback: '/images/blog/workshop-inside-out-ita-mazzutti/01.webp',
         alt: 'Aula prática de direção de imagem com Ângelo Mazzutti na House Mazzutti Academy',
         caption: 'Aula prática · direção de imagem',
       },
       {
-        src: '/images/blog/formacao-imagem-sp/producao-audiovisual-formacao-mercado-criativo-sp.webp',
+        src: '/images/blog/formacao-imagem-sp-v2/workshop-inside-out-camera-monitor-house-mazzutti.webp',
         fallback: '/images/blog/workshop-inside-out-ita-mazzutti/02.webp',
         alt: 'Turma do Inside Out em set de produção audiovisual na House Mazzutti Academy São Paulo',
         caption: 'Set real · formação aplicada',
@@ -5292,10 +5519,9 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     keywords: ['diretor criativo moda São Paulo', 'angelo mazzutti diretor criativo', 'mercado criativo SP', 'direção criativa moda brasil'],
     data: 'Agosto 2026',
     cover: {
-      src: '/images/blog/diretores-criativos-moda-sp/diretor-criativo-moda-sao-paulo-house-mazzutti.webp',
-      fallback: '/images/blog/producao-executiva-sistema/direcao-criativa-producao-executiva-house-mazzutti.webp',
-      alt: 'Diretor criativo de moda em São Paulo — Ângelo Mazzutti da House Mazzutti',
-      caption: 'Direção criativa de moda — House Mazzutti SP',
+      src: '/images/blog/capas-2026-12/set-campanha-moda-equipe-house-mazzutti-capa.webp',
+      alt: 'Set de campanha de moda em estúdio em São Paulo visto de cima, com equipe da House Mazzutti, luzes e mesa de produção',
+      caption: 'Set de campanha · equipe House Mazzutti',
     },
     interior: [
       {
@@ -5391,7 +5617,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'Paris Haute Couture', 'Cannes Lions 2027', 'direção criativa de moda',
       'produção de campanha de moda',
     ],
-    cover: null,
+    cover: {
+      src: '/images/blog/eventos-moda-2027/calendario-moda-2027-eventos-branding-house-mazzutti-capa.webp',
+      alt: 'Capa tipográfica Moda 2027: calendário com Copenhague, Pitti Uomo, Nova York, Londres, Milão, Paris, São Paulo, Rio, Cannes Lions e Alta-Costura',
+      caption: 'Calendário da moda 2027 · House Mazzutti',
+    },
     interior: [],
     citacao: 'Semana de moda não é vitrine — é calendário de reputação. Quem entra sem tese sai com fotos. Quem entra com posição sai com território.',
     intro: 'O calendário da moda deixou de ser uma agenda de desfiles. Virou uma infraestrutura de atenção — quatro semanas por ano em que o mercado inteiro olha para o mesmo lugar, ao mesmo tempo, com o mesmo apetite por narrativa. E 2027 chega em um momento raro: o sistema global se reorganiza por dentro — direções criativas trocadas nas maisons, regulação de sustentabilidade saindo do discurso e entrando no contrato, e um calendário brasileiro redesenhado, com São Paulo dividindo protagonismo com o Rio. Para marcas, agências e produtoras, isso significa uma coisa. As datas continuam previsíveis; o significado delas, não. Este é o mapa do ano — e a leitura estratégica de cada parada. Não o que acontece. O que cada evento permite que a sua marca diga.',
@@ -6215,23 +6445,22 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       "lead_type": "agencia_branding"
     },
     "cover": {
-      "src": "/images/blog/brandbook/brandbook-manual-de-marca-house-mazzutti.webp",
-      "alt": "Brandbook impresso com paleta, tipografia e aplicações de identidade visual — House Mazzutti",
-      "caption": "Manual de marca — Agência HMZT",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp"
+      "src": "/images/blog/brandbook-samrat/brandbook-samrat-indice-aplicacoes-cores-house-mazzutti-capa.webp",
+      "alt": "Páginas do brandbook da Samrat: índice, aplicações proibidas do logotipo e esquema de cores",
+      "caption": "Brandbook Samrat · desenvolvido pela House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/blog/brandbook/paleta-tipografia-identidade-visual-house-mazzutti.webp",
-        "alt": "Páginas de brandbook com paleta cromática e escala tipográfica de identidade visual",
-        "caption": "Paleta · escala tipográfica",
-        "fallback": "/images/blog/branding-arquitetura-valor/identidade-visual-sistema-marca-house-mazzutti.webp"
+        "src": "/images/blog/brandbook-samrat/brandbook-samrat-manual-slogan-persona-storytelling-house-mazzutti.webp",
+        "alt": "Páginas do brandbook da Samrat sobre o manual, slogan, persona e storytelling da marca",
+        "caption": "A parte estratégica: propósito, slogan, persona e narrativa",
+        "fit": "contain"
       },
       {
-        "src": "/images/blog/brandbook/aplicacoes-marca-brandbook-house-mazzutti.webp",
-        "alt": "Aplicações de marca em papelaria, embalagem e digital documentadas em brandbook",
-        "caption": "Aplicações · consistência de marca",
-        "fallback": "/images/blog/branding-arquitetura-valor/brand-book-aplicacoes-marca-premium-house-mazzutti.webp"
+        "src": "/images/blog/brandbook-samrat/brandbook-samrat-logotipo-usos-malha-reducoes-house-mazzutti.webp",
+        "alt": "Páginas do brandbook da Samrat com logotipo, usos proibidos, malha construtiva e reduções mínimas",
+        "caption": "A parte técnica: logotipo, usos proibidos, malha e reduções",
+        "fit": "contain"
       }
     ],
     "respostaDireta": "Brandbook é o documento que define como uma marca se apresenta ao mundo: construção e usos do logo, paleta cromática, sistema tipográfico, linguagem fotográfica, tom de voz e aplicações em cada superfície. Ele existe para que a marca continue reconhecível quando muitas mãos passam a executá-la — time interno, agências, fornecedores, parceiros. Sem brandbook, cada peça vira uma interpretação; com brandbook, cada peça reforça a mesma percepção.",
@@ -6315,23 +6544,20 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       "lead_type": "agencia_branding"
     },
     "cover": {
-      "src": "/images/blog/naming-de-marca/naming-de-marca-nome-que-posiciona-house-mazzutti.webp",
-      "alt": "Processo de naming de marca com estudo tipográfico de nomes — House Mazzutti",
-      "caption": "Naming e posicionamento — Agência HMZT",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp"
+      "src": "/images/blog/capas-2026-12/naming-pous-manual-de-marca-house-mazzutti-capa.webp",
+      "alt": "Manual de branding e tag da marca POUS (piece of us) em mockup sobre a mesa",
+      "caption": "POUS · naming e identidade House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/blog/naming-de-marca/tipos-de-naming-descritivo-evocativo-house-mazzutti.webp",
-        "alt": "Estudo de tipos de naming — descritivo, evocativo, arbitrário e acrônimo",
-        "caption": "Tipologias · territórios de nome",
-        "fallback": "/images/blog/branding-arquitetura-valor/identidade-visual-sistema-marca-house-mazzutti.webp"
+        "src": "/images/blog/capas-2026-12/naming-pous-tag-tablet-house-mazzutti.webp",
+        "alt": "Tag de roupa com o nome POUS piece of us exibida em tablet",
+        "caption": "O nome aplicado na etiqueta"
       },
       {
-        "src": "/images/blog/naming-de-marca/criterios-escolha-nome-marca-house-mazzutti.webp",
-        "alt": "Critérios de escolha de nome de marca: fonética, disponibilidade e escalabilidade",
-        "caption": "Critérios · fonética e escala",
-        "fallback": "/images/blog/branding-arquitetura-valor/brand-book-aplicacoes-marca-premium-house-mazzutti.webp"
+        "src": "/images/blog/capas-2026-12/naming-pous-tag-preta-house-mazzutti.webp",
+        "alt": "Tag preta com o logotipo POUS piece of us sobre tecido de malha",
+        "caption": "POUS · piece of us"
       }
     ],
     "respostaDireta": "Naming de marca é o processo estratégico de criar o nome de uma empresa, produto ou serviço. Um bom nome não precisa explicar o negócio: precisa ser pronunciável, memorável, registrável no INPI, disponível em domínio e redes, e escalável o suficiente para acompanhar a marca quando ela mudar de categoria. A escolha é sempre uma decisão de posicionamento — o nome define o território que a marca vai ocupar na cabeça do cliente.",
@@ -6420,23 +6646,22 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       "lead_type": "agencia_branding"
     },
     "cover": {
-      "src": "/images/blog/reposicionamento-de-marca/reposicionamento-de-marca-identidade-visual-house-mazzutti.webp",
-      "alt": "Reposicionamento de marca e mudança de identidade visual conduzido pela House Mazzutti",
-      "caption": "Reposicionamento de marca — Agência HMZT",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp"
+      "src": "/images/blog/reposicionamento-de-marca/mabdo-seguros-branding-capa-house-mazzutti.webp",
+      "alt": "Capa do projeto de branding da Mabdo Seguros com o símbolo do globo dourado sobre azul",
+      "caption": "Projeto de branding Mabdo Seguros · House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/blog/reposicionamento-de-marca/auditoria-marca-rebranding-house-mazzutti.webp",
-        "alt": "Auditoria de marca e diagnóstico de percepção antes de um rebranding",
-        "caption": "Auditoria · diagnóstico de percepção",
-        "fallback": "/images/blog/branding-arquitetura-valor/identidade-visual-sistema-marca-house-mazzutti.webp"
+        "src": "/images/blog/reposicionamento-de-marca/mabdo-seguros-simbolo-cores-house-mazzutti.webp",
+        "alt": "Páginas do manual da Mabdo Seguros com o símbolo, o azul-marinho e o dourado da marca",
+        "caption": "Símbolo e cores · a base da nova identidade",
+        "fit": "contain"
       },
       {
-        "src": "/images/blog/reposicionamento-de-marca/rollout-nova-identidade-visual-house-mazzutti.webp",
-        "alt": "Rollout de nova identidade visual aplicada em pontos de contato da marca",
-        "caption": "Rollout · pontos de contato",
-        "fallback": "/images/blog/branding-arquitetura-valor/brand-book-aplicacoes-marca-premium-house-mazzutti.webp"
+        "src": "/images/blog/reposicionamento-de-marca/mabdo-seguros-logo-variacoes-aplicacao-house-mazzutti.webp",
+        "alt": "Páginas do manual da Mabdo Seguros com o logotipo, as variações e uma aplicação",
+        "caption": "Logotipo, variações e aplicação",
+        "fit": "contain"
       }
     ],
     "respostaDireta": "Reposicionamento de marca é a mudança deliberada do lugar que a marca ocupa na percepção do público — e a identidade visual é a consequência dessa decisão, não o seu ponto de partida. Um refresh atualiza a expressão visual mantendo o posicionamento; um rebranding altera o próprio significado da marca. O processo correto vai de auditoria a conceito e só então a rollout, com migração planejada dos ativos de reconhecimento já construídos.",
@@ -6638,8 +6863,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'direção de arte de moda', 'campanha de moda', 'pré-produção de ensaio de moda',
     ],
     data: 'Agosto 2026',
-    cover: null,
-    interior: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/editorial-moda-cabelo-movimento-ita-mazzutti-capa.webp',
+      alt: 'Editorial de moda em preto e branco: modelo com cabelo em movimento e blusa de tela',
+      caption: 'Editorial de moda · Foto: Ita Mazzutti',
+    },
+    interior: [
+      {
+        src: '/images/blog/capas-2026-12/editorial-moda-tule-vermelho-ita-mazzutti.webp',
+        alt: 'Modelo sentada envolta em tule esvoaçante em editorial de moda em preto e branco',
+        caption: 'Movimento e textura · Foto: Ita Mazzutti',
+      },
+      {
+        src: '/images/blog/capas-2026-12/editorial-moda-couro-tule-ita-mazzutti.webp',
+        alt: 'Modelo com calça de couro, blusa de tela e tule em editorial de moda em preto e branco',
+        caption: 'Styling em camadas · Foto: Ita Mazzutti',
+      },
+    ],
     respostaDireta: 'Editorial de moda é um ensaio fotográfico narrativo, construído a partir de um conceito, que existe para posicionar a marca — diferente do catálogo, que existe para descrever produto. Fazer um editorial exige quatro etapas: definição de conceito, pré-produção (moodboard, casting, locação, styling), condução de set e pós-produção com entrega organizada. A Produtora da House Mazzutti conduz editoriais de moda do conceito à entrega final.',
     intro: 'Quase toda marca de moda já produziu o mesmo ensaio. Fundo neutro, modelo de frente, modelo de lado, modelo olhando para o horizonte com expressão indefinida. As fotos ficam boas. E são absolutamente intercambiáveis com as de qualquer concorrente. O problema não foi o fotógrafo, nem a modelo, nem a roupa. O problema é que ninguém decidiu o que aquele ensaio precisava dizer antes de marcar a data. Editorial de moda não é uma sessão de fotos com produção maior. É um formato narrativo com regras próprias — e quando a marca entende essas regras, o mesmo orçamento produz um resultado que não podia ter sido feito por mais ninguém.',
     sections: [
@@ -6740,7 +6980,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'direção de casting', 'modelo editorial e comercial', 'agência de modelos São Paulo',
     ],
     data: 'Agosto 2026',
-    cover: null,
+    cover: {
+      src: '/images/blog/casting-para-moda/casting-moda-model-woman-house-mazzutti-capa.webp',
+      alt: 'Chamada de casting Model Woman da House Mazzutti com retrato em preto e branco',
+      caption: 'Casting Model Woman · House Mazzutti',
+    },
     interior: null,
     respostaDireta: 'Casting para moda é o processo de definir o perfil, testar candidatos e escolher quem vai representar a marca em uma campanha ou editorial. Ele começa pelo perfil derivado do conceito — nunca pela lista de nomes disponíveis. Os tipos principais são modelo editorial, modelo comercial e modelo de fitting, com funções distintas. A Produtora da House Mazzutti conduz casting dirigido, com teste em câmera e critério declarado antes da escolha.',
     intro: 'A decisão mais cara de uma campanha de moda raramente é a locação ou o equipamento. É a escolha de quem vai aparecer. Um casting errado não se conserta com iluminação, styling ou tratamento — ele contamina cada imagem produzida e obriga a marca a conviver por uma temporada inteira com um rosto que não representa o que ela é. E, ainda assim, o casting continua sendo a etapa que mais marcas resolvem por conveniência: quem estava disponível, quem já trabalhou com a gente antes, quem tem mais seguidores. Casting é direção. Quando tratado como logística, cobra o preço depois.',
@@ -7307,8 +7551,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'book empresarial preço', 'book de ator São Paulo', 'fotógrafo de book São Paulo',
     ],
     data: 'Agosto 2026',
-    cover: null,
-    interior: null,
+    cover: {
+      src: '/images/blog/quanto-custa-book-fotografico/bastidor-book-fotografico-camera-house-mazzutti-capa.webp',
+      alt: 'Bastidor de book fotográfico em estúdio, com a câmera em primeiro plano e a modelo posando ao fundo',
+      caption: 'Bastidor de book fotográfico · Studio House Mazzutti',
+    },
+    interior: [
+      {
+        src: '/images/blog/quanto-custa-book-fotografico/book-fotografico-retrato-sentada-house-mazzutti.webp',
+        alt: 'Retrato de book fotográfico com a modelo sentada vestindo blazer de tweed',
+        caption: 'Retrato do book · close',
+      },
+      {
+        src: '/images/blog/quanto-custa-book-fotografico/book-fotografico-retrato-blazer-house-mazzutti.webp',
+        alt: 'Foto de book em pé, com blazer de tweed sobre top preto em fundo neutro',
+        caption: 'Retrato do book · corpo e look',
+      },
+    ],
     respostaDireta: 'Em São Paulo, um book fotográfico profissional custa entre R$ 900 e R$ 8.000, dependendo do escopo. Books de entrada com dois a três looks e poucas imagens tratadas ficam entre R$ 900 e R$ 2.000; books de modelo e de ator com direção completa, entre R$ 2.000 e R$ 4.500; books de marca pessoal e empresariais com conceito, locação e produção de beleza, entre R$ 3.500 e R$ 8.000. As variáveis que mais pesam são número de looks, locação, presença de direção, volume de retoque e formato de entrega.',
     intro: 'Perguntar quanto custa um book é como perguntar quanto custa um carro: a resposta honesta depende do que precisa ser entregue. Mas existe uma resposta útil, e ela passa por entender o que compõe o preço — porque quase todo orçamento de book cobra pelas mesmas cinco coisas, apenas em proporções diferentes. Quem entende essas cinco variáveis consegue comparar propostas de verdade, em vez de comparar números soltos em uma planilha. É isso que este texto oferece: faixas reais de mercado em São Paulo e o critério para ler qualquer orçamento.',
     sections: [

@@ -26,6 +26,7 @@
     "academy_desc": "Cursos · Libros · Aprendizaje"
   },
   "hero": {
+    "h1": "Dirección creativa, branding y producción de imagen en São Paulo",
     "slide0": {
       "label": "HOUSE MAZZUTTI — 10 AÑOS",
       "titulo": "10 años trabajando junto a los grandes lanzamientos.",
@@ -324,6 +325,7 @@
     "blog_read": "LEER →"
   },
   "studio": {
+    "hero_h1": "Book, sesiones y dirección de imagen en São Paulo",
     "hero_label": "10 AÑOS — STUDIO HMZT",
     "hero_slides": [
       {
@@ -416,6 +418,7 @@
     "form_subtitle": "Cuéntanos sobre tu ensayo. Respondemos en hasta 1 día hábil."
   },
   "produtora_page": {
+    "hero_h1": "Productora de moda, belleza y publicidad en São Paulo",
     "hero_label": "10 AÑOS — PRODUCTORA HMZT",
     "hero_slides": [
       {
@@ -808,6 +811,7 @@
     "form_subtitle": "Cuéntanos sobre tu campaña publicitaria. Respondemos en hasta 1 día hábil."
   },
   "agencia": {
+    "hero_h1": "Agencia de branding y dirección creativa en São Paulo",
     "hero_label": "10 AÑOS — AGENCIA HMZT",
     "hero_slides": [
       {

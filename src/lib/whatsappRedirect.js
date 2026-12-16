@@ -2,21 +2,10 @@
 // Usado por todos os formulários públicos após submitLead() com sucesso.
 // Também registra o clique em `whatsapp_clicks` via API route.
 
+import { getAttribution } from '@/lib/attribution'
+
 const HOUSE_WHATSAPP = '5511952347533'
 const MENSAGEM_PADRAO = 'Olá, quero dar andamento na minha produção com a House Mazzutti.'
-const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']
-
-function getUtmFromUrl() {
-  if (typeof window === 'undefined') return {}
-  const params = new URLSearchParams(window.location.search)
-  const utm = {}
-  for (const key of UTM_KEYS) {
-    const value = params.get(key)
-    if (value) utm[key] = value
-  }
-  return utm
-}
-
 /**
  * Redireciona para o WhatsApp da House com os dados do formulário.
  * Registra o evento em `whatsapp_clicks` (fire-and-forget).
@@ -41,12 +30,13 @@ export function redirectToHouseWhatsApp(formLabel, fields) {
   try {
     fetch('/api/whatsapp-click', {
       method: 'POST',
+      keepalive: true,
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({
         source: window.location.pathname,
         location: `form_${formLabel.toLowerCase().replace(/[^a-z0-9]/g, '_')}`,
         message: mensagem.slice(0, 500),
-        utm: getUtmFromUrl(),
+        utm: getAttribution(),
       }),
     }).catch(() => {})
   } catch {

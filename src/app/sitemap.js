@@ -24,7 +24,8 @@ function listPortfolioSlugs(unit) {
 }
 
 export default async function sitemap() {
-  const now = new Date()
+  // lastModified só quando há data real. Carimbar a data do build em tudo faz o
+  // Google ignorar o campo.
 
   const staticPages = [
     {p: '', priority: 1.0},
@@ -41,6 +42,12 @@ export default async function sitemap() {
     {p: '/produtora/institucional', priority: 0.8},
     {p: '/produtora/moda', priority: 0.8},
     {p: '/produtora/publicidade', priority: 0.8},
+    // Polos de moda (uma página por polo, com conteúdo próprio)
+    {p: '/polos/agreste-pernambuco', priority: 0.7},
+    {p: '/produtora/direcao', priority: 0.7},
+    {p: '/produtora/executiva', priority: 0.7},
+    {p: '/produtora/eventos', priority: 0.7},
+    {p: '/produtora/educacao', priority: 0.7},
     {p: '/studio/book', priority: 0.8},
     {p: '/studio/cobertura', priority: 0.8},
     {p: '/studio/ensaio', priority: 0.8},
@@ -64,7 +71,6 @@ export default async function sitemap() {
     {p: '/contato', priority: 0.6},
   ].map(({p, priority}) => ({
     url: `${BASE}${L}${p}/`,
-    lastModified: now,
     changeFrequency: 'weekly',
     priority,
   }))
@@ -76,7 +82,6 @@ export default async function sitemap() {
     {p: '/academy/workshop-producao-direcao-01', priority: 0.9},
   ].map(({p, priority}) => ({
     url: `${BASE}${p}/`,
-    lastModified: now,
     changeFrequency: 'weekly',
     priority,
   }))
@@ -87,7 +92,7 @@ export default async function sitemap() {
     Setembro: '09', Outubro: '10', Novembro: '11', Dezembro: '12',
   }
   const blogPosts = Object.entries(blogArticles).map(([slug, a]) => {
-    let lastModified = now
+    let lastModified
     if (a.data) {
       const [mes, ano] = a.data.split(' ')
       if (MONTH_MAP[mes] && ano) lastModified = new Date(`${ano}-${MONTH_MAP[mes]}-01`)
@@ -103,7 +108,6 @@ export default async function sitemap() {
   const portfolioPages = ['studio', 'agencia', 'produtora'].flatMap((unit) =>
     listPortfolioSlugs(unit).map((slug) => ({
       url: `${BASE}${L}/portfolio-${unit}/${slug}/`,
-      lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.6,
     })),
@@ -115,7 +119,7 @@ export default async function sitemap() {
       url: `${BASE}${L}/politicas/${slug}/`,
       priority: 0.3,
     })),
-  ].map((p) => ({...p, lastModified: now, changeFrequency: 'yearly'}))
+  ].map((p) => ({...p, changeFrequency: 'yearly'}))
 
   let academyProducts = []
   try {
@@ -131,7 +135,7 @@ export default async function sitemap() {
       // Produtos da Academy vivem em /academy/[type]/[slug] (não-i18n, canônica sem /pt).
       // /pt/academy/[type]/[slug] dá 404 — por isso sem o prefixo L.
       url: `${BASE}/academy/${p.type}/${p.slug}/`,
-      lastModified: p.updated_at ? new Date(p.updated_at) : now,
+      lastModified: p.updated_at ? new Date(p.updated_at) : undefined,
       changeFrequency: 'weekly',
       priority: 0.7,
     }))
@@ -152,7 +156,6 @@ export default async function sitemap() {
       .filter((p) => !ebookLanding(p.slug))
       .map((p) => ({
       url: `${BASE}${L}/loja/${p.slug}/`,
-      lastModified: now,
       changeFrequency: 'weekly',
       priority: 0.6,
     }))

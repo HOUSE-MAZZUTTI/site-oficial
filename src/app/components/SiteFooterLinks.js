@@ -11,6 +11,8 @@ export default function SiteFooterLinks() {
   const t = useTranslations('nav')
   return (
     <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+      <Link href="/sobre" className={linkClass}>{t('sobre')}</Link>
+      <Link href="/angelo" className={linkClass}>Ângelo Mazzutti</Link>
       <Link href="/politicas/privacidade" className={linkClass}>{t('privacidade')}</Link>
       <Link href="/politicas/termos-de-uso" className={linkClass}>{t('termos')}</Link>
       <Link href="/politicas/cookies" className={linkClass}>{t('cookies_link')}</Link>

@@ -14,19 +14,12 @@
 
 import {brand, contact, nap, social, timeline, leadership, processo} from '@/config/site'
 import {articles} from '@/app/[locale]/blog/[slug]/articles'
+import {CLUSTER_LABEL, agruparPorCluster} from '@/lib/seo/cluster'
 
 const SITE = brand.url
 const L = `${SITE}/pt`
 
 export const revalidate = 86400
-
-const CLUSTER_LABEL = {
-  agencia: 'Agência — branding, comunicação, web e RP',
-  studio: 'Studio — book, ensaio e direção de imagem',
-  produtora: 'Produtora — moda, beleza, institucional e publicidade',
-  academy: 'Academy — formação e mentoria',
-  outros: 'Outros temas',
-}
 
 /** Slug do comunicado oficial sobre uso indevido do nome da marca. */
 const SLUG_ALERTA = 'alerta-golpe-nome-house-mazzutti'
@@ -42,16 +35,11 @@ export async function GET() {
     articles[SLUG_ALERTA]?.respostaDireta ??
     'A House Mazzutti só se comunica pelos canais oficiais listados acima.'
 
-  const porCluster = {}
-  for (const entrada of citaveis) {
-    const c = entrada[1].cluster && CLUSTER_LABEL[entrada[1].cluster] ? entrada[1].cluster : 'outros'
-    ;(porCluster[c] ??= []).push(entrada)
-  }
-
-  const blocos = Object.entries(CLUSTER_LABEL)
-    .filter(([c]) => porCluster[c]?.length)
-    .map(([c, label]) => {
-      const itens = porCluster[c]
+  // Mesmo agrupamento do /llms.txt, vindo da fonte única em @/lib/seo/cluster.
+  const blocos = agruparPorCluster(citaveis)
+    .map(([c, lista]) => {
+      const label = CLUSTER_LABEL[c]
+      const itens = lista
         .map(([slug, a]) => {
           const titulo = a.titulo
           const pergunta = a.metaTitle || titulo

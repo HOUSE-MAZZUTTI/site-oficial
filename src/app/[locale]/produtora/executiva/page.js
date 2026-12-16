@@ -15,7 +15,7 @@ import BlogSection from '@/app/components/BlogSection';
 export default function ProdutoraExecutivaPage() {
     const t = useTranslations('produtora_executiva');
     const [formCta, setFormCta] = useState(null);
-    const openForm = (ctaLocation) => { track('Lead', { lead_type: 'produtora_executiva', content_name: `Executiva Form — ${ctaLocation}` }); setFormCta({ ctaLocation }); };
+    const openForm = (ctaLocation) => { track('FormOpen', { lead_type: 'produtora_executiva', content_name: `Executiva Form — ${ctaLocation}` }); setFormCta({ ctaLocation }); };
     const closeForm = () => setFormCta(null);
 
     useEffect(() => {

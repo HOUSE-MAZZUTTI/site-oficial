@@ -16,7 +16,7 @@ import BlogSection from '@/app/components/BlogSection';
 export default function AgenciaWebPage() {
     const t = useTranslations('agencia_web');
     const [formOpen, setFormOpen] = useState(false);
-    const openForm = () => { track('Lead', { lead_type: 'agencia_web', content_name: 'Web Form' }); setFormOpen(true); };
+    const openForm = () => { track('FormOpen', { lead_type: 'agencia_web', content_name: 'Web Form' }); setFormOpen(true); };
 
     useEffect(() => {
         const cleanup = initAosNative(); return cleanup;

@@ -19,7 +19,7 @@ import BlogSection from '@/app/components/BlogSection';
 export default function StudioCoberturaPage() {
     const t = useTranslations('studio_cobertura');
     const [formCta, setFormCta] = useState(null);
-    const openForm = (ctaLocation, packageSelected = null) => { track('Lead', { lead_type: 'studio_cobertura', content_name: `studio_cobertura Form — ${ctaLocation}` }); setFormCta({ ctaLocation, packageSelected }); };
+    const openForm = (ctaLocation, packageSelected = null) => { track('FormOpen', { lead_type: 'studio_cobertura', content_name: `studio_cobertura Form — ${ctaLocation}` }); setFormCta({ ctaLocation, packageSelected }); };
     const closeForm = () => setFormCta(null);
 
     useEffect(() => {
