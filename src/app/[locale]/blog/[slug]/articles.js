@@ -4864,8 +4864,25 @@ export const articles = {
     'narrativa de marca',
     'House Mazzutti',
   ],
-  cover: null,
-  interior: [],
+  cover: {
+    src: '/images/blog/direcao-criativa/direcao-criativa-svor-conceito-house-mazzutti-capa.webp',
+    alt: 'Página de conceito da direção criativa SVØR: do movimento à pausa',
+    caption: 'Direção criativa SVØR · lançamento 2026 · House Mazzutti',
+  },
+  interior: [
+    {
+      src: '/images/blog/direcao-criativa/direcao-criativa-svor-funcao-cor-entregas-house-mazzutti.webp',
+      alt: 'Páginas da direção criativa SVØR com a função de cada imagem, a paleta de cor e as entregas',
+      caption: 'Antes da imagem: função, cor e entrega decididas',
+      fit: 'contain',
+    },
+    {
+      src: '/images/blog/direcao-criativa/direcao-criativa-svor-diaria-roteiro-house-mazzutti.webp',
+      alt: 'Páginas da direção criativa SVØR com a divisão da diária e o roteiro hora a hora',
+      caption: 'A direção vira roteiro: cada hora da diária com um objetivo',
+      fit: 'contain',
+    },
+  ],
   citacao: 'Estética é o que a marca mostra. Direção é o que a marca decidiu antes de mostrar.',
   intro: 'Recebo quase toda semana a mesma frase, dita com o mesmo tom de quem já desconfia da resposta: "nossa comunicação está linda, mas não está movendo nada". A parte boa é que costuma ser verdade — está linda mesmo. A parte ruim é o que isso revela. O mercado aprendeu a chamar de direção criativa aquilo que é acabamento. E acabamento não decide nada. Direção criativa é a decisão que vem antes da imagem existir — e é essa decisão, não o resultado visual, que produz percepção sustentada. Quem paga por imagem e recebe vaidade não foi mal servido de estética. Foi mal servido de direção.',
   sections: [
