@@ -123,7 +123,33 @@ alvo antes de conhecer a linha de base.
 
 ---
 
-## 5. Roadmap
+## 5. Achado de dezembro: encontrabilidade vem antes de citação
+
+Sondagem por busca web em 2026-12-16:
+
+- **Pergunta genérica** ("melhor agência de branding São Paulo marcas premium"):
+  a House **não aparece**. O espaço é ocupado por diretórios — Clutch, DesignRush,
+  GoodFirms — e pelas agências que mantêm perfil neles.
+- **Nome exato** ("House Mazzutti"): o único resultado direto é um cadastro em
+  diretório (oHub), **com a categoria errada** ("Produtora de Filmes e Vídeos"
+  junto com marketing médico) e sem avaliações. O site próprio não apareceu na
+  primeira página.
+
+Isso reordena a prioridade. Um motor generativo cita o que consegue encontrar e
+atribuir; se o domínio não aparece nem pelo nome da marca, nenhuma quantidade de
+`llms.txt` resolve. **Encontrabilidade é pré-requisito do GEO, não consequência.**
+
+O lado bom: é um problema de presença externa, não de site. A infraestrutura
+interna já está pronta — o que falta é o sinal de fora para dentro (diretórios
+corretos, Google Business Profile, Wikidata rico, menções em veículos).
+
+> Nota: o bloqueio de `www.housemazzutti.com` descrito no `AUDIT_REPORT.md`
+> **já foi resolvido** — em 2026-12-16 o host serve certificado Let's Encrypt
+> válido e responde 308 para o apex. Aquela seção do relatório está desatualizada.
+
+---
+
+## 6. Roadmap
 
 ### Feito (dezembro 2026)
 - [x] `llms.txt` e `llms-full.txt` dinâmicos
@@ -131,13 +157,23 @@ alvo antes de conhecer a linha de base.
 - [x] `Question`/`Answer` + `speakable` + `isPartOf` no schema de artigo
 - [x] Cobertura de resposta direta de 87,9% → **100%**
 - [x] `scripts/audit-geo.cjs` para medir a prontidão a qualquer momento
+- [x] **Correção de segurança:** os blocos de AI crawler no `robots.txt` tinham
+      lista de disallow menor que a de `*`, liberando `/p/` (propostas por token),
+      `/minha-conta/` e checkout para todo robô de IA. Lista unificada e coberta
+      por teste de regressão (`tests/unit/seo/robots.test.ts`).
+- [x] `som-resultado-TEMPLATE.md` — instrumento de medição pronto
 
-### Próximos 30 dias
-- [ ] **Executar o Share of Model** (maior lacuna; manual, ~2h)
-- [ ] Revisar editorialmente as 11 respostas diretas escritas em 2026-12-16
-      (sintetizadas do próprio artigo, mas sem passar pela redação)
-- [ ] Submeter `llms.txt` nas ferramentas de webmaster que já aceitam
-- [ ] Enriquecer o Wikidata da organização (mais declarações = mais confiança)
+### Próximos 30 dias — ordem importa
+
+1. [ ] **Deploy.** Até o push, `/llms.txt` e `/llms-full.txt` respondem 404 em
+       produção e o `robots.txt` no ar ainda é a versão vulnerável.
+2. [ ] **Encontrabilidade pelo nome** (novo, virou prioridade 1 de conteúdo):
+       - [ ] Corrigir a categoria no cadastro oHub
+       - [ ] Google Business Profile completo e verificado, NAP idêntico ao schema
+       - [ ] Perfis em Clutch / DesignRush — é onde o motor vai buscar "agência em SP"
+       - [ ] Enriquecer o Wikidata (hoje a entidade existe, mas é magra)
+3. [ ] **Executar o Share of Model** com o template (~2h, manual)
+4. [ ] Revisar editorialmente as 11 respostas diretas escritas em 2026-12-16
 
 ### Próximos 90 dias
 - [ ] Publicar **dados proprietários** (ex.: levantamento de preços de produção em
@@ -153,7 +189,7 @@ alvo antes de conhecer a linha de base.
 
 ---
 
-## 6. Como validar
+## 7. Como validar
 
 ```bash
 # Prontidão GEO (local)
@@ -175,7 +211,7 @@ Validação manual após deploy:
 
 ---
 
-## 7. Princípio que rege tudo
+## 8. Princípio que rege tudo
 
 > Em SEO, você otimiza para ser **encontrado**.
 > Em GEO, você otimiza para ser **citado como fonte**.
