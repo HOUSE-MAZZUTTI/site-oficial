@@ -136,7 +136,17 @@ basta para existir no diretório.
 **Nome:** House Mazzutti
 **Localização:** São Paulo, Brazil
 **Fundação:** 2016
-**Tamanho:** ⬜ DECIDIR (nº de pessoas — o config não registra)
+**Tamanho:** `2 - 9` employees
+
+A Direção informou em 16/12/2026: equipe média de 5 a 10 pessoas, variando por
+unidade — Studio até 5, Produtora de 10 a 20 por job.
+
+O Clutch usa faixas fixas (`2 - 9`, `10 - 49`, `50 - 249`…) e pergunta pela
+**equipe fixa**, não pelo crew de um job. As 10 a 20 pessoas de uma produção são
+equipe montada para aquele set, não folha. Por isso `2 - 9`: `10 - 49` sugere ao
+comprador uma casa de até 49 pessoas permanentes.
+
+⬜ **Conferir ao preencher:** se a folha fixa passar de 9, trocar para `10 - 49`.
 
 **Valores — decidido pela Direção em 16/12/2026: não divulgar.**
 
@@ -176,15 +186,58 @@ contato.
 > aesthetics. Creative direction by Ângelo Mazzutti, with 20 years in audiovisual
 > and image direction.
 
-**Service lines e distribuição** — ⬜ DECIDIR os percentuais (o Clutch exige que
-somem 100%). Sugestão a partir das três unidades, para você ajustar:
+### Service lines e distribuição
+
+**Divisão real do trabalho**, informada pela Direção em 16/12/2026:
+
+| Unidade | Fatia | Equipe típica |
+|---|--:|---|
+| **Studio** — book, ensaio, cobertura | **40%** | até 5 pessoas |
+| **Produtora** — moda, beleza, institucional, publicidade | **30%** | 10 a 20 por job |
+| **Agência** — branding, comunicação, RP, web | **20%** | — |
+| **Academy** — formação e mentoria | *10% (projetado)* | — |
+
+> Corrige a estimativa anterior deste documento, que punha Photography em 20%. O
+> Studio é a linha **dominante**, não a terceira. Vale registrar porque contraria
+> a intuição de quem olha só o site: a Produtora tem 7 páginas de serviço contra 3
+> do Studio, então o build-out sugere o contrário do que o trabalho mostra.
+
+**O que cada unidade cobre** (esclarecido pela Direção em 16/12/2026):
+a Agência reúne **publicidade, branding e comunicação** — os três são fatores
+dentro dela, não linhas separadas da casa.
+
+> ⚠️ **Divergência com a arquitetura do site.** O site hoje coloca `publicidade`
+> sob **`/produtora/publicidade/`**, e não existe `/agencia/publicidade/`. As duas
+> leituras se sustentam — a Produtora *produz* o filme publicitário, a Agência faz
+> a *estratégia* de publicidade —, mas o cadastro no diretório deve bater com o que
+> o site mostra, senão o comprador que clica encontra outra divisão. **Decidir:**
+> ou a página muda de lugar, ou o cadastro segue a estrutura do site.
+
+**Para o Clutch — as linhas que já operam, somando 100%:**
+
+A Agência ocupa três linhas da taxonomia do Clutch (Branding, Advertising e PR),
+então os 20% dela se distribuem. Os percentuais abaixo dentro da Agência são
+**proposta minha**, não dado seu:
 
 ```
-Branding                  ⬜%
-Video Production          ⬜%
-Photography               ⬜%
-Advertising               ⬜%
+Photography          44%   ← Studio          (40% reescalado)
+Video Production     33%   ← Produtora       (30% reescalado)
+Branding             12%   ← Agência  ┐
+Advertising           7%   ← Agência  ├ 22% reescalado, divisão a confirmar
+Public Relations      4%   ← Agência  ┘
+                    ----
+                    100%
 ```
+
+⬜ **Confirmar:** como os 22% da Agência se dividem entre branding, publicidade e
+comunicação/RP. Pus branding com o maior peso por ser o núcleo declarado da
+unidade, mas é suposição — se publicidade puxa mais, inverte.
+
+**Por que a Academy fica de fora:** os 10% são **expectativa de início**, não
+trabalho em curso. Um perfil de diretório descreve capacidade atual — listar uma
+linha que ainda não rodou é um número que você não sustenta com case nem
+depoimento, e é o tipo de alegação que derruba a confiança do perfil. Entra quando
+a Academy começar, e aí tudo reescala para 40/30/20/10.
 
 **Clientes a listar:** Jequiti, WePink, Dumond, Océane, Poéma Paris, Signus,
 Elyah — são os nomes já publicados com crédito no editorial
