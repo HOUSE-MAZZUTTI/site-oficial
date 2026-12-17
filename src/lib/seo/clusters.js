@@ -161,7 +161,7 @@ export const slugToCluster = Object.fromEntries(
 export const postTitles = {
   'fashion-film-o-que-e-quanto-custa': 'Fashion Film: o que é e quanto custa?',
   'video-institucional-sao-paulo-como-produzir': 'Vídeo Institucional em SP: o guia completo',
-  'casting-set-design-campanha-moda': 'Casting e Set Design numa Campanha de Moda',
+  'casting-set-design-campanha-moda': 'Set design: o cenário antes do set',
   'campanha-larissa-manoela-jequiti': 'Campanha Larissa Manoela × Jequiti',
   'fashion-film-joias-barbara-porto': 'Fashion Film: Bárbara Porto Joias',
   'fashion-film-emanuely-terres': 'Fashion Film: Emanuely Terres',
