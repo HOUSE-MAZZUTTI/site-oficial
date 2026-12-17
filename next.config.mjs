@@ -59,18 +59,21 @@ const nextConfig = {
     //   Scripts/iframes: Google reCAPTCHA, GA/Tag Manager, Meta Pixel, Stripe, PostHog
     //   Embeds: YouTube, Vimeo, Google Maps
     //   Fontes: Google Fonts, Fontshare | Imagens: qualquer https
+    //   Google Ads: sem estes hosts a conversão dispara na página e o navegador a descarta.
+    const googleAds =
+      'https://www.googleadservices.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com';
     const csp = [
       "default-src 'self'",
       "base-uri 'self'",
       "object-src 'none'",
       "frame-ancestors 'self'",
       "form-action 'self'",
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.google.com https://www.gstatic.com https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://js.stripe.com https://app.posthog.com",
+      `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.google.com https://www.gstatic.com https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://js.stripe.com https://app.posthog.com ${googleAds}`,
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://api.fontshare.com",
       "font-src 'self' https://fonts.gstatic.com https://api.fontshare.com https://cdn.fontshare.com data:",
       "img-src 'self' data: blob: https:",
       "media-src 'self' https: data: blob:",
-      "connect-src 'self' https://*.supabase.co https://www.google-analytics.com https://*.google-analytics.com https://region1.google-analytics.com https://*.analytics.google.com https://*.facebook.com https://connect.facebook.net https://api.stripe.com https://app.posthog.com",
+      `connect-src 'self' https://*.supabase.co https://www.google-analytics.com https://*.google-analytics.com https://region1.google-analytics.com https://*.analytics.google.com https://*.facebook.com https://connect.facebook.net https://api.stripe.com https://app.posthog.com https://analytics.google.com https://www.google.com https://ad.doubleclick.net https://stats.g.doubleclick.net ${googleAds}`,
       // iframes/embeds legítimos: reCAPTCHA, Stripe, Meta, YouTube, Vimeo, Google Maps.
       "frame-src https://www.google.com https://recaptcha.google.com https://maps.google.com https://js.stripe.com https://hooks.stripe.com https://www.facebook.com https://www.youtube.com https://youtube.com https://www.youtube-nocookie.com https://player.vimeo.com",
       "worker-src 'self' blob:",
