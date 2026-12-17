@@ -181,7 +181,7 @@ export default function ProdutoraPublicidadePage() {
             <BlogSection
                 slugs={[
                     'campanha-lancamento-arquitetura-invisivel',
-                    'por-que-campanhas-falham',
+                    'fashion-film-o-que-e-quanto-custa',
                     'por-que-campanhas-caras-falham',
                     'producao-executiva-sistema-campanhas',
                 ]}
