@@ -462,10 +462,9 @@ export const articles = {
     "keywords": "naming de marca, naming branding, criação de nome de marca, naming São Paulo, processo de naming, registro de marca INPI, identidade verbal, posicionamento de marca, House Mazzutti",
     "data": "Setembro 2026",
     "cover": {
-      "src": "/images/blog/naming-de-marca/cover.webp",
-      "alt": "Mesa de trabalho com estudos de naming e territórios verbais de marca",
-      "caption": "Identidade verbal — Agência HMZT",
-      "fallback": "/images/agencia/house-mazzutti/capa.webp"
+      "src": "/images/blog/capas-2026-12/hmzt-logotipo-naming-house-mazzutti-capa.webp",
+      "alt": "Logotipo HMZT da House Mazzutti em branco sobre fundo preto",
+      "caption": "HMZT · naming House Mazzutti"
     },
     "interior": [
       {
@@ -1758,10 +1757,9 @@ export const articles = {
     "keywords": ["branding estratégico", "posicionamento de marca", "identidade visual", "agência de branding São Paulo", "estratégia criativa", "House Mazzutti", "identidade de marca", "brand strategy"],
     "data": "Setembro 2026",
     "cover": {
-      "src": "/images/blog/boas-ideias-resultados/branding-estrategia-posicionamento-house-mazzutti.webp",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp",
-      "alt": "Estratégia de branding além da criatividade — Agência House Mazzutti",
-      "caption": "Branding estratégico — Agência HMZT"
+      "src": "/images/blog/capas-2026-12/moodboard-svor-direcao-criativa-house-mazzutti-capa.webp",
+      "alt": "Moodboard da direção criativa do lançamento SVØR 2026, desenvolvido pela House Mazzutti",
+      "caption": "Moodboard SVØR · direção criativa House Mazzutti"
     },
     "interior": [
       {
@@ -3952,25 +3950,11 @@ export const articles = {
     'direção criativa',
   ],
   cover: {
-    "src": "/images/blog/gestao-redes-sociais/gestao-redes-sociais-empresas-house-mazzutti.webp",
-    "fallback": "/images/agencia/house-mazzutti/capa.webp",
-    "alt": "Gestão de redes sociais para empresas — Agência House Mazzutti São Paulo",
-    "caption": "Social media estratégico · Agência HMZT"
+    "src": "/images/blog/capas-2026-12/feed-redes-sociais-illustrator-house-mazzutti-capa.webp",
+    "alt": "Feed de redes sociais em criação no Adobe Illustrator, com posts das marcas POUS e onTake",
+    "caption": "Feed em construção · Agência House Mazzutti"
   },
-  interior: [
-    {
-      "src": "/images/blog/gestao-redes-sociais/social-media-estrategia-marca-house-mazzutti.webp",
-      "fallback": "/images/agencia/house-mazzutti/4.webp",
-      "alt": "Estratégia de social media para posicionamento de marca — House Mazzutti Agência São Paulo",
-      "caption": "Estratégia · posicionamento digital"
-    },
-    {
-      "src": "/images/blog/gestao-redes-sociais/conteudo-digital-premium-empresa-house-mazzutti.webp",
-      "fallback": "/images/agencia/house-mazzutti/6.webp",
-      "alt": "Produção de conteúdo digital premium para empresas — House Mazzutti São Paulo",
-      "caption": "Conteúdo com intenção · resultado mensurável"
-    }
-  ],
+  interior: [],
   citacao: 'Quem contrata frequência compra volume. Quem contrata gestão compra percepção — e percepção é a única coisa que continua trabalhando quando você para de postar.',
   respostaDireta: "Gestão de redes sociais para empresas é o serviço que planeja, produz, publica e analisa o conteúdo digital de uma marca de forma estratégica e contínua. Inclui planejamento editorial, criação de conteúdo, gestão de comunidade e análise de performance. A diferença entre uma gestão que gera resultado e uma que apenas mantém presença está no alinhamento com posicionamento de marca, nos objetivos de negócio e na consistência de linguagem ao longo do tempo.",
   intro: 'A maior parte das empresas que contrata gestão de redes sociais não sabe descrever o que está comprando. Sabe quantos posts vai receber por mês. Sabe o valor da mensalidade. Mas não sabe qual percepção de marca está sendo construída, nem como saberia se ela está sendo construída. Este guia existe para corrigir isso: o que a gestão de redes sociais para empresas realmente é, o que precisa estar dentro do escopo, como medir, quanto custa e o que perguntar antes de assinar.',
@@ -6004,121 +5988,6 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     conclusao: 'O calendário de 2027 não é uma agenda de viagem. É um mapa de decisões. CES e NAB dizem o que será possível. SXSW e Cannes Lions dizem o que será relevante. Adobe MAX diz com que ferramentas. CCXP e The Game Awards dizem em que linguagem. Entre esses pontos existe uma escolha que nenhuma feira toma pela marca: produzir vídeo para ocupar o trimestre ou produzir para construir acervo. A Produtora da House Mazzutti trabalha no segundo caso. Começamos pela leitura — território, público, posição, o que a marca pode dizer com autoridade. Só então definimos a matriz visual e as derivações. Não porque o processo seja mais elegante, mas porque é o único que produz material que ainda funciona quando a campanha termina.',
   },
 
-  'semana-moda-milao-2026-tendencias-brasil': {
-    slug: 'semana-moda-milao-2026-tendencias-brasil',
-    titulo: 'Milão SS27: o que o Brasil vai copiar tarde demais',
-    metaTitle: 'Semana de Moda de Milão 2026: leitura para marcas brasileiras',
-    metaDescription: 'Milão SS27 acontece de 22 a 28 de setembro de 2026. Uma leitura estratégica de ofício, material e ritmo de coleção — e como isso chega ao briefing brasileiro.',
-    data: 'Setembro 2026',
-    categoria: 'Produtora — Publicidade',
-    cluster: 'produtora',
-    respostaDireta: 'A Semana de Moda de Milão aconteceu de 22 a 28 de setembro de 2026, apresentando a temporada Primavera-Verão 2027 com cerca de sessenta desfiles, abertura da Prada e o segundo desfile de Demna à frente da Gucci. Para marcas brasileiras, o que importa não é a tendência da passarela — é o ciclo de defasagem com que Milão chega ao Brasil e o que se faz com essa leitura na segunda-feira seguinte: ofício, material e ritmo de coleção viram briefing antes de virarem cópia tardia.',
-    keywords: [
-      'semana de moda de milão 2026', 'milão SS27', 'campanha de moda', 'direção criativa',
-      'narrativa de marca', 'produtora audiovisual de moda', 'posicionamento de marca',
-      'referência visual internacional', 'fashion film', 'briefing de campanha',
-    ],
-    cover: null,
-    interior: [],
-    citacao: 'Milão não exporta roupa. Exporta critério. Quem importa só a roupa chega atrasado e caro.',
-    intro: 'De 22 a 28 de setembro de 2026, Milão apresenta a temporada Primavera-Verão 2027 — sessenta desfiles, uma abertura da Prada, o segundo capítulo de Demna na Gucci e um Vogue World dedicado ao toque humano na era da tecnologia. O Brasil vai assistir. A pergunta não é o que estará nas passarelas. É o que a sua marca faz com isso na segunda-feira seguinte.',
-    sections: [
-      {
-        h2: 'Por que Milão importa para marcas brasileiras',
-        paragraphs: [
-          'Milão nunca foi a semana mais barulhenta do calendário. Paris tem o teatro. Nova York tem o mercado. Londres tem o risco. Milão tem a fábrica. É a única das quatro capitais em que a passarela está a menos de duas horas de carro de quem tece, curte, borda e monta a peça. Essa proximidade define tudo — inclusive o que a semana italiana consegue defender quando o resto do sistema oscila.',
-          'Para uma marca brasileira, isso muda a natureza da leitura. Uma coleção de Milão não é apenas uma proposta estética; é a demonstração de uma cadeia produtiva se posicionando. Quando um ateliê italiano decide mostrar costura aparente, tingimento irregular ou acabamento manual, está dizendo ao mercado onde acredita que o valor será percebido nos próximos dezoito meses. É uma aposta industrial travestida de desfile.',
-          'O Brasil tem cadeia produtiva. Tem couro, tem malharia, tem denim, tem bordado, tem uma tradição de artesania que a maior parte das marcas nacionais trata como custo, não como argumento. Milão trata a mesma coisa como patrimônio narrativo. A diferença entre as duas leituras não está no produto — está na direção criativa que decide o que merece ser mostrado.',
-          'Existe ainda um ponto de reputação. Milão é onde a imprensa internacional calibra o que vai chamar de sofisticação pelos próximos dois ciclos. Marcas brasileiras que operam no segmento premium — moda, joalheria, beleza, hotelaria, imobiliário de alto padrão — competem por essa mesma percepção. Ignorar a semana italiana é aceitar operar com o vocabulário visual defasado de quem ainda vai receber a informação por terceiros.',
-        ],
-      },
-      {
-        h2: 'SS27: as trocas de direção e o que elas anunciam',
-        paragraphs: [
-          'A temporada abre com a Prada em 22 de setembro, no primeiro CNMI Fashion Hub, no Palazzo Morando. No mesmo dia, o Vogue World desembarca em Milão com o tema "O toque humano na era da tecnologia". Não é coincidência de calendário. É posicionamento coletivo: a cidade decidiu que sua resposta à saturação de imagem sintética será o gesto humano documentado.',
-          'Em 25 de setembro, Demna apresenta sua segunda coleção de prêt-à-porter para a Gucci. Segundas coleções são mais reveladoras que estreias. A estreia é declaração de intenção — feita para render manchete. A segunda é onde o diretor criativo mostra o que pretende sustentar, o que já abandonou e quais códigos da casa decidiu preservar. Quem quer entender uma direção criativa observa o segundo movimento, não o primeiro.',
-          'A semana também traz Loris Messina e Simone Rizzo assumindo a Moschino em 25 de setembro. Dupla vinda de uma marca independente italiana, agora responsável por um arquivo construído sobre ironia e excesso. A leitura interessante não é se eles vão manter o humor da casa — é como uma sensibilidade formada fora do sistema de grandes grupos reescreve um código herdado. Esse é exatamente o problema que a maior parte das marcas brasileiras enfrenta ao trocar de agência ou de direção.',
-          'Somam-se a isso duas estreias portuguesas no calendário oficial, em 27 de setembro: Marques’Almeida e Miguel Vieira. Milão abrindo espaço para marcas ibéricas de porte médio é sinal de um calendário que precisa de renovação e sabe disso. Para o Brasil, é um dado concreto: a barreira de entrada no calendário europeu está mais permeável do que a narrativa de inacessibilidade sugere.',
-        ],
-      },
-      {
-        h2: 'Ofício e material como linguagem',
-        paragraphs: [
-          'A tese que Milão defende há décadas — e que a SS27 explicita ao escolher o tema do toque humano — é que material é argumento. Não decoração. Quando uma casa italiana investe em um tecido desenvolvido exclusivamente para a temporada, ela está construindo uma barreira competitiva que nenhuma campanha consegue fabricar depois.',
-          'Isso tem consequência direta na produção audiovisual. Uma campanha que precisa comunicar ofício não pode ser filmada como uma campanha que precisa comunicar velocidade. Muda a lente, muda a distância, muda o tempo de plano. Ofício exige proximidade e duração — o olho precisa de tempo para reconhecer a irregularidade que prova a mão humana.',
-          'Há um paradoxo produtivo aqui que vale nomear. Quanto mais a imagem sintética se torna acessível, mais valor a imagem comprovadamente física acumula. O gesto real — o fio puxado, a costura torta de propósito, a pele com textura — vira ativo escasso. Milão percebeu isso antes e está construindo posicionamento em cima disso.',
-          'Para marcas brasileiras, a oportunidade é desconfortavelmente óbvia. O Brasil tem material que a Europa não tem. Tem fibras, tem cor natural, tem técnicas de comunidades produtoras que não existem em nenhum outro lugar. O que falta não é matéria-prima. Falta a decisão editorial de tratar isso como centro da narrativa em vez de nota de rodapé no release de sustentabilidade.',
-        ],
-      },
-      {
-        h2: 'O ciclo de defasagem: como Milão chega ao Brasil',
-        paragraphs: [
-          'A defasagem tem etapas previsíveis. Semanas 1 a 4 após o desfile: circulação em imprensa especializada e nos perfis de criadores que acompanham o calendário. Meses 2 a 5: a informação entra nos moodboards de estúdios de criação e agências brasileiras, geralmente já filtrada por dois ou três intermediários. Meses 6 a 12: chega ao varejo premium nacional como produto. Meses 12 a 24: chega ao varejo de massa como interpretação.',
-          'O problema não é a defasagem em si — todo mercado periférico ao eixo europeu opera com atraso. O problema é o que se perde no caminho. O que atravessa o oceano com facilidade é a superfície: a cor, o corte, o volume. O que não atravessa é o raciocínio. E o raciocínio é a parte reutilizável.',
-          'Uma marca que copia o resultado compra uma peça com prazo de validade curto e nenhuma defensabilidade. Uma marca que entende o raciocínio — por que aquela casa decidiu mostrar ofício naquele momento, contra qual pressão de mercado, para qual público — consegue construir uma resposta própria, com material próprio, e chegar antes de todo mundo que estava esperando a tendência descer.',
-          'A defasagem só é problema para quem opera na lógica da cópia. Para quem opera na lógica da tradução, os doze meses de atraso são exatamente o tempo necessário para desenvolver material, testar produção e chegar ao mercado com algo que parece contemporâneo e é, na verdade, autoral.',
-        ],
-      },
-      {
-        h2: 'Da inspiração ao briefing: como a leitura vira campanha',
-        paragraphs: [
-          'Existe uma diferença técnica entre referência e argumento. Referência é uma imagem colada num moodboard. Argumento é uma frase que sobrevive à pergunta "por quê?" três vezes seguidas. A maior parte dos briefings de campanha de moda no Brasil é feita de referência. Poucos são feitos de argumento.',
-          'A tradução começa por uma pergunta simples aplicada a cada movimento observado em Milão: qual problema de percepção essa marca estava tentando resolver? Uma casa que volta a mostrar alfaiataria estruturada depois de três temporadas de fluidez não está mudando de gosto. Está corrigindo um posicionamento que ficou macio demais.',
-          'O segundo movimento é separar o que é código de casa do que é leitura de época. Código de casa não se copia: pertence ao arquivo daquela marca e usá-lo é confissão de ausência de identidade. Leitura de época se traduz: é a percepção compartilhada sobre o que o público está pronto para valorizar.',
-          'O terceiro movimento é converter isso em decisões de produção concretas. Se a leitura é ofício, o briefing precisa determinar duração de plano, tipo de lente, tratamento de textura, direção de elenco e — principalmente — o que não será feito. Campanha de moda com argumento tem lista de proibições. Campanha sem argumento tem lista de desejos.',
-          'Na Produtora da House Mazzutti, esse percurso tem nome interno: leitura, tese, tratamento, produção. Nenhuma câmera é ligada antes da tese estar escrita em uma frase. Quando a frase não sobrevive à leitura em voz alta, a campanha não sobreviveria ao mercado.',
-        ],
-      },
-      {
-        h2: 'Como uma produtora extrai valor da semana sem estar lá',
-        paragraphs: [
-          'Estar em Milão dá acesso a três coisas: o material real na mão, a reação da sala e as conversas de corredor. Todo o resto — imagem, escala, cor, corte, ritmo de coleção — está disponível a distância, em alta resolução, no mesmo dia. Reconhecer isso com honestidade é o primeiro passo para montar um método que funciona do Brasil.',
-          'O método começa por restrição. Sessenta desfiles são ruído. Escolha de cinco a sete casas que dialogam com o território da sua marca e acompanhe apenas essas, por três temporadas consecutivas. Leitura de uma temporada isolada produz tendência. Leitura de três temporadas seguidas produz direção. É a série que revela a intenção, nunca o ponto único.',
-          'O segundo passo é assistir ao desfile duas vezes com objetivos diferentes. A primeira passagem é sensorial: o que a coleção provoca, qual é o clima, o que fica na memória depois de fechar a tela. A segunda é analítica: quantas silhuetas, qual proporção entre peças estruturadas e fluidas, onde estão os materiais caros, o que abre e o que fecha o desfile.',
-          'O terceiro passo é documentar em formato reutilizável. Não moodboard. Um documento de três blocos: o que foi visto, o que isso resolve para aquela marca, o que disso é traduzível para o nosso contexto. Ao fim de três temporadas, o arquivo vale mais que qualquer viagem, porque contém raciocínio acumulado em vez de imagens soltas.',
-          'E há um quinto passo, que quase ninguém executa: revisitar as próprias previsões seis meses depois. O que a leitura acertou, o que errou, por quê. É esse retorno que transforma acompanhamento de calendário em competência instalada.',
-        ],
-      },
-      {
-        h2: 'O que separa quem traduz de quem copia',
-        paragraphs: [
-          'Cópia é rápida, barata e verificável. Por isso é tão popular. O diretor de marketing mostra a referência, o estúdio replica, todo mundo reconhece o resultado e ninguém é demitido. É um sistema desenhado para minimizar risco de carreira, não para construir marca.',
-          'Tradução é lenta, exige repertório e produz resultado que ninguém consegue comparar de imediato. Por isso é rara. Ela pede que alguém na mesa assuma uma posição e a defenda antes de ter prova.',
-          'A prova prática é simples. Coloque a campanha da sua marca ao lado da campanha da referência que a inspirou. Se a sua parece uma versão com menos orçamento, foi cópia. Se as duas parecem responder à mesma pergunta de maneiras diferentes, foi tradução.',
-          'A pergunta de fundo não é estética, é de reputação. Marca que copia constrói percepção de seguidora, e percepção de seguidora rebaixa preço. Marca que traduz constrói percepção de autoridade, e autoridade sustenta margem.',
-        ],
-      },
-      {
-        h2: 'A janela brasileira: setembro de 2026 em diante',
-        paragraphs: [
-          'O calendário brasileiro de campanhas de verão fecha entre outubro e dezembro. Isso significa que a leitura de Milão SS27 chega no momento exato em que decisões de investimento estão sendo tomadas para o ciclo seguinte.',
-          'Marcas premium nacionais que operam com produção própria têm uma vantagem que raramente exploram: ciclo curto de desenvolvimento. Enquanto a casa europeia leva de seis a nove meses entre passarela e loja, uma operação brasileira média consegue prototipar em semanas.',
-          'O tema escolhido para a abertura de Milão — o toque humano diante da tecnologia — não é uma frase decorativa. É o enquadramento sob o qual o luxo europeu vai se defender nos próximos anos. Marcas brasileiras que ainda estão discutindo se devem ou não usar imagem gerada por máquina estão respondendo à pergunta errada.',
-          'Em 28 de setembro, quando a semana fechar, o feed vai estar cheio das mesmas quinze imagens. Em outubro, elas terão sumido. O que vai sobrar é o que alguém teve o trabalho de escrever, comparar e transformar em decisão. Sobra pouco. E é no pouco que sobra que a diferença competitiva se instala.',
-        ],
-      },
-    ],
-    faq: [
-      {
-        q: 'Quando as leituras de Milão chegam ao mercado brasileiro?',
-        a: 'Em quatro ondas previsíveis. Nas primeiras quatro semanas, a informação circula em imprensa especializada e entre criadores. Entre o segundo e o quinto mês, entra nos moodboards de estúdios e agências brasileiras. Entre seis e doze meses, aparece no varejo premium como produto. Entre doze e vinte e quatro meses, chega ao varejo de massa como interpretação. Marcas que trabalham a leitura na primeira onda chegam ao mercado com proposta autoral antes que a referência esteja saturada.',
-      },
-      {
-        q: 'Como usar uma semana de moda para melhorar o briefing de campanha?',
-        a: 'Comece separando código de casa de leitura de época. Código de casa pertence ao arquivo de uma marca específica. Leitura de época é traduzível. Depois, converta em decisões concretas: duração de plano, tipo de lente, tratamento de textura e uma lista do que não será feito. Briefing com argumento tem restrições declaradas; briefing sem argumento tem apenas uma lista de desejos.',
-      },
-      {
-        q: 'Vale ir a Milão pessoalmente ou acompanhar à distância resolve?',
-        a: 'A presença física dá acesso a três coisas: o material real na mão, a reação da sala e as conversas de corredor. Escala, cor e ritmo de coleção estão disponíveis a distância no mesmo dia. Para a maioria das marcas brasileiras, o retorno de investir em disciplina de leitura — cinco a sete casas por três temporadas seguidas, com documento analítico por casa — supera o retorno de uma viagem isolada.',
-      },
-      {
-        q: 'Qual é o erro mais comum de marcas brasileiras diante de referências internacionais?',
-        a: 'Importar o resultado sem importar o raciocínio. O que atravessa o oceano com facilidade é a superfície: a cor, o corte, o volume. O raciocínio é a parte reutilizável, porque funciona com material brasileiro e público brasileiro. O teste é direto: coloque sua campanha ao lado da referência. Se a sua parece uma versão com menos orçamento, houve cópia. Se as duas parecem responder à mesma pergunta por caminhos distintos, houve tradução.',
-      },
-    ],
-    conclusao: 'Milão SS27 vai durar sete dias e produzir alguns milhares de imagens. Quase todas terão desaparecido até novembro. O que permanece nunca é a imagem — é o critério de quem soube olhar. Marca não se constrói assistindo ao que os outros mostram. Constrói-se decidindo o que você tem a mostrar, e por quê. A Produtora da House Mazzutti trabalha exatamente nessa passagem: da leitura ao argumento, do argumento à campanha. Se a sua marca está montando o ciclo de verão e ainda não tem a tese escrita em uma frase, essa é a conversa. Conheça o trabalho da Produtora em housemazzutti.com.',
-  },
-
   'ai-producao-audiovisual-o-que-mudou': {
     slug: 'ai-producao-audiovisual-o-que-mudou',
     titulo: 'IA na produção audiovisual: o que realmente mudou',
@@ -6131,7 +6000,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'direção criativa', 'produtora de vídeo publicitário', 'pré-produção virtual',
       'custo de produção audiovisual', 'narrativa de marca', 'estratégia antes de estética',
     ],
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/pous-campanha-imagem-ia-house-mazzutti-capa.webp',
+      alt: 'Imagem de campanha da marca POUS: modelo de conjunto claro caminhando na rua',
+      caption: 'POUS · imagem de campanha House Mazzutti'
+    },
     interior: [],
     citacao: 'A IA não tornou a produção mais barata. Ela tornou a mediocridade mais rápida — e a direção, mais cara.',
     respostaDireta: 'A inteligência artificial na produção audiovisual deslocou o custo, não reduziu: tarefas técnicas de alta repetição ficaram acessíveis, mas a direção criativa ficou mais cara porque virou o único lugar onde ainda existe diferença entre uma marca e outra. Ferramentas de IA cobrem pré-produção assistida, rotoscopia, finalização básica e geração de referência visual — mas não substituem a decisão sobre o que filmar, para quem e com qual tese. A Produtora House Mazzutti usa IA como acelerador de operação, nunca como substituto de direção.',
@@ -6334,8 +6207,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
 
   'marcas-brasileiras-ponto-de-vista-proprio': {
     slug: 'marcas-brasileiras-ponto-de-vista-proprio',
-    titulo: 'Marcas brasileiras precisam de ponto de vista',
-    metaTitle: 'Marcas brasileiras precisam de ponto de vista | House Mazzutti',
+    titulo: 'Posicionamento das marcas brasileiras: por que ter ponto de vista é o que diferencia',
+    metaTitle: 'Posicionamento de marcas brasileiras: o valor do ponto de vista | House Mazzutti',
     metaDescription: 'Ângelo Mazzutti sobre o maior problema das marcas brasileiras: a recusa de ter opinião. O custo real de não ter ponto de vista próprio.',
     data: 'Setembro 2026',
     categoria: 'Agência — Branding',
@@ -8522,7 +8395,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     'marca de moda brasileira',
     'estrategista de marcas',
   ],
-  cover: null,
+  cover: {
+    src: '/images/blog/capas-2026-12/reserva-spfw-branding-territorio-house-mazzutti-capa.webp',
+    alt: 'Capa tipográfica Reserva no SPFW: quando a marca deixa de vender produto e passa a declarar território',
+    caption: 'Análise de branding · House Mazzutti'
+  },
   interior: [],
   citacao: 'Marca de moda não se prova na vitrine. Se prova no lugar que ela ocupa quando ninguém está comprando.',
   intro: 'A Reserva não foi ao São Paulo Fashion Week para vender roupa. Foi para declarar território. E essa diferença — entre vender e declarar — é o que separa uma marca de moda que cresce de uma marca de moda que apenas gira estoque. O caso merece leitura estratégica, não aplauso.',
