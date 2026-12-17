@@ -121,19 +121,15 @@ export const clusters = {
     },
     posts: [
       // publicados
-      'subway-graduacao-sanduiche-newsjacking-com-intencao',
       'live-commerce-beleza-producao-audiovisual-performance',
-      'manu-gavassi-99compras-co-criacao-direcao-criativa',
       'genuinfluencers-autenticidade-estrategia-de-marca',
       // planejados
       'campanha-reserva-spfw-branding-moda',
       'ai-producao-audiovisual-o-que-mudou',
-      'sabrina-sato-marca-pessoal-posicionamento',
       'fashion-film-vs-reels-quando-usar',
       'marcas-brasileiras-ponto-de-vista-proprio',
       'como-house-mazzutti-estrutura-campanha-moda',
       'sao-paulo-epicentro-criativo-brasil',
-      'dupes-masstige-o-que-editorial-moda-espera',
       'direcao-criativa-nao-e-estetica-e-resultado',
       // setembro 2026
       'ai-producao-audiovisual-o-que-mudou',
@@ -208,12 +204,10 @@ export const postTitles = {
   // Cluster Mercado Criativo — análises, tendências e voz autoral
   'campanha-reserva-spfw-branding-moda': 'O que a campanha da Reserva no SPFW ensina sobre branding de moda',
   'ai-producao-audiovisual-o-que-mudou': 'AI na produção audiovisual: o que mudou para quem contrata produtoras',
-  'sabrina-sato-marca-pessoal-posicionamento': 'Como Sabrina Sato constrói marca pessoal: análise de posicionamento',
   'fashion-film-vs-reels-quando-usar': 'Fashion Film vs. Reels: quando cada formato ganha para a sua marca',
   'marcas-brasileiras-ponto-de-vista-proprio': 'Posicionamento das marcas brasileiras: o valor do ponto de vista',
   'como-house-mazzutti-estrutura-campanha-moda': 'Do brief ao master: como a House estrutura uma campanha de moda',
   'sao-paulo-epicentro-criativo-brasil': 'O que São Paulo tem que nenhum outro mercado criativo do Brasil tem',
-  'dupes-masstige-o-que-editorial-moda-espera': 'Dupes e marcas masstige: o que a nova consumidora de moda espera',
   'direcao-criativa-nao-e-estetica-e-resultado': 'Direção criativa não é estética — é resultado',
   // setembro 2026
   'ai-producao-audiovisual-o-que-mudou': 'IA na produção audiovisual: o que realmente mudou',
