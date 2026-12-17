@@ -3159,10 +3159,9 @@ export const articles = {
     'branding estratégico'
   ],
   cover: {
-    "src": "/images/blog/assessoria-imprensa/o-que-e-assessoria-de-imprensa-house-mazzutti.webp",
-    "fallback": "/images/agencia/house-mazzutti/capa.webp",
-    "alt": "Assessoria de imprensa e relações públicas para marcas — Agência House Mazzutti São Paulo",
-    "caption": "RP e presença editorial · Agência HMZT"
+    "src": "/images/blog/capas-2026-12/painel-metro-campanha-larissa-manoela-oceane-house-mazzutti-capa.webp",
+    "alt": "Painel de metrô com a campanha Larissa Manoela by Océane, em preto e branco",
+    "caption": "Campanha em mídia exterior · presença de marca no espaço público"
   },
   interior: [
     {
