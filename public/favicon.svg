@@ -1,4 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="#0a0a0a"/>
-  <text x="16" y="23" font-family="serif" font-size="20" font-weight="700" fill="#f0ebe3" text-anchor="middle">H</text>
+  <rect width="32" height="32" fill="#ffffff"/>
+  <!-- Peça esquerda: coluna vertical com borda direita diagonal -->
+  <polygon points="5,7.5 12.5,7.5 10.5,26 5,26" fill="#1a1a1a"/>
+  <!-- Peça direita: bloco maior com borda esquerda diagonal (corte de raio) -->
+  <polygon points="18,5.5 25,5.5 25,25 11,25" fill="#1a1a1a"/>
 </svg>
