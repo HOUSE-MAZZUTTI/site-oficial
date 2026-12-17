@@ -411,7 +411,7 @@ export default function AgenciaPage() {
                         'branding-project-arquitetura-valor',
                         'campanha-lancamento-arquitetura-invisivel',
                         'quanto-investir-em-branding',
-                        'por-que-campanhas-falham',
+                        'naming-de-marca-como-escolher-um-nome-que-vende',
                     ]}
                     allLabel={t('blog_see_all')}
                     readLabel={t('blog_read')}
