@@ -149,7 +149,7 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
 
             {/* Title Block */}
             <section className="mt-0 hairline-b pt-7 pb-4 px-10 flex justify-between items-center bg-white">
-                <div className="text-[14px] font-label font-bold uppercase tracking-[0.2em] text-zinc-900">EDITORIAL</div>
+                <div className="text-[14px] font-label font-normal uppercase tracking-[0.2em] text-zinc-900">EDITORIAL</div>
                 <div className="pr-[120px] font-headline italic text-zinc-500 text-[18px] hidden md:block">
                     Home / Editorial / {article.categoria}
                 </div>
@@ -180,7 +180,7 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
 
                     {/* Metadata & Title */}
                     <header className="mb-12 text-center md:text-left">
-                        <div className="text-[10px] font-label font-bold uppercase tracking-widest text-zinc-500 mb-4">
+                        <div className="text-[10px] font-label font-normal uppercase tracking-widest text-zinc-500 mb-4">
                             {article.categoria} · {article.data} · {minutes} min de leitura
                         </div>
                         <h1 className="text-2xl md:text-4xl font-headline italic leading-tight text-zinc-900 mb-6">
@@ -319,7 +319,7 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
                                 </div>
                                 <Link
                                     href={related.pillar.url}
-                                    className="inline-block text-[11px] font-label font-bold uppercase tracking-[0.2em] text-zinc-500 hover:text-zinc-900 transition-colors"
+                                    className="inline-block text-[11px] font-label font-normal uppercase tracking-[0.2em] text-zinc-500 hover:text-zinc-900 transition-colors"
                                 >
                                     {related.pillar.label} →
                                 </Link>
@@ -329,12 +329,12 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
 
                     {/* Article Footer */}
                     <footer className="pt-8 hairline-t flex justify-between items-center mb-16">
-                        <div className="text-[10px] font-label font-bold uppercase tracking-widest text-zinc-600">{article.data}</div>
+                        <div className="text-[10px] font-label font-normal uppercase tracking-widest text-zinc-600">{article.data}</div>
                         <button
                             onClick={handleShare}
                             className="flex items-center gap-2 text-zinc-600 hover:text-zinc-900 transition-colors bg-transparent border-none cursor-pointer p-0"
                         >
-                            <span className="text-[10px] font-label font-bold uppercase tracking-widest">
+                            <span className="text-[10px] font-label font-normal uppercase tracking-widest">
                                 {shareMsg || 'Compartilhar'}
                             </span>
                             <span className="material-symbols-outlined">share</span>
@@ -361,7 +361,7 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
 
                     {/* Return Link */}
                     <div className="mb-20">
-                        <Link className="text-[10px] font-label font-bold uppercase tracking-[0.2em] text-zinc-900 flex items-center gap-2 hover:opacity-70 transition-opacity" href="/blog">
+                        <Link className="text-[10px] font-label font-normal uppercase tracking-[0.2em] text-zinc-900 flex items-center gap-2 hover:opacity-70 transition-opacity" href="/blog">
                             ← Voltar ao Editorial
                         </Link>
                     </div>
@@ -370,7 +370,7 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
                     <div className="flex items-center gap-8 p-8 hairline-t border-b-[0.5px] border-zinc-100 mb-20">
                         <NextImage alt="Ângelo Mazzutti" className="w-20 h-20 rounded-full object-cover grayscale" src="/images/angelo/angelo-portrait.webp" width={80} height={80} />
                         <div>
-                            <div className="text-[10px] font-label font-bold uppercase tracking-widest text-zinc-600 mb-1">AUTOR</div>
+                            <div className="text-[10px] font-label font-normal uppercase tracking-widest text-zinc-600 mb-1">AUTOR</div>
                             <div className="text-[18px] font-headline italic text-zinc-900 mb-2">Ângelo Mazzutti</div>
                             <p className="text-[14px] text-zinc-500 font-body leading-[1.7] max-w-md">Diretor Criativo da House Mazzutti. 20 anos de ofício no audiovisual, com direção criativa para marcas premium e personalidades.</p>
                         </div>
@@ -389,12 +389,12 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
                             </span>
                         </h4>
                         <p className="text-[14px] text-zinc-500 font-body leading-relaxed">Hub criativo & estratégico. Branding, direção criativa e produção audiovisual sob uma única estrutura — da concepção ao acabamento final.</p>
-                        <Link href="/" className="mt-6 inline-block text-[12px] font-label font-bold uppercase tracking-[0.2em] text-zinc-900 border-b-[0.5px] border-zinc-900 pb-1">CONHECER A HOUSE</Link>
+                        <Link href="/" className="mt-6 inline-block text-[12px] font-label font-normal uppercase tracking-[0.2em] text-zinc-900 border-b-[0.5px] border-zinc-900 pb-1">CONHECER A HOUSE</Link>
                     </div>
 
                     {/* Recent Posts */}
                     <div className="mb-12">
-                        <h4 className="text-[10px] font-label font-bold uppercase tracking-[0.2em] text-zinc-900 mb-8 pt-8 hairline-t">EDITORIAIS RECENTES</h4>
+                        <h4 className="text-[10px] font-label font-normal uppercase tracking-[0.2em] text-zinc-900 mb-8 pt-8 hairline-t">EDITORIAIS RECENTES</h4>
                         <div className="space-y-8 pb-8 hairline-b">
                             {(recentPosts || []).map((post) => (
                                 <Link key={post.slug} href={`/blog/${post.slug}`} className="flex gap-4 group cursor-pointer">
@@ -408,7 +408,7 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
                                         )}
                                     </div>
                                     <div>
-                                        <div className="text-[11px] font-label font-bold uppercase text-zinc-600 mb-1">{post.data}</div>
+                                        <div className="text-[11px] font-label font-normal uppercase text-zinc-600 mb-1">{post.data}</div>
                                         <h5 className="text-[13px] font-body font-medium text-zinc-800 leading-snug group-hover:underline">{post.titulo}</h5>
                                     </div>
                                 </Link>
@@ -418,7 +418,7 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
 
                     {/* Categories — dynamic */}
                     <div className="mb-12">
-                        <h4 className="text-[10px] font-label font-bold uppercase tracking-[0.2em] text-zinc-900 mb-6">CATEGORIAS</h4>
+                        <h4 className="text-[10px] font-label font-normal uppercase tracking-[0.2em] text-zinc-900 mb-6">CATEGORIAS</h4>
                         <ul className="space-y-3">
                             {Object.entries(topCounts).sort((a,b) => b[1]-a[1]).map(([cat, count]) => (
                                 <li key={cat} className="flex justify-between text-[11px] font-label uppercase tracking-tighter text-zinc-500 hover:text-zinc-900 transition-colors">
@@ -431,7 +431,7 @@ export default function ArticleContent({ slug, article, prevSlug, nextSlug, prev
 
                     {/* Tags */}
                     <div>
-                        <h4 className="text-[10px] font-label font-bold uppercase tracking-[0.2em] text-zinc-900 mb-6">TAGS</h4>
+                        <h4 className="text-[10px] font-label font-normal uppercase tracking-[0.2em] text-zinc-900 mb-6">TAGS</h4>
                         <div className="flex flex-wrap gap-2">
                             <span className="text-[9px] font-label uppercase tracking-widest px-3 py-1 hairline-all text-zinc-500 hover:bg-zinc-50 cursor-pointer">BRANDING</span>
                             <span className="text-[9px] font-label uppercase tracking-widest px-3 py-1 hairline-all text-zinc-500 hover:bg-zinc-50 cursor-pointer">DIREÇÃO</span>

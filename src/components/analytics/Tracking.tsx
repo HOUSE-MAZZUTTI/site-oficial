@@ -6,9 +6,9 @@
  * Este componente atualiza o consentimento quando o usuário decide e dispara
  * o pageview GA4 (que foi desativado no layout para evitar double-count).
  *
- * Conversões Google Ads: defina NEXT_PUBLIC_GADS_LEAD_LABEL e
- * NEXT_PUBLIC_GADS_PURCHASE_LABEL (e NEXT_PUBLIC_GADS_WHATSAPP_LABEL) nas env
- * vars com os labels da conta. Precisam existir NO BUILD.
+ * Conversões Google Ads (conta "House Mazzutti Agência & Produtora"): ID e
+ * rótulos são públicos e ficam no código. A de compra ainda não existe na
+ * conta; quando for criada, defina NEXT_PUBLIC_GADS_PURCHASE_LABEL no build.
  *
  * O que conta como quê:
  *   Lead     → formulário ENVIADO (disparado só em src/lib/submitLead.js)
@@ -27,10 +27,10 @@ import { syncAttribution } from '@/lib/attribution'
 
 const FB_PIXEL_ID = process.env.NEXT_PUBLIC_FB_PIXEL_ID
 const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
-const GADS_ID = 'AW-10839122958'
-const GADS_LEAD_LABEL = process.env.NEXT_PUBLIC_GADS_LEAD_LABEL ?? ''
+const GADS_ID = 'AW-16938050518'
+const GADS_LEAD_LABEL = 'Lq6TCOHSic4dENbH2Iw_' // Site - formulário enviado
 const GADS_PURCHASE_LABEL = process.env.NEXT_PUBLIC_GADS_PURCHASE_LABEL ?? ''
-const GADS_WHATSAPP_LABEL = process.env.NEXT_PUBLIC_GADS_WHATSAPP_LABEL ?? ''
+const GADS_WHATSAPP_LABEL = 'gEG0COTSic4dENbH2Iw_' // Site - clique no WhatsApp
 
 declare global {
   interface Window {
@@ -101,14 +101,14 @@ export function track(event: TrackEvent, payload: TrackPayload = {}) {
 
       // Google Ads conversions específicas (Smart Bidding)
       // Cadastro de talento não é cliente: não entra como conversão de anúncio.
-      if (event === 'Lead' && GADS_LEAD_LABEL && payload.segment !== 'talents') {
+      if (event === 'Lead' && payload.segment !== 'talents') {
         window.gtag('event', 'conversion', {
           send_to: `${GADS_ID}/${GADS_LEAD_LABEL}`,
-          value: payload.value ?? 0,
+          value: payload.value ?? 1,
           currency: payload.currency ?? 'BRL',
         })
       }
-      if (event === 'Contact' && GADS_WHATSAPP_LABEL) {
+      if (event === 'Contact') {
         window.gtag('event', 'conversion', { send_to: `${GADS_ID}/${GADS_WHATSAPP_LABEL}` })
       }
       if (event === 'Purchase' && GADS_PURCHASE_LABEL) {

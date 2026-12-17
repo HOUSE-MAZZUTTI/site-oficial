@@ -5519,10 +5519,9 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     keywords: ['diretor criativo moda São Paulo', 'angelo mazzutti diretor criativo', 'mercado criativo SP', 'direção criativa moda brasil'],
     data: 'Agosto 2026',
     cover: {
-      src: '/images/blog/diretores-criativos-moda-sp/diretor-criativo-moda-sao-paulo-house-mazzutti.webp',
-      fallback: '/images/blog/producao-executiva-sistema/direcao-criativa-producao-executiva-house-mazzutti.webp',
-      alt: 'Diretor criativo de moda em São Paulo — Ângelo Mazzutti da House Mazzutti',
-      caption: 'Direção criativa de moda — House Mazzutti SP',
+      src: '/images/blog/capas-2026-12/set-campanha-moda-equipe-house-mazzutti-capa.webp',
+      alt: 'Set de campanha de moda em estúdio em São Paulo visto de cima, com equipe da House Mazzutti, luzes e mesa de produção',
+      caption: 'Set de campanha · equipe House Mazzutti',
     },
     interior: [
       {
@@ -6545,23 +6544,20 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       "lead_type": "agencia_branding"
     },
     "cover": {
-      "src": "/images/blog/naming-de-marca/naming-de-marca-nome-que-posiciona-house-mazzutti.webp",
-      "alt": "Processo de naming de marca com estudo tipográfico de nomes — House Mazzutti",
-      "caption": "Naming e posicionamento — Agência HMZT",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp"
+      "src": "/images/blog/capas-2026-12/naming-pous-manual-de-marca-house-mazzutti-capa.webp",
+      "alt": "Manual de branding e tag da marca POUS (piece of us) em mockup sobre a mesa",
+      "caption": "POUS · naming e identidade House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/blog/naming-de-marca/tipos-de-naming-descritivo-evocativo-house-mazzutti.webp",
-        "alt": "Estudo de tipos de naming — descritivo, evocativo, arbitrário e acrônimo",
-        "caption": "Tipologias · territórios de nome",
-        "fallback": "/images/blog/branding-arquitetura-valor/identidade-visual-sistema-marca-house-mazzutti.webp"
+        "src": "/images/blog/capas-2026-12/naming-pous-tag-tablet-house-mazzutti.webp",
+        "alt": "Tag de roupa com o nome POUS piece of us exibida em tablet",
+        "caption": "O nome aplicado na etiqueta"
       },
       {
-        "src": "/images/blog/naming-de-marca/criterios-escolha-nome-marca-house-mazzutti.webp",
-        "alt": "Critérios de escolha de nome de marca: fonética, disponibilidade e escalabilidade",
-        "caption": "Critérios · fonética e escala",
-        "fallback": "/images/blog/branding-arquitetura-valor/brand-book-aplicacoes-marca-premium-house-mazzutti.webp"
+        "src": "/images/blog/capas-2026-12/naming-pous-tag-preta-house-mazzutti.webp",
+        "alt": "Tag preta com o logotipo POUS piece of us sobre tecido de malha",
+        "caption": "POUS · piece of us"
       }
     ],
     "respostaDireta": "Naming de marca é o processo estratégico de criar o nome de uma empresa, produto ou serviço. Um bom nome não precisa explicar o negócio: precisa ser pronunciável, memorável, registrável no INPI, disponível em domínio e redes, e escalável o suficiente para acompanhar a marca quando ela mudar de categoria. A escolha é sempre uma decisão de posicionamento — o nome define o território que a marca vai ocupar na cabeça do cliente.",
@@ -6867,8 +6863,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'direção de arte de moda', 'campanha de moda', 'pré-produção de ensaio de moda',
     ],
     data: 'Agosto 2026',
-    cover: null,
-    interior: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/editorial-moda-cabelo-movimento-ita-mazzutti-capa.webp',
+      alt: 'Editorial de moda em preto e branco: modelo com cabelo em movimento e blusa de tela',
+      caption: 'Editorial de moda · Foto: Ita Mazzutti',
+    },
+    interior: [
+      {
+        src: '/images/blog/capas-2026-12/editorial-moda-tule-vermelho-ita-mazzutti.webp',
+        alt: 'Modelo sentada envolta em tule esvoaçante em editorial de moda em preto e branco',
+        caption: 'Movimento e textura · Foto: Ita Mazzutti',
+      },
+      {
+        src: '/images/blog/capas-2026-12/editorial-moda-couro-tule-ita-mazzutti.webp',
+        alt: 'Modelo com calça de couro, blusa de tela e tule em editorial de moda em preto e branco',
+        caption: 'Styling em camadas · Foto: Ita Mazzutti',
+      },
+    ],
     respostaDireta: 'Editorial de moda é um ensaio fotográfico narrativo, construído a partir de um conceito, que existe para posicionar a marca — diferente do catálogo, que existe para descrever produto. Fazer um editorial exige quatro etapas: definição de conceito, pré-produção (moodboard, casting, locação, styling), condução de set e pós-produção com entrega organizada. A Produtora da House Mazzutti conduz editoriais de moda do conceito à entrega final.',
     intro: 'Quase toda marca de moda já produziu o mesmo ensaio. Fundo neutro, modelo de frente, modelo de lado, modelo olhando para o horizonte com expressão indefinida. As fotos ficam boas. E são absolutamente intercambiáveis com as de qualquer concorrente. O problema não foi o fotógrafo, nem a modelo, nem a roupa. O problema é que ninguém decidiu o que aquele ensaio precisava dizer antes de marcar a data. Editorial de moda não é uma sessão de fotos com produção maior. É um formato narrativo com regras próprias — e quando a marca entende essas regras, o mesmo orçamento produz um resultado que não podia ter sido feito por mais ninguém.',
     sections: [
@@ -7066,7 +7077,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'vídeo institucional para LinkedIn',
     ],
     data: 'Agosto 2026',
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/set-gravacao-video-institucional-estudio-house-mazzutti-capa.webp',
+      alt: 'Set de gravação em estúdio com luzes, cenário e equipe de produção audiovisual em São Paulo',
+      caption: 'Set de gravação · Produtora House Mazzutti',
+    },
     interior: null,
     respostaDireta: 'Vídeo institucional é a peça que explica quem a empresa é, no que ela acredita e como trabalha — serve à construção de percepção, dura de 1 a 3 minutos e vive no site, no LinkedIn e em apresentações comerciais. Filme publicitário é a peça que promove uma oferta, produto ou campanha — serve à conversão, dura de 15 a 60 segundos e vive em mídia paga, TV e redes sociais. A diferença central não é estética: é objetivo. A Produtora da House Mazzutti define o formato a partir da decisão de negócio, não do briefing genérico.',
     intro: 'Toda semana uma empresa nos procura pedindo "um vídeo institucional" e descrevendo, na frase seguinte, um filme publicitário. O contrário também acontece: pedem uma campanha de 30 segundos para resolver um problema que é de reputação, não de venda. Os dois formatos usam câmera, luz e roteiro, e por isso parecem intercambiáveis. Não são. Escolher errado não produz um vídeo ruim — produz um vídeo bem-feito que não faz o trabalho que precisava ser feito. E esse é o desperdício mais caro do audiovisual corporativo, porque ele passa despercebido.',
@@ -7160,7 +7175,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'como orçar vídeo institucional', 'custo de produção audiovisual', 'briefing para orçamento de vídeo',
     ],
     data: 'Agosto 2026',
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/equipe-producao-video-empresa-sao-paulo-house-mazzutti-capa.webp',
+      alt: 'Equipe de produção audiovisual reunida em locação no alto de um prédio em São Paulo',
+      caption: 'Equipe em locação · Produtora House Mazzutti',
+    },
     interior: null,
     respostaDireta: 'O custo de um vídeo institucional é determinado por cinco variáveis: escopo e complexidade do roteiro, duração e número de versões, locação e diárias de captação, tamanho da equipe e da lista de equipamentos, e profundidade da pós-produção. No mercado brasileiro, projetos corporativos simples partem da faixa de R$ 15 mil a R$ 30 mil; projetos institucionais com direção e captação em múltiplas locações trabalham entre R$ 40 mil e R$ 120 mil; filmes de marca com elenco, cenografia e mídia nacional ultrapassam essa faixa. Comparar orçamentos sem briefing alinhado é a principal causa de decisões erradas.',
     intro: 'Não existe pergunta mais frequente e mais mal formulada no audiovisual corporativo do que "quanto custa um vídeo". É o equivalente a perguntar quanto custa uma obra sem dizer se é um banheiro ou um edifício. A pergunta, no entanto, é legítima: quem decide precisa de referência para planejar. O que falta não é a resposta — é o mapa das variáveis que produzem a resposta. Este texto entrega esse mapa, com faixas reais de mercado e, mais importante, com o método para você briefar de um jeito que o orçamento que chegar seja comparável, justo e defensável internamente.',

@@ -204,6 +204,7 @@ export const leadership = {
  * Ângelo como "real + permissão". Nomes de pessoas públicas nunca entram aqui —
  * ver `blockedNames`.
  *
+
  * Contagem de aparições no editorial em 2026-12-16, sobre 92 matérias
  * (matérias / menções):
  * Jequiti 7/40 · WePink 8/26 · Dumond 6/9 · Océane 5/8 · Poéma Paris 4/5 ·
