@@ -1421,21 +1421,21 @@ export const articles = {
     "keywords": "campanha de lançamento, lançamento de marca, campanha publicitária, narrativa de marca, agência de campanha, arquitetura de campanha, House Mazzutti",
     "data": "Fevereiro 2026",
     "cover": {
-      "src": "/images/blog/campanha-lancamento/campanha-lancamento-marca-arquitetura-house-mazzutti.webp",
-      "alt": "Campanha de lançamento estratégica com arquitetura editorial — House Mazzutti agência",
-      "caption": "Arquitetura de campanha · Agência HMZT"
+      "src": "/images/blog/capas-2026-12/campanha-lancamento-svor-modelos-house-mazzutti-capa.webp",
+      "alt": "Duas modelos sentadas em tapetes de yoga na campanha de lançamento da SVØR",
+      "caption": "Campanha de lançamento SVØR · produção House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/blog/campanha-lancamento/campanha-publicitaria-direcao-criativa-house-mazzutti.webp",
-        "alt": "Campanha publicitária integrada com direção criativa autoral em São Paulo",
-        "caption": "Campanha integrada · narrativa central"
+        "src": "/images/blog/capas-2026-12/campanha-lancamento-svor-off-white-rosa-house-mazzutti.webp",
+        "alt": "Modelos de off-white e rosa na campanha de lançamento da SVØR",
+        "caption": "SVØR · lançamento 2026"
       },
       {
-        "src": "/images/blog/campanha-lancamento/lancamento-marca-narrativa-editorial-house-mazzutti.webp",
-        "alt": "Lançamento de marca com sequência editorial de peças sob direção House Mazzutti",
-        "caption": "Sequência editorial · ritmo de campanha"
-      }
+        "src": "/images/blog/capas-2026-12/campanha-lancamento-svor-vermelho-verde-house-mazzutti.webp",
+        "alt": "Modelos de vermelho e verde com bola de pilates na campanha da SVØR",
+        "caption": "SVØR · lançamento 2026"
+      },
     ],
     "respostaDireta": "Uma campanha de lançamento bem executada não é uma sequência de posts — é uma arquitetura estratégica: narrativa central, múltiplos pontos de contato e timing calculado. Sem essa estrutura, o lançamento gera barulho, não construção de presença. A House Mazzutti desenvolve campanhas de lançamento integrando conceito criativo, produção e comunicação sob uma única direção.",
     "intro": "Existe uma diferença silenciosa entre marcas que lançam e marcas que crescem. As primeiras comunicam. As segundas constroem presença. E presença, no cenário atual, não é resultado de mais conteúdo — é resultado de melhor estrutura. Uma campanha de lançamento bem construída é uma arquitetura estratégica que organiza múltiplos pontos de contato em torno de uma narrativa central, com começo, meio e fim editorial.",
@@ -1496,90 +1496,6 @@ export const articles = {
       }
     ],
     "conclusao": "Presença não se constrói por acaso. No cenário atual, crescer não depende apenas de aparecer. Depende de como se aparece — e com que consistência. A campanha de lançamento é o que transforma intenção em estrutura. E estrutura em resultado."
-  },
-  "por-que-campanhas-falham": {
-    "categoria": "Agência — Campanhas",
-    "titulo": "Por que a maioria das campanhas falha: a economia da atenção e o erro estrutural",
-    "metaTitle": "Por que a maioria das campanhas falha",
-    "metaDescription": "Mais conteúdo, menos impacto. Por que campanhas falham por falta de estrutura — e o que separa quem produz de quem performa.",
-    "keywords": "por que campanhas falham, estrutura de campanha, direção criativa, consistência de marca, governança criativa, marketing de performance, House Mazzutti",
-    "data": "Janeiro 2026",
-    "cover": {
-      "src": "/images/blog/por-que-campanhas-falham/por-que-campanhas-falham-direcao-criativa-house-mazzutti.webp",
-      "alt": "Por que campanhas publicitárias falham — análise estratégica House Mazzutti agência",
-      "caption": "Diagnóstico de campanha · Agência HMZT"
-    },
-    "interior": [
-      {
-        "src": "/images/blog/por-que-campanhas-falham/estrutura-campanha-coerencia-editorial-house-mazzutti.webp",
-        "alt": "Estrutura de campanha publicitária consistente com direção criativa unificada",
-        "caption": "Coerência editorial · direção autoral"
-      },
-      {
-        "src": "/images/blog/por-que-campanhas-falham/governanca-criativa-campanha-premium-house-mazzutti.webp",
-        "alt": "Governança criativa em campanhas premium para marcas estratégicas",
-        "caption": "Governança criativa · execução integrada"
-      }
-    ],
-    "respostaDireta": "A maioria das campanhas falha não por falta de conteúdo, mas por falta de direção. Produzir sem arquitetura estratégica gera volume sem impacto. O erro estrutural mais comum: investir em mídia antes de ter clareza de posicionamento, mensagem e narrativa. O resultado é tráfego que não converte e conteúdo que não é lembrado.",
-    "intro": "Vivemos a era do excesso. Mais vídeos. Mais fotos. Mais posts. Mais campanhas. E, paradoxalmente, menos impacto. A maior parte das marcas não sofre por falta de conteúdo — sofre por falta de direção. Produzir não é o problema. O problema é produzir sem estrutura. Mais de 70% dos conteúdos publicados por marcas hoje não geram engajamento consistente. Não porque sejam ruins. Porque foram feitos sem arquitetura.",
-    "sections": [
-      {
-        "h2": "O que campanhas que performam têm em comum",
-        "paragraphs": [
-          "Campanhas que realmente performam seguem uma lógica invisível para o público — mas evidente para quem produz: estratégia clara, narrativa central, arquitetura de conteúdo, direção estética com intenção, plano de distribuição e continuidade editorial.",
-          "Campanhas com storytelling estruturado têm até 2,3x mais retenção. Campanhas com consistência multicanal aumentam em até 90% a efetividade de marca. A força não está no volume — está na coerência."
-        ]
-      },
-      {
-        "h2": "O custo invisível de improvisar",
-        "paragraphs": [
-          "A maioria das campanhas falha por motivos parecidos: briefing curto, conceito raso, direção delegada a múltiplos fornecedores, ausência de governança criativa, produção fragmentada entre uma agência, uma produtora e um estúdio que não conversam.",
-          "Cada handoff entre fornecedores adiciona ruído. Cada decisão tomada em silos dilui a visão original. O resultado chega ao público diluído — e diluído nunca performa."
-        ]
-      },
-      {
-        "h2": "Direção autoral como solução estrutural",
-        "paragraphs": [
-          "Marcas que cresceram nos últimos anos têm um traço em comum: direção criativa unificada, autoral, presente em todas as camadas da execução. Não terceirizam o pensamento. Centralizam a visão e descentralizam apenas a operação técnica.",
-          "No mercado atual, direção autoral deixou de ser luxo. Virou pré-requisito."
-        ]
-      },
-      {
-        "h2": "Mais peças, menos impacto",
-        "paragraphs": [
-          "Projeta-se que o vídeo represente mais de 80% do tráfego on-line — e, ainda assim, mais volume raramente vira mais conversão. O que separa ruído de impacto não é a quantidade de peças: é a direção que as unifica.",
-          "Campanhas falham quando confundem quantidade com presença. Presença é consistência — e consistência, segundo a Lucidpress, vale até 23% de receita."
-        ]
-      },
-      {
-        "h2": "O que sustenta as que performam",
-        "paragraphs": [
-          "Por trás de toda campanha que funciona existe uma leitura de marca clara e uma execução coerente do início ao fim. Não é sorte criativa — é estrutura.",
-          "A diferença entre gastar e investir está aí: na direção que garante que cada peça reforce a mesma percepção, em vez de dispersá-la."
-        ]
-      }
-    ],
-    "citacao": "Campanhas não falham por falta de talento. Falham por falta de estrutura.",
-        "faq": [
-      {
-        "q": "Por que a maioria das campanhas não gera resultado?",
-        "a": "Por erro estrutural: produzem mais conteúdo sem ter uma ideia central forte. No ambiente atual de excesso de informação, mais volume não compensa ausência de conceito. Campanhas que performam têm direção unificada — cada peça reforça o mesmo posicionamento, não concorre com ele."
-      },
-      {
-        "q": "Qual o erro mais comum em campanhas de moda e beleza?",
-        "a": "Tratar conteúdo como produção em série, sem uma narrativa de marca que conecte as peças. O resultado é presença sem identidade — a marca aparece, mas não é reconhecida. Reconhecimento exige consistência de conceito, não apenas volume de publicações."
-      },
-      {
-        "q": "Como saber se minha campanha tem problema de conceito ou de distribuição?",
-        "a": "Se o alcance é alto mas a conversão é baixa, o problema tende a ser conceito ou oferta. Se o alcance é baixo, o problema pode ser distribuição. Se ambos são baixos, o problema é estrutural — marca sem posicionamento claro não performa em nenhum canal."
-      },
-      {
-        "q": "A House Mazzutti corrige campanhas que já estão no ar?",
-        "a": "Sim. A partir de uma auditoria de comunicação, identificamos os pontos de ruptura entre conceito, execução e distribuição. Em seguida, desenvolvemos a estrutura correta — que pode envolver reposicionamento de conceito, nova produção de conteúdo ou ambos."
-      }
-    ],
-    "conclusao": "No cenário atual, não vence quem produz mais. Vence quem organiza melhor. Uma campanha não é sobre o que é criado — é sobre como tudo se conecta. E é essa conexão que transforma conteúdo em impacto, e impacto em crescimento real."
   },
   "editorial-moda-narrativa-visual": {
     "categoria": "Produtora — Editorial",
@@ -1852,9 +1768,9 @@ export const articles = {
     "keywords": "produção executiva, governança criativa, gestão de campanha, fashion film, filme publicitário, brand content, produtora audiovisual São Paulo, House Mazzutti",
     "data": "Fevereiro 2026",
     "cover": {
-      "src": "/images/blog/producao-executiva-sistema/producao-executiva-sistema-governanca-house-mazzutti.webp",
-      "alt": "Produção executiva como sistema invisível — governança criativa House Mazzutti",
-      "caption": "Sistema de governança · Produtora HMZT"
+      "src": "/images/blog/capas-2026-12/producao-executiva-cadeira-diretor-set-house-mazzutti-capa.webp",
+      "alt": "Cadeira de diretor vazia diante de um painel de luz em estúdio escuro",
+      "caption": "Produção executiva · antes do set"
     },
     "interior": [
       {
@@ -3489,14 +3405,21 @@ export const articles = {
     "keywords": "Inside Out House Mazzutti, workshop Inside Out, Inside Out Ita Mazzutti, Ângelo Mazzutti workshop, imersão direção de imagem, fotografia de moda São Paulo, House Mazzutti Academy",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/inside-out/inside-out-workshop-house-mazzutti-o-que-e.webp",
-      "alt": "Imersão Inside Out de direção de imagem da House Mazzutti em São Paulo",
-      "caption": "Inside Out — imersão House Mazzutti Academy",
-      "fallback": "/images/about/banner--04-imagem-3nsaio-house-mazzutti.webp"
+      "src": "/images/blog/capas-2026-12/inside-out-workshop-set-fotografo-bolha-house-mazzutti-capa.webp",
+      "alt": "Workshop Inside Out: fotógrafo clica modelo deitada em poltrona inflável transparente no set",
+      "caption": "Inside Out · set do workshop"
     },
     "interior": [
-      {"src": "/images/blog/inside-out/inside-out-angelo-ita-mazzutti-direcao-imagem.webp", "fallback": "/images/blog/workshop-inside-out-ita-mazzutti/01.webp", "alt": "Ângelo e Ita Mazzutti conduzindo imersão de direção de imagem Inside Out", "caption": "Direção conduzida por Ângelo e Ita Mazzutti"},
-      {"src": "/images/blog/inside-out/inside-out-formato-imersao-fotografia-moda-house-mazzutti.webp", "fallback": "/images/blog/workshop-inside-out-ita-mazzutti/02.webp", "alt": "Participantes da imersão Inside Out em set real de fotografia de moda", "caption": "Set real · formato de imersão"}
+      {
+        "src": "/images/blog/capas-2026-12/inside-out-workshop-editorial-plastico-maos-house-mazzutti.webp",
+        "alt": "Editorial do workshop Inside Out: modelo diante de plástico com mãos pressionando por trás",
+        "caption": "Inside Out · editorial"
+      },
+      {
+        "src": "/images/blog/capas-2026-12/inside-out-workshop-styling-acessorios-house-mazzutti.webp",
+        "alt": "Mesa de styling com chapéu, pulseiras, óculos e acessórios no workshop Inside Out",
+        "caption": "Inside Out · styling"
+      },
     ],
     "respostaDireta": "Inside Out é o workshop de imersão da House Mazzutti Academy em direção de imagem e fotografia de moda, conduzido por Ângelo Mazzutti e Ita Mazzutti em São Paulo. O formato leva o participante para dentro do processo real da House — imersão, leitura, conceito, execução e fine art — para formar olhar e capacidade de decisão em set, não apenas técnica de câmera.",
     "intro": "A maior parte da formação em fotografia mostra o resultado e esconde o processo. Você vê a imagem pronta, mas nunca a decisão que a fez existir. A Inside Out inverte isso. O nome é literal: virar a House do avesso e mostrar como a imagem é decidida por dentro. É a diferença entre admirar o resultado e entender a mão que o construiu.",
@@ -3554,10 +3477,9 @@ export const articles = {
     "keywords": "agência de branding ou freelancer, quando contratar agência de branding, diferença agência e freelancer, posicionamento de marca, branding estratégico São Paulo, House Mazzutti",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/agencia-ou-freelancer/agencia-de-branding-ou-freelancer-quando-contratar-house-mazzutti.webp",
-      "alt": "Reunião de estratégia de branding na agência House Mazzutti em São Paulo",
-      "caption": "Estratégia de marca — Agência House Mazzutti",
-      "fallback": "/images/agencia/house-mazzutti/capa.webp"
+      "src": "/images/blog/capas-2026-12/agencia-ou-freelancer-moodboard-mesa-house-mazzutti-capa.webp",
+      "alt": "Mãos recortando imagens e montando painel de referências sobre a mesa durante processo de branding",
+      "caption": "Processo de branding · referências na mesa"
     },
     "interior": [
       {"src": "/images/blog/agencia-ou-freelancer/quando-contratar-agencia-branding-house-mazzutti.webp", "fallback": "/images/blog/investir-em-branding/quanto-investir-branding-guia-estrategico-house-mazzutti.webp", "alt": "Time de branding construindo posicionamento de marca em São Paulo", "caption": "Posicionamento · trabalho de agência"},
