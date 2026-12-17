@@ -36,7 +36,12 @@ const nextConfig = {
     ],
     formats: ['image/avif', 'image/webp'],
     qualities: [75, 80, 82, 85, 90],
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
+    // 3840 removido: era o degrau mais caro de gerar (maior saida, mais CPU) e
+    // so serve telas 4K, minoria neste publico. Em producao o servidor devolveu
+    // HTTP 502 ao otimizar em lote com concorrencia 3 — nao ha folga para
+    // sustentar esse degrau. Em 4K o browser usa 2048 reescalado, diferenca
+    // imperceptivel em fotografia.
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048],
     // A ponta pequena (16..96) importa aqui: há miniaturas de 70px no blog e
     // avatares de 36px. Sem esses degraus o menor candidato do srcset era 64,
     // e em tela 2x o browser subia direto para 256.
