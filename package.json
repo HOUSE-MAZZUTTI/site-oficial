@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start -p ${PORT:-3000}",
-    "lint": "next lint",
+    "lint": "eslint .",
     "check:blog": "node scripts/check-blog.mjs",
     "typecheck": "tsc --noEmit",
     "test:unit": "vitest run",
