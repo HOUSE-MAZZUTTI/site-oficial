@@ -2552,28 +2552,28 @@ export const articles = {
 
   "casting-set-design-campanha-moda": {
     "categoria": "Produtora — Moda",
-    "titulo": "Casting e set design numa campanha de moda: o que uma produtora faz antes do set",
-    "metaTitle": "Casting e Set Design em Campanha de Moda",
-    "metaDescription": "O que uma produtora de moda faz antes do set: casting estratégico, set design e produção executiva que protege o conceito da criação à entrega. House Mazzutti, São Paulo.",
+    "titulo": "Set design numa campanha de moda: como o cenário é construído antes do set",
+    "metaTitle": "Set Design em Campanha de Moda: o cenário antes do set | House Mazzutti",
+    "metaDescription": "Como uma produtora de moda constrói o cenário de uma campanha antes do set: set design, cenografia e produção executiva que protegem o conceito. House Mazzutti, São Paulo.",
     "keywords": "casting campanha de moda, set design moda São Paulo, produtora de moda SP, produção executiva campanha, casting modelo São Paulo, House Mazzutti produtora moda, produção de fashion film",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/casting-set-design/casting-set-design-producao-moda-house-mazzutti.webp",
-      "alt": "Casting e set design de campanha de moda — Produtora House Mazzutti São Paulo",
-      "caption": "Pré-produção de campanha · Produtora HMZT",
-      "fallback": "/images/produtora/acessorios/elyah/capa.webp"
+      "src": "/images/blog/capas-2026-12/set-design-cenario-campanha-estudio-house-mazzutti-capa.webp",
+      "alt": "Estúdio visto de cima com dois cenários montados para campanha: palco com luz roxa e sala com sofá chesterfield e painel de madeira",
+      "caption": "Dois cenários, uma diária · set design House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/produtora/beleza/oceane/capa.webp",
-        "alt": "Campanha de moda com casting e set design — Océane produzida pela House Mazzutti",
-        "caption": "Océane · campanha com direção integrada"
+        "src": "/images/blog/capas-2026-12/set-design-monitor-cena-sofa-house-mazzutti.webp",
+        "alt": "Monitor no set mostrando a cena gravada no cenário com sofá chesterfield",
+        "caption": "O cenário no monitor"
       },
       {
-        "src": "/images/produtora/moda/unique-chic/capa.webp",
-        "alt": "Produção de moda com set design e casting profissional — Unique Chic House Mazzutti",
-        "caption": "Unique Chic · set design autoral"
-      }
+        "src": "/images/blog/capas-2026-12/set-design-cenario-sofa-vista-geral-house-mazzutti.webp",
+        "alt": "Vista geral do estúdio com a equipe e o cenário com sofá, tapete e mesa lateral pronto para gravação",
+        "caption": "Cenário montado · antes e durante a gravação",
+        "fit": "contain"
+      },
     ],
     "respostaDireta": "Casting e set design são dois dos pilares invisíveis de uma campanha de moda bem-sucedida. O casting define quem comunica o produto; o set design define onde e como esse produto existe no imaginário da marca. Na Produtora House Mazzutti, esses dois elementos são tratados como decisões estratégicas — não logísticas — e são desenvolvidos sob a mesma direção criativa do conceito ao set.",
     "intro": "Existe uma distância enorme entre uma campanha pensada e uma campanha realizada. Essa distância tem nome: produção. E dentro da produção, os dois elementos que mais definem o resultado final — antes mesmo de ligar uma câmera — são o casting e o set design. Quando esses dois elementos estão errados, nenhuma câmera e nenhuma edição corrige o problema.",
@@ -2637,10 +2637,9 @@ export const articles = {
     "keywords": "GEO, generative engine optimization, o que é GEO, como aparecer no ChatGPT, visibilidade em inteligência artificial, SEO para IAs, marca no ChatGPT, House Mazzutti agência branding",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/geo-visibilidade-ias/geo-generative-engine-optimization-marca-house-mazzutti.webp",
-      "alt": "GEO — Generative Engine Optimization: estratégia de visibilidade de marca em inteligências artificiais",
-      "caption": "Visibilidade de marca na era das IAs — Agência HMZT",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp"
+      "src": "/images/blog/capas-2026-12/geo-visibilidade-mesa-laptops-equipe-house-mazzutti-capa.webp",
+      "alt": "Vista de cima de uma mesa com laptops, celulares e cadernos durante reunião de equipe",
+      "caption": "GEO · visibilidade da marca nas IAs"
     },
     "interior": [
       {
@@ -2725,10 +2724,9 @@ export const articles = {
     "keywords": "AEO, answer engine optimization, o que é AEO, aparecer no Perplexity, Google AI Overview, como ser citado por IAs, SEO conversacional, visibilidade em IA, House Mazzutti agência",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/aeo-resposta-das-ias/aeo-answer-engine-optimization-marca-house-mazzutti.webp",
-      "alt": "AEO — Answer Engine Optimization: como fazer sua marca ser citada pelas inteligências artificiais",
-      "caption": "Ser a resposta · estratégia AEO — Agência HMZT",
-      "fallback": "/images/blog/assessoria-comunicacao-marcas-premium-sao-paulo/cover.webp"
+      "src": "/images/blog/capas-2026-12/aeo-resposta-ias-set-tablet-house-mazzutti-capa.webp",
+      "alt": "Profissional consulta um tablet em set de gravação com equipe e luzes ao fundo",
+      "caption": "AEO · ser a resposta das IAs"
     },
     "interior": [
       {
@@ -2813,10 +2811,9 @@ export const articles = {
     "keywords": "GEO AEO branding, posicionamento de marca IA, estratégia de marca ChatGPT, visibilidade Gemini Perplexity, branding era das IAs, marca no Google AI Overview, House Mazzutti agência branding SP",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/geo-aeo-branding-ias/geo-aeo-posicionamento-marca-ias-house-mazzutti.webp",
-      "alt": "GEO e AEO no branding: estratégia de posicionamento de marca para inteligências artificiais — House Mazzutti",
-      "caption": "Branding na era das IAs · Agência HMZT",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp"
+      "src": "/images/blog/capas-2026-12/geo-aeo-posicionamento-reuniao-laptops-house-mazzutti-capa.webp",
+      "alt": "Duas pessoas conversam em reunião com laptops e celulares sobre a mesa em escritório claro",
+      "caption": "GEO e AEO · posicionamento na era das IAs"
     },
     "interior": [
       {
