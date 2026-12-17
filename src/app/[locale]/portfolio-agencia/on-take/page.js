@@ -102,7 +102,7 @@ export default function OnTakePage() {
                 }
             `}} />
 
-            <Header />
+            <Header variant="light" />
             <style>{`
               header { background: #fff !important; border-bottom: 0.5px solid #e0e0e0 !important; }
               header a, header div, header span { color: #000 !important; }

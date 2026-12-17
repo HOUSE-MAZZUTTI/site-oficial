@@ -34,7 +34,7 @@ export default async function PortfolioProdutoraPage() {
                     transform: scale(1.02);
                 }
             `}} />
-            <Header />
+            <Header variant="light" />
             <style>{`
               header { background: #fff !important; }
               header a, header div, header span { color: #000 !important; }

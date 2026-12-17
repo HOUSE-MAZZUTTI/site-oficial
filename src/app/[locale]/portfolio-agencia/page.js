@@ -40,7 +40,7 @@ export default async function PortfolioAgenciaPage() {
             `}} />
 
             {/* 1. HEADER (TopNavBar) */}
-            <Header />
+            <Header variant="light" />
             <style>{`
               header { background: #fff !important; }
               header a, header div, header span { color: #000 !important; }

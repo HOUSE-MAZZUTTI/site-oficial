@@ -83,7 +83,7 @@ export default function BeatCo2Page() {
                 .info-col-anim.visible { opacity: 1; transform: translateY(0); }
                 .info-col { position: relative; transition: transform 0.15s ease-out; will-change: transform; padding-top: 80px; }
             `}} />
-            <Header />
+            <Header variant="light" />
             <style>{`header { background: #fff !important; border-bottom: 0.5px solid #e0e0e0 !important; } header a, header div, header span { color: #000 !important; }`}</style>
             <main className="pt-16 pb-24 px-8 max-w-[1600px] mx-auto" style={{ paddingTop: '80px' }}>
                 <div className="flex flex-col lg:flex-row gap-16">
