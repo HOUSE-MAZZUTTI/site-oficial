@@ -3425,10 +3425,9 @@ export const articles = {
     "keywords": "workshop fotografia moda São Paulo, vale a pena fazer workshop fotografia, workshop direção de imagem SP, Inside Out House Mazzutti, formação fotografia de moda, House Mazzutti Academy",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/workshop-fotografia-moda/workshop-fotografia-moda-sao-paulo-house-mazzutti.webp",
-      "alt": "Workshop de fotografia de moda em set real na House Mazzutti em São Paulo",
-      "caption": "Workshop em set real — House Mazzutti Academy",
-      "fallback": "/images/produtora/acessorios/poema-paris/capa.webp"
+      "src": "/images/blog/capas-2026-12/workshop-fotografia-moda-bastidor-set-house-mazzutti-capa.webp",
+      "alt": "Bastidor de workshop de fotografia de moda: alunos fotografam modelo em set com luzes e equipe",
+      "caption": "Workshop de fotografia de moda · bastidor"
     },
     "interior": [
       {"src": "/images/blog/workshop-fotografia-moda/workshop-vs-curso-online-fotografia-house-mazzutti.webp", "fallback": "/images/blog/workshop-inside-out-ita-mazzutti/01.webp", "alt": "Participantes de workshop de fotografia recebendo direção ao vivo em set", "caption": "Direção ao vivo · o que o online não entrega"},
