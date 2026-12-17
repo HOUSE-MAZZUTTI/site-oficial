@@ -369,9 +369,9 @@ export default function AgenciaBrandingPage() {
             <BlogSection
                 slugs={[
                     'branding-project-arquitetura-valor',
-                    'branding-project-motor-vendas',
-                    'quanto-investir-em-branding',
-                    'identidade-visual-o-que-e-quando-refazer-a-sua',
+                    'naming-de-marca',
+                    'manu-gavassi-99compras-co-criacao-direcao-criativa',
+                    'reposicionamento-de-marca-quando-e-como-mudar-identidade-visual',
                 ]}
                 allLabel="Ver todos →"
                 readLabel="Ler →"

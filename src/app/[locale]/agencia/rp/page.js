@@ -161,10 +161,10 @@ export default function AgenciaRpPage() {
             {/* BLOG */}
             <BlogSection
                 slugs={[
-                    'o-que-e-assessoria-de-imprensa',
+                    'direcao-criativa-o-que-e',
                     'geo-visibilidade-marca-nas-ias',
                     'aeo-como-ser-a-resposta-das-ias',
-                    'campanha-lancamento-arquitetura-invisivel',
+                    'por-que-campanhas-falham',
                 ]}
                 allLabel="Ver todos →"
                 readLabel="Ler →"

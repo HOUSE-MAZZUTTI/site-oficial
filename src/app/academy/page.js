@@ -355,7 +355,7 @@ export default function AcademyHomePage() {
         <BlogSection
           slugs={[
             'fotografia-de-moda-o-que-e-como-aprender',
-            'direcao-de-imagem-o-que-faz-um-diretor',
+            'workshop-inside-out-ita-mazzutti',
             'workshop-fotografia-moda-sao-paulo-vale-a-pena',
             'inside-out-workshop-house-mazzutti-o-que-e',
           ]}

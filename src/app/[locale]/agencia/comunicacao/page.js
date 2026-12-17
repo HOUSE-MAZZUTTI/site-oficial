@@ -176,9 +176,9 @@ export default function AgenciaComunicacaoPage() {
             {/* BLOG */}
             <BlogSection
                 slugs={[
-                    'gestao-redes-sociais-para-empresas',
+                    'genuinfluencers-autenticidade-estrategia-de-marca',
                     'campanha-lancamento-arquitetura-invisivel',
-                    'por-que-campanhas-falham',
+                    'subway-graduacao-sanduiche-newsjacking-com-intencao',
                     'geo-aeo-posicionamento-era-das-ias',
                 ]}
                 allLabel="Ver todos →"

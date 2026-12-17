@@ -170,7 +170,7 @@ export default function ProdutoraExecutivaPage() {
             <BlogSection
                 slugs={[
                     'producao-executiva-sistema-campanhas',
-                    'por-que-boas-ideias-nao-garantem-resultados',
+                    'branding-project-motor-vendas',
                     'por-que-campanhas-caras-falham',
                     'campanha-lancamento-arquitetura-invisivel',
                 ]}

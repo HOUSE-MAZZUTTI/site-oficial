@@ -192,9 +192,9 @@ export default function ProdutoraModaPage() {
             <BlogSection
                 slugs={[
                     'casting-set-design-campanha-moda',
-                    'fashion-film-lancamento-colecao',
+                    'fashion-film-o-que-e-quanto-custa',
                     'editorial-moda-narrativa-visual',
-                    'editorial-moda-performance-vendas',
+                    'produtora-de-moda-sp',
                 ]}
                 allLabel="Ver todos →"
                 readLabel="Ler →"

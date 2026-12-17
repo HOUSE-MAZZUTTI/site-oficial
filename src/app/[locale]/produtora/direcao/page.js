@@ -169,8 +169,8 @@ export default function ProdutoraDirecaoPage() {
                 slugs={[
                     'editorial-moda-narrativa-visual',
                     'fashion-film-o-que-e-quanto-custa',
-                    'direcao-de-imagem-o-que-faz-um-diretor',
-                    'casting-set-design-campanha-moda',
+                    'fashion-film-joias-barbara-porto',
+                    'fashion-film-emanuely-terres',
                 ]}
                 allLabel="Ver todos →"
                 readLabel="Ler →"

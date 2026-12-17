@@ -179,8 +179,8 @@ export default function StudioBookPage() {
                 slugs={[
                     'book-para-modelos-quem-e-escolhido',
                     'book-modelo-imagem-trabalha-por-voce',
-                    'quanto-custa-book-modelo-sao-paulo',
-                    'diferenca-book-ensaio-fotografico',
+                    'quanto-custa-book-fotografico-profissional',
+                    'onde-fazer-book-fotografico-sao-paulo',
                 ]}
                 allLabel="Ver todos →"
                 readLabel="Ler →"

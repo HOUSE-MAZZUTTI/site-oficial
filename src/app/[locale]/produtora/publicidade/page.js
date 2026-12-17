@@ -181,9 +181,9 @@ export default function ProdutoraPublicidadePage() {
             <BlogSection
                 slugs={[
                     'campanha-lancamento-arquitetura-invisivel',
-                    'por-que-campanhas-falham',
+                    'campanha-larissa-manoela-jequiti',
+                    'live-commerce-beleza-producao-audiovisual-performance',
                     'por-que-campanhas-caras-falham',
-                    'producao-executiva-sistema-campanhas',
                 ]}
                 allLabel="Ver todos →"
                 readLabel="Ler →"

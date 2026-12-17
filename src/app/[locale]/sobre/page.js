@@ -180,7 +180,7 @@ export default async function SobrePage() {
         slugs={[
           'branding-project-arquitetura-valor',
           'direcao-de-imagem-o-que-faz-um-diretor',
-          'geo-aeo-posicionamento-era-das-ias',
+          'casa-criativa-sao-paulo',
           'quando-contratar-uma-produtora-de-moda-guia-para-marcas',
         ]}
         allLabel={t('blog_see_all')}
