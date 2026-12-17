@@ -19,13 +19,13 @@ const toTitleCase = (slug) =>
     .join(' ');
 
 const studioBook = [
+  'bianca', 'oliver-toss', 'jessica-moreira',
   'amanda-oliveira', 'ana-laura-saar', 'chai-e-dai', 'debora-pantaglione',
   'ana-rockenbach', 'francine-massoco', 'anna-laura', 'gab-cruz', 'arielly',
   'iasmim', 'jamile-caroline', 'jessica-bittelbrun', 'julia-moraes',
   'leticia-moraes', 'maria-eduarda', 'bruna-brummer', 'iza-feser',
   'marina-machado', 'nataly-silva', 'patricia-marafon', 'poliana-barreto',
-  'sara-henriches', 'vitoria-boidt', 'francielle-reis', 'emanuelly-terres',
-  'bianca', 'oliver-toss', 'jessica-moreira'
+  'sara-henriches', 'vitoria-boidt', 'francielle-reis', 'emanuelly-terres'
 ].map((slug) => ({
   slug,
   name: toTitleCase(slug),
@@ -33,12 +33,12 @@ const studioBook = [
 }));
 
 const studioEnsaio = [
+  'flaviana', 'iry-bossi', 'emily-pauzer', 'priscila-sacavem', 'taina-klebre',
   'andressa-gomiero', 'fernanda-treml', 'nairicia-caberlon', 'thaisi-dias',
   'brenda-mattos', 'gustavo-vioto', 'paula-assuncao', 'carol-costa',
   'leif-sinclar', 'rebeca-cabral', 'cynthia-andrade', 'maria-tereza',
   'samara-samme', 'deise-smaniotto', 'marjorie-rossi', 'simonny',
-  'fernanda-costas', 'mileide-mihaile', 'talita-dalbo',
-  'flaviana', 'iry-bossi', 'emily-pauzer', 'priscila-sacavem', 'taina-klebre'
+  'fernanda-costas', 'mileide-mihaile', 'talita-dalbo'
 ].map((slug) => ({
   slug,
   name: toTitleCase(slug),
@@ -67,8 +67,9 @@ const produtoraBeleza = [
 }));
 
 const produtoraModa = [
+  'svor',
   'beatco', 'pous', 'toli', 'unique-chic',
-  'bonne-sorrie', 'idrissi', 'svor'
+  'bonne-sorrie', 'idrissi'
 ].map((slug) => ({
   slug,
   name: toTitleCase(slug),

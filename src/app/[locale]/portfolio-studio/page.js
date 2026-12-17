@@ -1,5 +1,4 @@
 
-
 import { Link } from '@/i18n/navigation';
 import SiteFooterLinks from '@/app/components/SiteFooterLinks';
 import Image from "next/image";
@@ -59,6 +58,62 @@ export default async function PortfolioStudioPage() {
                 <section className="bg-white w-full py-[16px] px-[40px]">
                     <div className="grid grid-cols-1 md:grid-cols-3 w-full gap-[20px]">
 
+                        <Link href="/portfolio-studio/bianca" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
+                            <Image src="/images/studio/bianca/capa.webp" alt="Bianca" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
+                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">BOOK</span>
+                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Bianca</span>
+                            </div>
+                        </Link>
+                        <Link href="/portfolio-studio/oliver-toss" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
+                            <Image src="/images/studio/oliver-toss/capa.webp" alt="Oliver Toss" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
+                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">BOOK</span>
+                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Oliver Toss</span>
+                            </div>
+                        </Link>
+                        <Link href="/portfolio-studio/jessica-moreira" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
+                            <Image src="/images/studio/jessica-moreira/capa.webp" alt="Jessica Moreira" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
+                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">BOOK</span>
+                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Jessica Moreira</span>
+                            </div>
+                        </Link>
+                        <Link href="/portfolio-studio/flaviana" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
+                            <Image src="/images/studio/flaviana/capa.webp" alt="Flaviana" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
+                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">ENSAIO PESSOAL</span>
+                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Flaviana</span>
+                            </div>
+                        </Link>
+                        <Link href="/portfolio-studio/iry-bossi" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
+                            <Image src="/images/studio/iry-bossi/capa.webp" alt="Iry Bossi" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
+                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">ENSAIO PESSOAL</span>
+                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Iry Bossi</span>
+                            </div>
+                        </Link>
+                        <Link href="/portfolio-studio/emily-pauzer" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
+                            <Image src="/images/studio/emily-pauzer/capa.webp" alt="Emily Pauzer" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
+                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">ENSAIO PESSOAL</span>
+                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Emily Pauzer</span>
+                            </div>
+                        </Link>
+                        <Link href="/portfolio-studio/priscila-sacavem" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
+                            <Image src="/images/studio/priscila-sacavem/capa.webp" alt="Priscila Sacavem" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
+                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">ENSAIO PESSOAL</span>
+                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Priscila Sacavem</span>
+                            </div>
+                        </Link>
+                        <Link href="/portfolio-studio/taina-klebre" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
+                            <Image src="/images/studio/taina-klebre/capa.webp" alt="Tainã e Klebre" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
+                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">ENSAIO PESSOAL</span>
+                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Tainã e Klebre</span>
+                            </div>
+                        </Link>
                         <Link href="/portfolio-studio/amanda-oliveira" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
                             <Image src="/images/studio/amanda-oliveira/capa.webp" alt="Amanda Oliveira" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
                             <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
@@ -259,30 +314,6 @@ export default async function PortfolioStudioPage() {
                             </div>
                         </Link>
 
-                        <Link href="/portfolio-studio/bianca" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
-                            <Image src="/images/studio/bianca/capa.webp" alt="Bianca" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
-                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
-                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">BOOK</span>
-                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Bianca</span>
-                            </div>
-                        </Link>
-
-                        <Link href="/portfolio-studio/oliver-toss" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
-                            <Image src="/images/studio/oliver-toss/capa.webp" alt="Oliver Toss" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
-                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
-                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">BOOK</span>
-                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Oliver Toss</span>
-                            </div>
-                        </Link>
-
-                        <Link href="/portfolio-studio/jessica-moreira" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
-                            <Image src="/images/studio/jessica-moreira/capa.webp" alt="Jessica Moreira" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
-                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
-                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">BOOK</span>
-                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Jessica Moreira</span>
-                            </div>
-                        </Link>
-
                         <Link href="/portfolio-studio/andressa-gomiero" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
                             <Image src="/images/studio/andressa-gomiero/capa.webp" alt="Andressa Gomiero" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-top" />
                             <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
@@ -431,46 +462,6 @@ export default async function PortfolioStudioPage() {
                             <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
                                 <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">ENSAIO PESSOAL</span>
                                 <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Mileide Mihaile</span>
-                            </div>
-                        </Link>
-
-                        <Link href="/portfolio-studio/flaviana" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
-                            <Image src="/images/studio/flaviana/capa.webp" alt="Flaviana" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
-                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
-                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">ENSAIO PESSOAL</span>
-                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Flaviana</span>
-                            </div>
-                        </Link>
-
-                        <Link href="/portfolio-studio/iry-bossi" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
-                            <Image src="/images/studio/iry-bossi/capa.webp" alt="Iry Bossi" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
-                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
-                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">ENSAIO PESSOAL</span>
-                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Iry Bossi</span>
-                            </div>
-                        </Link>
-
-                        <Link href="/portfolio-studio/emily-pauzer" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
-                            <Image src="/images/studio/emily-pauzer/capa.webp" alt="Emily Pauzer" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
-                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
-                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">ENSAIO PESSOAL</span>
-                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Emily Pauzer</span>
-                            </div>
-                        </Link>
-
-                        <Link href="/portfolio-studio/priscila-sacavem" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
-                            <Image src="/images/studio/priscila-sacavem/capa.webp" alt="Priscila Sacavem" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
-                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
-                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">ENSAIO PESSOAL</span>
-                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Priscila Sacavem</span>
-                            </div>
-                        </Link>
-
-                        <Link href="/portfolio-studio/taina-klebre" className="gallery-item relative overflow-hidden bg-[#f3f3f4] w-full block" style={{aspectRatio: '2/3'}}>
-                            <Image src="/images/studio/taina-klebre/capa.webp" alt="Tainã e Klebre" fill sizes="(max-width: 768px) 100vw, 33vw" quality={80} loading="lazy" className="w-full h-full object-cover object-center" />
-                            <div className="overlay absolute inset-0 flex flex-col items-center justify-center text-center p-4">
-                                <span className="font-raleway text-[12px] uppercase tracking-[0.2em] text-black mb-2">ENSAIO PESSOAL</span>
-                                <span className="font-raleway text-[14px] italic text-[#5f5e5e]">Tainã e Klebre</span>
                             </div>
                         </Link>
 
