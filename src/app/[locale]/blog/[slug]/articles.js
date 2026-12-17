@@ -2473,10 +2473,9 @@ export const articles = {
     "keywords": "vídeo institucional São Paulo, quanto custa vídeo institucional, produtora vídeo institucional SP, como fazer vídeo institucional empresa, vídeo corporativo São Paulo, House Mazzutti produtora",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/video-institucional/video-institucional-producao-sao-paulo-house-mazzutti.webp",
-      "alt": "Produção de vídeo institucional em São Paulo — Produtora House Mazzutti",
-      "caption": "Produção institucional — Produtora HMZT, São Paulo",
-      "fallback": "/images/produtora/institucional/tf/capa.webp"
+      "src": "/images/blog/capas-2026-12/video-institucional-retrato-atelie-house-mazzutti-capa.webp",
+      "alt": "Retrato em preto e branco de mulher de terno claro sentada em ateliê com manequim de costura ao fundo",
+      "caption": "Vídeo institucional · imagem de marca"
     },
     "interior": [
       {
