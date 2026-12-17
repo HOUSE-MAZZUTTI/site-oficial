@@ -6,8 +6,11 @@ import Image from 'next/image';
 import Header from '@/app/components/Header';
 import { useTranslations } from 'next-intl';
 
+// Nomes que o slug não consegue representar (acento, conjunção, marca).
+const DISPLAY_NAMES = { 'taina-klebre': 'Tainã e Klebre', svor: 'SVØR' };
+
 const toTitleCase = (slug) =>
-  slug
+  DISPLAY_NAMES[slug] ?? slug
     .split('-')
     .map((w) => {
       if (/^\d/.test(w)) return w.toUpperCase();
@@ -21,7 +24,8 @@ const studioBook = [
   'iasmim', 'jamile-caroline', 'jessica-bittelbrun', 'julia-moraes',
   'leticia-moraes', 'maria-eduarda', 'bruna-brummer', 'iza-feser',
   'marina-machado', 'nataly-silva', 'patricia-marafon', 'poliana-barreto',
-  'sara-henriches', 'vitoria-boidt', 'francielle-reis', 'emanuelly-terres'
+  'sara-henriches', 'vitoria-boidt', 'francielle-reis', 'emanuelly-terres',
+  'bianca', 'oliver-toss', 'jessica-moreira'
 ].map((slug) => ({
   slug,
   name: toTitleCase(slug),
@@ -33,7 +37,8 @@ const studioEnsaio = [
   'brenda-mattos', 'gustavo-vioto', 'paula-assuncao', 'carol-costa',
   'leif-sinclar', 'rebeca-cabral', 'cynthia-andrade', 'maria-tereza',
   'samara-samme', 'deise-smaniotto', 'marjorie-rossi', 'simonny',
-  'fernanda-costas', 'mileide-mihaile', 'talita-dalbo'
+  'fernanda-costas', 'mileide-mihaile', 'talita-dalbo',
+  'flaviana', 'iry-bossi', 'emily-pauzer', 'priscila-sacavem', 'taina-klebre'
 ].map((slug) => ({
   slug,
   name: toTitleCase(slug),
@@ -63,7 +68,7 @@ const produtoraBeleza = [
 
 const produtoraModa = [
   'beatco', 'pous', 'toli', 'unique-chic',
-  'bonne-sorrie', 'idrissi'
+  'bonne-sorrie', 'idrissi', 'svor'
 ].map((slug) => ({
   slug,
   name: toTitleCase(slug),
