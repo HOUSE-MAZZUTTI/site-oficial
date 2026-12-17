@@ -35,7 +35,11 @@ const nextConfig = {
       { protocol: 'https', hostname: '**.fbcdn.net' },
     ],
     formats: ['image/avif', 'image/webp'],
-    qualities: [75, 80, 82, 85, 90],
+    // Apenas 2 valores: cada quality extra multiplica as entradas de cache do
+    // otimizador (quality x largura x formato). Com 5 valores uma imagem podia
+    // gerar 160 variantes; com 2 gera 64. Importa porque otimizar a frio custa
+    // ~2,1 s por variante e o cache e zerado a cada deploy.
+    qualities: [80, 85],
     // 3840 removido: era o degrau mais caro de gerar (maior saida, mais CPU) e
     // so serve telas 4K, minoria neste publico. Em producao o servidor devolveu
     // HTTP 502 ao otimizar em lote com concorrencia 3 — nao ha folga para

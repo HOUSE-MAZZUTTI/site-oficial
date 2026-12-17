@@ -238,7 +238,7 @@ export default function AgenciaPage() {
                                     src={item.src}
                                     fill
                                     sizes="(max-width: 768px) 50vw, 33vw"
-                                    quality={90}
+                                    quality={85}
                                     loading={i < 3 ? 'eager' : 'lazy'}
                                     className="object-cover object-center"
                                     onError={e => { e.currentTarget.src = item.fallback }}
@@ -316,7 +316,7 @@ export default function AgenciaPage() {
                                             alt={card.title}
                                             fill
                                             sizes="(max-width: 768px) 100vw, 33vw"
-                                            quality={75}
+                                            quality={80}
                                             priority={idx === 0}
                                             loading="eager"
                                             className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
