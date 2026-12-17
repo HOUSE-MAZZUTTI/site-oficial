@@ -130,7 +130,6 @@ export const clusters = {
       // planejados
       'campanha-reserva-spfw-branding-moda',
       'ai-producao-audiovisual-o-que-mudou',
-      'semana-moda-milao-2026-tendencias-brasil',
       'sabrina-sato-marca-pessoal-posicionamento',
       'fashion-film-vs-reels-quando-usar',
       'marcas-brasileiras-ponto-de-vista-proprio',
@@ -139,7 +138,6 @@ export const clusters = {
       'dupes-masstige-o-que-editorial-moda-espera',
       'direcao-criativa-nao-e-estetica-e-resultado',
       // setembro 2026
-      'semana-moda-milao-2026-tendencias-brasil',
       'ai-producao-audiovisual-o-que-mudou',
       'fashion-film-vs-reels-quando-usar',
       'marcas-brasileiras-ponto-de-vista-proprio',
@@ -214,19 +212,17 @@ export const postTitles = {
   // Cluster Mercado Criativo — análises, tendências e voz autoral
   'campanha-reserva-spfw-branding-moda': 'O que a campanha da Reserva no SPFW ensina sobre branding de moda',
   'ai-producao-audiovisual-o-que-mudou': 'AI na produção audiovisual: o que mudou para quem contrata produtoras',
-  'semana-moda-milao-2026-tendencias-brasil': 'Semana de Moda de Milão 2026: os movimentos visuais que chegam ao Brasil',
   'sabrina-sato-marca-pessoal-posicionamento': 'Como Sabrina Sato constrói marca pessoal: análise de posicionamento',
   'fashion-film-vs-reels-quando-usar': 'Fashion Film vs. Reels: quando cada formato ganha para a sua marca',
-  'marcas-brasileiras-ponto-de-vista-proprio': 'Por que as marcas brasileiras ainda têm medo de ter ponto de vista',
+  'marcas-brasileiras-ponto-de-vista-proprio': 'Posicionamento das marcas brasileiras: o valor do ponto de vista',
   'como-house-mazzutti-estrutura-campanha-moda': 'Do brief ao master: como a House estrutura uma campanha de moda',
   'sao-paulo-epicentro-criativo-brasil': 'O que São Paulo tem que nenhum outro mercado criativo do Brasil tem',
   'dupes-masstige-o-que-editorial-moda-espera': 'Dupes e marcas masstige: o que a nova consumidora de moda espera',
   'direcao-criativa-nao-e-estetica-e-resultado': 'Direção criativa não é estética — é resultado',
   // setembro 2026
-  'semana-moda-milao-2026-tendencias-brasil': 'Milão SS27: o que o Brasil vai copiar tarde demais',
   'ai-producao-audiovisual-o-que-mudou': 'IA na produção audiovisual: o que realmente mudou',
   'fashion-film-vs-reels-quando-usar': 'Fashion film ou Reels: quando usar cada um',
-  'marcas-brasileiras-ponto-de-vista-proprio': 'Marcas brasileiras precisam de ponto de vista',
+  'marcas-brasileiras-ponto-de-vista-proprio': 'Posicionamento das marcas brasileiras: o valor do ponto de vista',
   // 2027 — calendário setorial
   'eventos-moda-2027-calendario-branding-marcas': 'Moda 2027: o calendário completo para marcas',
   'eventos-publicidade-marketing-2027-guia-completo': 'Publicidade e marketing em 2027: guia de eventos',
