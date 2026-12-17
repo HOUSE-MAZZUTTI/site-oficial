@@ -69,7 +69,7 @@ describe('agruparPorCluster', () => {
   })
 
   it('devolve os grupos na ordem de CLUSTER_LABEL', () => {
-    const ordem = agruparPorCluster(entradas).map(([c]) => c)
+    const ordem: string[] = agruparPorCluster(entradas).map(([c]) => c)
     const esperada = Object.keys(CLUSTER_LABEL).filter((c) => ordem.includes(c))
     expect(ordem).toEqual(esperada)
   })
