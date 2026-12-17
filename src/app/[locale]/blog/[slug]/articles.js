@@ -2387,10 +2387,9 @@ export const articles = {
     "keywords": "fashion film, o que é fashion film, quanto custa fashion film, produtora de moda São Paulo, vídeo de moda, fashion film Brasil, House Mazzutti produtora, film de moda conceitual",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/fashion-film/fashion-film-producao-moda-house-mazzutti.webp",
-      "alt": "Fashion film produzido pela House Mazzutti — produtora de moda em São Paulo",
-      "caption": "Produção de moda — Produtora HMZT, São Paulo",
-      "fallback": "/images/blog/fashion-film-sao-paulo-guia-de-producao/cover.webp"
+      "src": "/images/blog/capas-2026-12/fashion-film-monitor-set-house-mazzutti-capa.webp",
+      "alt": "Monitor no set de fashion film mostrando casal em close, com equipamento de luz ao lado",
+      "caption": "Fashion film · monitor no set"
     },
     "interior": [
       {
@@ -6217,7 +6216,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'branding estratégico', 'estrategista de marcas', 'direção criativa',
       'narrativa de marca', 'construção de autoridade', 'Ângelo Mazzutti',
     ],
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/posicionamento-marcas-brasileiras-lupa-agulha-house-mazzutti-capa.webp',
+      alt: 'Olho ampliado por uma lupa observando uma agulha sobre tecido metálico',
+      caption: 'Ponto de vista é detalhe · House Mazzutti',
+    },
     interior: [],
     citacao: 'Marca sem opinião não é neutra. É invisível com boa apresentação.',
     respostaDireta: 'Ponto de vista de marca é a resposta que ela dá a uma pergunta não dita: como as coisas deveriam ser no seu território? Não é slogan nem missão — é uma posição sobre o mundo, sustentada por decisões visíveis de produto, comunicação e parceria. Marcas brasileiras que não têm ponto de vista dependem de padrão externo para existir; quando esse padrão muda, elas somem. Ter opinião não é ser polêmico: é ser coerente o suficiente para que metade das decisões de marca se resolvam sozinhas, sem reunião.',
@@ -7250,8 +7253,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'book fotográfico São Paulo', 'book de modelo', 'direção de fotografia para book',
     ],
     data: 'Agosto 2026',
-    cover: null,
-    interior: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/book-preparacao-maquiagem-monitor-house-mazzutti-capa.webp',
+      alt: 'Bastidor de book fotográfico: maquiagem antes do clique e modelo vista no monitor da câmera',
+      caption: 'Preparação de book · Studio House Mazzutti',
+    },
+    interior: [
+      {
+        src: '/images/blog/capas-2026-12/book-preparacao-direcao-pose-house-mazzutti.webp',
+        alt: 'Direção de pose durante book fotográfico em estúdio',
+        caption: 'Direção de pose no set',
+      },
+      {
+        src: '/images/blog/capas-2026-12/book-preparacao-cabelo-camarim-house-mazzutti.webp',
+        alt: 'Modelo no camarim durante a preparação de cabelo para o book',
+        caption: 'Camarim · cabelo antes do set',
+      },
+    ],
     respostaDireta: 'Preparar-se para um book fotográfico profissional envolve seis frentes: definir o objetivo do book e o mercado que ele precisa atender, montar de três a cinco looks com variação de silhueta e paleta, cuidar de pele e cabelo na semana anterior (sem procedimentos novos), dormir bem e chegar hidratado, levar um kit de apoio com peças extras e documentos, e entender que a direção durante a sessão conduz pose, olhar e ritmo. A seleção e o retoque vêm depois, com curadoria feita a quatro mãos.',
     intro: 'Quase todo book que não funciona falha antes da primeira foto. Não por falta de câmera, luz ou talento diante da lente, mas por falta de decisão: ninguém definiu para que aquele material existe. Um book é uma peça de comunicação — tem destinatário, contexto de leitura e objetivo. Quando isso está claro, a sessão vira execução tranquila. Quando não está, o dia inteiro é gasto tentando descobrir no set o que deveria ter sido resolvido numa conversa de vinte minutos. Este guia percorre tudo que precisa acontecer antes, durante e depois da sua sessão.',
     sections: [
@@ -7346,8 +7364,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'ensaio fotográfico São Paulo', 'direção criativa em ensaio', 'como se preparar para um ensaio',
     ],
     data: 'Agosto 2026',
-    cover: null,
-    interior: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/ensaio-feminino-bastidor-sessao-house-mazzutti-capa.webp',
+      alt: 'Bastidores de ensaio fotográfico feminino: modelo de rosa com faixa de aniversário e modelo de óculos escuros diante da câmera',
+      caption: 'Ensaio feminino · Studio House Mazzutti',
+    },
+    interior: [
+      {
+        src: '/images/blog/capas-2026-12/ensaio-feminino-equipe-set-house-mazzutti.webp',
+        alt: 'Equipe ajusta cabelo e figurino da modelo durante ensaio fotográfico feminino',
+        caption: 'Equipe em set · ajustes antes do clique',
+      },
+      {
+        src: '/images/blog/capas-2026-12/ensaio-feminino-bastidor-estudio-house-mazzutti.webp',
+        alt: 'Bastidor de ensaio fotográfico feminino em estúdio com fundo branco',
+        caption: 'Bastidor no estúdio',
+      },
+    ],
     respostaDireta: 'Um ensaio fotográfico feminino é uma sessão de propósito expressivo — existe para registrar um momento, uma fase ou uma forma de se ver — enquanto o book tem função profissional e de mercado. Os formatos mais procurados são o artístico, o sensual, o de gestante e o de debutante. A sessão dura em média de duas a quatro horas, começa por uma conversa de intenção, é conduzida por direção ativa em blocos de look, e termina com curadoria e retoque que preservam identidade. A entrega costuma reunir de vinte a quarenta imagens tratadas.',
     intro: 'Existe um momento na maior parte dos ensaios em que a mulher diante da câmera para de checar se está bonita e começa a se ver. Costuma acontecer entre o segundo e o terceiro bloco de fotos, depois que o corpo entendeu o ritmo e antes que o cansaço chegue. Todo o resto do trabalho — luz, roupa, locação, direção — existe para que esse momento aconteça e seja registrado. Este texto explica o que acontece antes, durante e depois de um ensaio feminino, para que você chegue sabendo o que esperar e possa usar o tempo da sessão no que ele tem de melhor.',
     sections: [
