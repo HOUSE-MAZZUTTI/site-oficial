@@ -178,7 +178,7 @@ export default function AgenciaComunicacaoPage() {
                 slugs={[
                     'gestao-redes-sociais-para-empresas',
                     'campanha-lancamento-arquitetura-invisivel',
-                    'por-que-campanhas-falham',
+                    'o-que-e-assessoria-de-imprensa',
                     'geo-aeo-posicionamento-era-das-ias',
                 ]}
                 allLabel="Ver todos →"
