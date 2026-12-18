@@ -176,7 +176,7 @@ export default function AgenciaComunicacaoPage() {
             {/* BLOG */}
             <BlogSection
                 slugs={[
-                    'gestao-redes-sociais-para-empresas',
+                    'genuinfluencers-autenticidade-estrategia-de-marca',
                     'campanha-lancamento-arquitetura-invisivel',
                     'o-que-e-assessoria-de-imprensa',
                     'geo-aeo-posicionamento-era-das-ias',

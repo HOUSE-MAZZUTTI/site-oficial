@@ -353,7 +353,7 @@ export default function ProdutoraPage() {
                                     alt={card.title}
                                     fill
                                     sizes="(max-width: 768px) 100vw, 33vw"
-                                    quality={75}
+                                    quality={80}
                                     priority={idx === 0}
                                     loading="eager"
                                     className={`object-cover ${card.pos} transition-transform duration-700 group-hover:scale-105`}

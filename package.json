@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start -p ${PORT:-3000}",
-    "lint": "next lint",
+    "lint": "eslint .",
     "check:blog": "node scripts/check-blog.mjs",
     "typecheck": "tsc --noEmit",
     "test:unit": "vitest run",
@@ -15,6 +15,7 @@
     "test:unit:coverage": "vitest run --coverage",
     "test:e2e": "playwright test",
     "optimize-images": "node scripts/optimize-images.cjs",
+    "warm:images": "node scripts/warm-image-cache.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
@@ -54,7 +55,6 @@
     "protobufjs": "^8.8.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-email": "^6.3.3",
     "react-hook-form": "^7.76.1",
     "resend": "^6.12.3",
     "socket.io": "^4.8.3",
@@ -75,6 +75,7 @@
     "undici@^7": "7.30.5"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
     "@playwright/test": "^1.60.0",
     "@sentry/nextjs": "^10.78.0",
     "@tailwindcss/postcss": "^4.3.0",

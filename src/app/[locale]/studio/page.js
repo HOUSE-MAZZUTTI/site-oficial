@@ -228,7 +228,7 @@ export default function StudioPage() {
                                     alt=""
                                     fill
                                     sizes="100vw"
-                                    quality={90}
+                                    quality={85}
                                     priority
                                     className="object-cover"
                                     style={{ objectPosition: 'center 30%' }}
@@ -538,7 +538,7 @@ export default function StudioPage() {
                                     alt={card.title}
                                     fill
                                     sizes="(max-width: 768px) 100vw, 33vw"
-                                    quality={75}
+                                    quality={80}
                                     priority={idx === 0}
                                     loading={idx === 0 ? 'eager' : 'eager'}
                                     className={`object-cover ${card.pos} transition-transform duration-700 group-hover:scale-105`}

@@ -172,8 +172,8 @@ export default function StudioEnsaioPage() {
                 slugs={[
                     'ensaio-pessoal-imagem-autoridade',
                     'ensaio-pessoal-imagem-lidera-percepcao',
-                    'como-se-preparar-ensaio-fotografico',
-                    'diferenca-book-ensaio-fotografico',
+                    'onde-fazer-book-fotografico-sao-paulo',
+                    'book-para-modelos-quem-e-escolhido',
                 ]}
                 allLabel="Ver todos →"
                 readLabel="Ler →"

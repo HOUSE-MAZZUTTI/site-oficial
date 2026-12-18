@@ -411,7 +411,7 @@ export default function Home() {
                 {/* ── SOBRE / DIFERENCIAL ────────────────────────────────── */}
                 <section className="min-h-[80vh] flex flex-col md:flex-row-reverse md:items-stretch relative">
                     <div className="w-full md:w-1/2 bg-[#ececec] relative overflow-hidden min-h-[500px] md:self-stretch">
-                        <Image src="/images/about/diferencial-mao.webp" alt="Direção de arte autoral — House Mazzutti" fill sizes="(max-width: 768px) 100vw, 50vw" quality={82} loading="lazy" className="object-cover" />
+                        <Image src="/images/about/diferencial-mao.webp" alt="Direção de arte autoral — House Mazzutti" fill sizes="(max-width: 768px) 100vw, 50vw" quality={80} loading="lazy" className="object-cover" />
                     </div>
                     <div className="hidden md:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-4/5 w-px bg-[#cccccc] z-10"></div>
                     <div className="w-full md:w-1/2 bg-[#f5f5f5] flex flex-col justify-center px-8 md:px-24 pb-24 pt-[calc(8rem-30px)]">
@@ -433,7 +433,7 @@ export default function Home() {
                 {/* ── SOBRE / ANGELO MAZZUTTI ─────────────────────────────── */}
                 <section className="min-h-[80vh] flex flex-col md:flex-row md:items-stretch relative">
                     <div className="w-full md:w-1/2 bg-[#ececec] relative overflow-hidden min-h-[500px] md:min-h-[80vh] md:self-stretch">
-                        <Image alt="House Mazzutti — Agência, Produtora e Direção Criativa" src="/images/about/angelo-mazzutti.webp" fill sizes="(max-width: 768px) 100vw, 50vw" quality={82} loading="lazy" className="object-cover object-top" />
+                        <Image alt="House Mazzutti — Agência, Produtora e Direção Criativa" src="/images/about/angelo-mazzutti.webp" fill sizes="(max-width: 768px) 100vw, 50vw" quality={80} loading="lazy" className="object-cover object-top" />
                     </div>
                     <div className="hidden md:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-4/5 w-px bg-[#cccccc] z-10"></div>
                     <div className="w-full md:w-1/2 bg-black flex flex-col justify-center px-8 md:px-24 pb-24 pt-[calc(8rem-30px)]">

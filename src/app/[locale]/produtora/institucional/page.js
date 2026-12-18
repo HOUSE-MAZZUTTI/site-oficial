@@ -176,7 +176,7 @@ export default function ProdutoraInstitucionalPage() {
             <BlogSection
                 slugs={[
                     'video-institucional-sao-paulo-como-produzir',
-                    'quanto-custa-video-institucional-2025',
+                    'por-que-campanhas-caras-falham',
                     'producao-executiva-sistema-campanhas',
                     'por-que-boas-ideias-nao-garantem-resultados',
                 ]}

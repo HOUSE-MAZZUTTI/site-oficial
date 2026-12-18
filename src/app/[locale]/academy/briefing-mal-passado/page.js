@@ -743,7 +743,7 @@ export default function BriefingMalPassadoPage() {
               <div className="blood-strip" />
               <div className="author-avatar-wrap">
                 <div className="author-avatar">
-                  <Image src="/images/angelo/angelo-portrait.webp" alt="Ângelo Mazzutti — autor, House Mazzutti" width={520} height={650} sizes="(max-width: 768px) 60vw, 280px" quality={90} className="author-avatar-img" />
+                  <Image src="/images/angelo/angelo-portrait.webp" alt="Ângelo Mazzutti — autor, House Mazzutti" width={520} height={650} sizes="(max-width: 768px) 60vw, 280px" quality={85} className="author-avatar-img" />
                 </div>
               </div>
               <div className="label">O autor</div>

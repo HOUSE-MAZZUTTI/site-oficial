@@ -153,7 +153,7 @@ export default function AngeloPage() {
                             src="/images/angelo/angelo-portrait.webp"
                             fill
                             sizes="(max-width: 768px) 100vw, 50vw"
-                            quality={82}
+                            quality={80}
                             loading="lazy"
                             className="object-cover"
                         />

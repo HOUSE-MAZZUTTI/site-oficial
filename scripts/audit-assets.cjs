@@ -334,12 +334,6 @@ for (const abs of codeFiles) {
 
 // ─────────────────────────────────────────── 1.3 cruzar refs estáticas
 
-function normalizeRef(raw) {
-  let p = raw.split('?')[0].split('#')[0].trim();
-  if (!p.startsWith('/')) return null; // relativo/import — resolvido pelo bundler
-  return p;
-}
-
 const results = { OK: [], CASE_MISMATCH: [], EXT_MISMATCH: [], FUZZY_MATCH: [], BROKEN: [], SKIPPED: [] };
 const dynamicRefs = [];
 const usedPublicPaths = new Set();

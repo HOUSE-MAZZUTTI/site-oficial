@@ -214,7 +214,7 @@ export default function TourMarcaPessoalPage() {
           width={1414}
           height={2000}
           sizes="100vw"
-          quality={82}
+          quality={80}
           loading="lazy"
           data-aos="fade-photo"
           className="w-full h-auto block"
@@ -371,7 +371,7 @@ export default function TourMarcaPessoalPage() {
                   alt="Local do ensaio — Canoinhas"
                   fill
                   sizes="(max-width: 768px) 280px, 360px"
-                  quality={75}
+                  quality={80}
                   loading="lazy"
                   className="object-cover"
                 />
@@ -446,7 +446,7 @@ export default function TourMarcaPessoalPage() {
                   aria-hidden
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
-                  quality={75}
+                  quality={80}
                   loading="lazy"
                   className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />
@@ -511,7 +511,7 @@ export default function TourMarcaPessoalPage() {
           alt=""
           fill
           sizes="100vw"
-          quality={75}
+          quality={80}
           loading="lazy"
           data-aos="fade-photo"
           className="object-cover object-top"
@@ -591,7 +591,7 @@ export default function TourMarcaPessoalPage() {
                     alt="House Mazzutti"
                     fill
                     sizes="(max-width: 768px) 280px, 360px"
-                    quality={75}
+                    quality={80}
                     loading="lazy"
                     className="object-cover"
                   />

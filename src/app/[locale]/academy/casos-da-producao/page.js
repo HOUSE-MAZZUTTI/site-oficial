@@ -648,7 +648,7 @@ export default function CasosDaProducaoPage() {
                     width={520}
                     height={650}
                     sizes="(max-width: 768px) 60vw, 280px"
-                    quality={90}
+                    quality={85}
                     className="author-avatar-img"
                   />
                 </div>

@@ -178,7 +178,7 @@ export default function AgenciaWebPage() {
                 slugs={[
                     'geo-visibilidade-marca-nas-ias',
                     'aeo-como-ser-a-resposta-das-ias',
-                    'gestao-redes-sociais-para-empresas',
+                    'genuinfluencers-autenticidade-estrategia-de-marca',
                     'agencia-de-branding-ou-freelancer-quando-contratar-cada-um',
                 ]}
                 allLabel="Ver todos →"

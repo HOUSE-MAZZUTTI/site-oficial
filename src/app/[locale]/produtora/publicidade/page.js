@@ -183,7 +183,6 @@ export default function ProdutoraPublicidadePage() {
                     'campanha-lancamento-arquitetura-invisivel',
                     'fashion-film-o-que-e-quanto-custa',
                     'por-que-campanhas-caras-falham',
-                    'producao-executiva-sistema-campanhas',
                 ]}
                 allLabel="Ver todos →"
                 readLabel="Ler →"
