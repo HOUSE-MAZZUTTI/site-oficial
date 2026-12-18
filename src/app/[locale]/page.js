@@ -356,8 +356,8 @@ export default function Home() {
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-0">
                         {[
+                            { title: "Emily Pauzer", sub: "Book", src: "/images/studio/emily-pauzer/capa.webp", hover: "/images/studio/emily-pauzer/2.webp", link: "/portfolio-studio/emily-pauzer" },
                             { title: "Amanda Oliveira", sub: "Book", src: "/images/studio/amanda-oliveira/capa.webp", hover: "/images/studio/amanda-oliveira/2.webp", link: "/portfolio-studio/amanda-oliveira" },
-                            { title: "Patricia Marafon", sub: "Book", src: "/images/studio/patricia-marafon/capa.webp", hover: "/images/studio/patricia-marafon/2.webp", link: "/portfolio-studio/patricia-marafon" },
                             { title: "Signus - Lavorato", sub: "Acessórios", src: "/images/produtora/acessorios/signus-lavorato/capa.webp", hover: "/images/produtora/acessorios/signus-lavorato/2.webp", link: "/portfolio-produtora/signus-lavorato" },
                             { title: "Elyah", sub: "Acessórios", src: "/images/produtora/acessorios/elyah/capa.webp", hover: "/images/produtora/acessorios/elyah/2.webp", link: "/portfolio-produtora/elyah" },
                             { title: "Knowhol", sub: "Direção de Imagem", src: "/images/agencia/knowhol/capa.webp", hover: "/images/agencia/knowhol/2.webp", link: "/portfolio-agencia/knowhol" },
