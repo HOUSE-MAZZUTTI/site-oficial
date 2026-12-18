@@ -59,7 +59,7 @@ const PREFIXO_PARA_CLUSTER = {
  * Precedência: um `cluster` explícito e válido vence; senão, deriva da
  * `categoria`; senão, `outros`.
  *
- * @param {{cluster?: string, categoria?: string}} artigo
+ * @param {{cluster?: string, categoria?: string}} [artigo]
  * @returns {keyof typeof CLUSTER_LABEL}
  */
 export function resolveCluster(artigo) {
@@ -82,8 +82,9 @@ export function resolveCluster(artigo) {
  * Agrupa entradas `[slug, artigo]` por cluster, na ordem de `CLUSTER_LABEL`,
  * com os artigos que têm `respostaDireta` primeiro — são os citáveis.
  *
- * @param {Array<[string, object]>} entradas
- * @returns {Array<[keyof typeof CLUSTER_LABEL, Array<[string, object]>]>}
+ * @typedef {{cluster?: string, categoria?: string, respostaDireta?: unknown}} ArtigoDoCluster
+ * @param {Array<[string, ArtigoDoCluster]>} entradas
+ * @returns {Array<[keyof typeof CLUSTER_LABEL, Array<[string, ArtigoDoCluster]>]>}
  */
 export function agruparPorCluster(entradas) {
   const grupos = {}

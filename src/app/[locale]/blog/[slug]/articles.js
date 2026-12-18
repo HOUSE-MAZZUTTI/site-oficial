@@ -462,10 +462,9 @@ export const articles = {
     "keywords": "naming de marca, naming branding, criação de nome de marca, naming São Paulo, processo de naming, registro de marca INPI, identidade verbal, posicionamento de marca, House Mazzutti",
     "data": "Setembro 2026",
     "cover": {
-      "src": "/images/blog/naming-de-marca/cover.webp",
-      "alt": "Mesa de trabalho com estudos de naming e territórios verbais de marca",
-      "caption": "Identidade verbal — Agência HMZT",
-      "fallback": "/images/agencia/house-mazzutti/capa.webp"
+      "src": "/images/blog/capas-2026-12/hmzt-logotipo-naming-house-mazzutti-capa.webp",
+      "alt": "Logotipo HMZT da House Mazzutti em branco sobre fundo preto",
+      "caption": "HMZT · naming House Mazzutti"
     },
     "interior": [
       {
@@ -1081,91 +1080,6 @@ export const articles = {
     ],
     "conclusao": "Existem agendas que passam. E existem agendas que marcam. A diferença entre elas raramente está no evento em si — mas na forma como ele é vivido, organizado e apresentado. Cobertura externa premium não fotografa o seu dia. Estrutura ele."
   },
-  "cobertura-externa-narrativa-visual": {
-    "categoria": "Studio — Cobertura",
-    "cluster": "studio",
-    "titulo": "Cobertura externa em tempo real: quando São Paulo se transforma em narrativa visual",
-    "metaTitle": "Cobertura Externa em SP como Narrativa Visual",
-    "metaDescription": "Cobertura editorial premium em São Paulo: quando a cidade vira cenário e cada agenda se transforma em narrativa visual de marca pessoal.",
-    "keywords": "narrativa visual São Paulo, cobertura editorial premium, fotografia editorial, marca pessoal, experiência de marca, conteúdo premium, House Mazzutti Studio",
-    "data": "Fevereiro 2026",
-    "cover": {
-      "src": "/images/blog/cobertura-narrativa-visual/cobertura-narrativa-visual-sao-paulo-house-mazzutti.webp",
-      "alt": "São Paulo como cenário editorial — cobertura visual com direção criativa House Mazzutti",
-      "caption": "A cidade como cenário · Studio HMZT"
-    },
-    "interior": [
-      {
-        "src": "/images/blog/cobertura-narrativa-visual/cidade-sao-paulo-cenario-editorial-house-mazzutti.webp",
-        "alt": "Captação editorial nas ruas de São Paulo para narrativa visual de marca pessoal",
-        "caption": "Cidade como linguagem · ritmo editorial"
-      },
-      {
-        "src": "/images/blog/cobertura-narrativa-visual/experiencia-marca-pessoal-conteudo-premium-house-mazzutti.webp",
-        "alt": "Cobertura premium de experiência em São Paulo com tratamento de campanha global",
-        "caption": "Experiência convertida em ativo"
-      }
-    ],
-    "respostaDireta": "São Paulo oferece o cenário. A cobertura da House Mazzutti transforma esse cenário em narrativa visual intencional. Com direção de imagem em tempo real, cada registro deixa de ser apenas memória e passa a ser conteúdo que posiciona — em redes, em mídia, na percepção de quem vê.",
-    "intro": "Algumas experiências merecem mais do que serem vividas. Merecem ser construídas. São Paulo oferece o cenário — restaurantes, hotéis, ruas, ateliês, encontros, lançamentos. Mas a forma como você ocupa esse cenário é o que define se aquela passagem será apenas um dia na agenda ou um capítulo na sua narrativa visual.",
-    "sections": [
-      {
-        "h2": "A cidade como cenário editorial",
-        "paragraphs": [
-          "Para o público certo, São Paulo deixa de ser endereço e passa a operar como cenografia. Cada bairro carrega uma linguagem visual distinta: a sobriedade de Itaim, o ritmo de Pinheiros, o silêncio dos ateliês de Vila Madalena, a verticalidade do centro. Quando há direção de imagem, esses elementos convergem em vez de competir.",
-          "Direção é o que decide qual leitura a cidade vai oferecer naquele dia — e qual leitura vai sobrar quando o material for publicado."
-        ]
-      },
-      {
-        "h2": "A estrutura invisível por trás da leveza",
-        "paragraphs": [
-          "Toda presença bem construída esconde uma estrutura invisível. Alguém pensando o tempo, o ritmo, o ângulo, a sequência de momentos. Esse cuidado não chama atenção — e exatamente por isso permite que tudo aconteça com leveza.",
-          "A cliente vive o dia. A House garante que aquele dia exista também como material. Não como cobertura no sentido jornalístico — mas como narrativa visual ao nível de uma campanha editorial."
-        ]
-      },
-      {
-        "h2": "O resultado: dias que continuam trabalhando",
-        "paragraphs": [
-          "Alguns momentos passam rapidamente. Outros permanecem. Não porque foram mais importantes — mas porque foram melhor construídos. E quando bem registrados, esses momentos continuam trabalhando: alimentam canais, sustentam posicionamento, geram conteúdo editorial pelos meses seguintes.",
-          "Essa é a função real de uma cobertura editorial premium em São Paulo: transformar agenda em ativo."
-        ]
-      },
-      {
-        "h2": "Por que registrar deixou de ser opcional",
-        "paragraphs": [
-          "Projeta-se que o vídeo responda por mais de 80% de todo o tráfego on-line, e o público de moda e lifestyle usa o audiovisual para entender e decidir. Uma experiência registrada com direção deixa de ser lembrança e vira ativo de comunicação.",
-          "Cada deslocamento por São Paulo carrega potencial narrativo. A cobertura em tempo real transforma esse potencial em peça."
-        ]
-      },
-      {
-        "h2": "Tempo real com olhar autoral",
-        "paragraphs": [
-          "Registrar ao vivo não é abrir mão da direção. É exercê-la em movimento — antecipar a cena, ler a luz, escolher o instante.",
-          "É isso que separa um registro espontâneo de uma narrativa visual construída: a intenção por trás de cada frame."
-        ]
-      }
-    ],
-    "citacao": "Quando existe intenção, cuidado e direção, até uma simples passagem pela cidade pode se transformar em algo memorável.",
-        "faq": [
-      {
-        "q": "Por que São Paulo é o melhor cenário para cobertura editorial?",
-        "a": "São Paulo concentra o maior volume de eventos de moda, negócios, gastronomia e cultura do país. A cidade tem arquitetura, luz e movimento que nenhum estúdio replica. Para marcas e personalidades com agenda ativa em SP, a cidade não é pano de fundo — é parte da narrativa."
-      },
-      {
-        "q": "Posso usar as imagens da cobertura no mesmo dia?",
-        "a": "Sim. Para eventos com demanda de presença imediata nas redes, entregamos seleção de imagens tratadas no mesmo dia. Para a entrega completa — curadoria, edição e finalização — o prazo é de 2 a 5 dias úteis após o evento."
-      },
-      {
-        "q": "Quantas imagens são entregues numa cobertura?",
-        "a": "Varia conforme o escopo e a duração do evento. Uma cobertura padrão de 3 horas entrega entre 80 e 150 imagens editadas. Eventos maiores ou com múltiplos momentos-chave têm volume proporcional ao briefing."
-      },
-      {
-        "q": "A House Mazzutti cobre eventos fora de São Paulo?",
-        "a": "Sim, sob consulta de disponibilidade e escopo. Para eventos em outras cidades, o planejamento inclui logística de deslocamento integrada à produção. Entre em contato para verificar agenda."
-      }
-    ],
-    "conclusao": "A diferença entre um dia comum e um capítulo da sua narrativa raramente está no que aconteceu. Está em como aquilo foi construído visualmente. E quando essa construção é feita por quem entende de mercado, imagem e direção, a cidade passa a trabalhar para você."
-  },
   "branding-project-arquitetura-valor": {
     "categoria": "Agência — Branding",
     "cluster": "agencia",
@@ -1432,21 +1346,21 @@ export const articles = {
     "keywords": "campanha de lançamento, lançamento de marca, campanha publicitária, narrativa de marca, agência de campanha, arquitetura de campanha, House Mazzutti",
     "data": "Fevereiro 2026",
     "cover": {
-      "src": "/images/blog/campanha-lancamento/campanha-lancamento-marca-arquitetura-house-mazzutti.webp",
-      "alt": "Campanha de lançamento estratégica com arquitetura editorial — House Mazzutti agência",
-      "caption": "Arquitetura de campanha · Agência HMZT"
+      "src": "/images/blog/capas-2026-12/campanha-lancamento-svor-modelos-house-mazzutti-capa.webp",
+      "alt": "Duas modelos sentadas em tapetes de yoga na campanha de lançamento da SVØR",
+      "caption": "Campanha de lançamento SVØR · produção House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/blog/campanha-lancamento/campanha-publicitaria-direcao-criativa-house-mazzutti.webp",
-        "alt": "Campanha publicitária integrada com direção criativa autoral em São Paulo",
-        "caption": "Campanha integrada · narrativa central"
+        "src": "/images/blog/capas-2026-12/campanha-lancamento-svor-off-white-rosa-house-mazzutti.webp",
+        "alt": "Modelos de off-white e rosa na campanha de lançamento da SVØR",
+        "caption": "SVØR · lançamento 2026"
       },
       {
-        "src": "/images/blog/campanha-lancamento/lancamento-marca-narrativa-editorial-house-mazzutti.webp",
-        "alt": "Lançamento de marca com sequência editorial de peças sob direção House Mazzutti",
-        "caption": "Sequência editorial · ritmo de campanha"
-      }
+        "src": "/images/blog/capas-2026-12/campanha-lancamento-svor-vermelho-verde-house-mazzutti.webp",
+        "alt": "Modelos de vermelho e verde com bola de pilates na campanha da SVØR",
+        "caption": "SVØR · lançamento 2026"
+      },
     ],
     "respostaDireta": "Uma campanha de lançamento bem executada não é uma sequência de posts — é uma arquitetura estratégica: narrativa central, múltiplos pontos de contato e timing calculado. Sem essa estrutura, o lançamento gera barulho, não construção de presença. A House Mazzutti desenvolve campanhas de lançamento integrando conceito criativo, produção e comunicação sob uma única direção.",
     "intro": "Existe uma diferença silenciosa entre marcas que lançam e marcas que crescem. As primeiras comunicam. As segundas constroem presença. E presença, no cenário atual, não é resultado de mais conteúdo — é resultado de melhor estrutura. Uma campanha de lançamento bem construída é uma arquitetura estratégica que organiza múltiplos pontos de contato em torno de uma narrativa central, com começo, meio e fim editorial.",
@@ -1507,91 +1421,6 @@ export const articles = {
       }
     ],
     "conclusao": "Presença não se constrói por acaso. No cenário atual, crescer não depende apenas de aparecer. Depende de como se aparece — e com que consistência. A campanha de lançamento é o que transforma intenção em estrutura. E estrutura em resultado."
-  },
-  "por-que-campanhas-falham": {
-    "categoria": "Agência — Campanhas",
-    "cluster": "agencia",
-    "titulo": "Por que a maioria das campanhas falha: a economia da atenção e o erro estrutural",
-    "metaTitle": "Por que a maioria das campanhas falha",
-    "metaDescription": "Mais conteúdo, menos impacto. Por que campanhas falham por falta de estrutura — e o que separa quem produz de quem performa.",
-    "keywords": "por que campanhas falham, estrutura de campanha, direção criativa, consistência de marca, governança criativa, marketing de performance, House Mazzutti",
-    "data": "Janeiro 2026",
-    "cover": {
-      "src": "/images/blog/por-que-campanhas-falham/por-que-campanhas-falham-direcao-criativa-house-mazzutti.webp",
-      "alt": "Por que campanhas publicitárias falham — análise estratégica House Mazzutti agência",
-      "caption": "Diagnóstico de campanha · Agência HMZT"
-    },
-    "interior": [
-      {
-        "src": "/images/blog/por-que-campanhas-falham/estrutura-campanha-coerencia-editorial-house-mazzutti.webp",
-        "alt": "Estrutura de campanha publicitária consistente com direção criativa unificada",
-        "caption": "Coerência editorial · direção autoral"
-      },
-      {
-        "src": "/images/blog/por-que-campanhas-falham/governanca-criativa-campanha-premium-house-mazzutti.webp",
-        "alt": "Governança criativa em campanhas premium para marcas estratégicas",
-        "caption": "Governança criativa · execução integrada"
-      }
-    ],
-    "respostaDireta": "A maioria das campanhas falha não por falta de conteúdo, mas por falta de direção. Produzir sem arquitetura estratégica gera volume sem impacto. O erro estrutural mais comum: investir em mídia antes de ter clareza de posicionamento, mensagem e narrativa. O resultado é tráfego que não converte e conteúdo que não é lembrado.",
-    "intro": "Vivemos a era do excesso. Mais vídeos. Mais fotos. Mais posts. Mais campanhas. E, paradoxalmente, menos impacto. A maior parte das marcas não sofre por falta de conteúdo — sofre por falta de direção. Produzir não é o problema. O problema é produzir sem estrutura. Mais de 70% dos conteúdos publicados por marcas hoje não geram engajamento consistente. Não porque sejam ruins. Porque foram feitos sem arquitetura.",
-    "sections": [
-      {
-        "h2": "O que campanhas que performam têm em comum",
-        "paragraphs": [
-          "Campanhas que realmente performam seguem uma lógica invisível para o público — mas evidente para quem produz: estratégia clara, narrativa central, arquitetura de conteúdo, direção estética com intenção, plano de distribuição e continuidade editorial.",
-          "Campanhas com storytelling estruturado têm até 2,3x mais retenção. Campanhas com consistência multicanal aumentam em até 90% a efetividade de marca. A força não está no volume — está na coerência."
-        ]
-      },
-      {
-        "h2": "O custo invisível de improvisar",
-        "paragraphs": [
-          "A maioria das campanhas falha por motivos parecidos: briefing curto, conceito raso, direção delegada a múltiplos fornecedores, ausência de governança criativa, produção fragmentada entre uma agência, uma produtora e um estúdio que não conversam.",
-          "Cada handoff entre fornecedores adiciona ruído. Cada decisão tomada em silos dilui a visão original. O resultado chega ao público diluído — e diluído nunca performa."
-        ]
-      },
-      {
-        "h2": "Direção autoral como solução estrutural",
-        "paragraphs": [
-          "Marcas que cresceram nos últimos anos têm um traço em comum: direção criativa unificada, autoral, presente em todas as camadas da execução. Não terceirizam o pensamento. Centralizam a visão e descentralizam apenas a operação técnica.",
-          "No mercado atual, direção autoral deixou de ser luxo. Virou pré-requisito."
-        ]
-      },
-      {
-        "h2": "Mais peças, menos impacto",
-        "paragraphs": [
-          "Projeta-se que o vídeo represente mais de 80% do tráfego on-line — e, ainda assim, mais volume raramente vira mais conversão. O que separa ruído de impacto não é a quantidade de peças: é a direção que as unifica.",
-          "Campanhas falham quando confundem quantidade com presença. Presença é consistência — e consistência, segundo a Lucidpress, vale até 23% de receita."
-        ]
-      },
-      {
-        "h2": "O que sustenta as que performam",
-        "paragraphs": [
-          "Por trás de toda campanha que funciona existe uma leitura de marca clara e uma execução coerente do início ao fim. Não é sorte criativa — é estrutura.",
-          "A diferença entre gastar e investir está aí: na direção que garante que cada peça reforce a mesma percepção, em vez de dispersá-la."
-        ]
-      }
-    ],
-    "citacao": "Campanhas não falham por falta de talento. Falham por falta de estrutura.",
-        "faq": [
-      {
-        "q": "Por que a maioria das campanhas não gera resultado?",
-        "a": "Por erro estrutural: produzem mais conteúdo sem ter uma ideia central forte. No ambiente atual de excesso de informação, mais volume não compensa ausência de conceito. Campanhas que performam têm direção unificada — cada peça reforça o mesmo posicionamento, não concorre com ele."
-      },
-      {
-        "q": "Qual o erro mais comum em campanhas de moda e beleza?",
-        "a": "Tratar conteúdo como produção em série, sem uma narrativa de marca que conecte as peças. O resultado é presença sem identidade — a marca aparece, mas não é reconhecida. Reconhecimento exige consistência de conceito, não apenas volume de publicações."
-      },
-      {
-        "q": "Como saber se minha campanha tem problema de conceito ou de distribuição?",
-        "a": "Se o alcance é alto mas a conversão é baixa, o problema tende a ser conceito ou oferta. Se o alcance é baixo, o problema pode ser distribuição. Se ambos são baixos, o problema é estrutural — marca sem posicionamento claro não performa em nenhum canal."
-      },
-      {
-        "q": "A House Mazzutti corrige campanhas que já estão no ar?",
-        "a": "Sim. A partir de uma auditoria de comunicação, identificamos os pontos de ruptura entre conceito, execução e distribuição. Em seguida, desenvolvemos a estrutura correta — que pode envolver reposicionamento de conceito, nova produção de conteúdo ou ambos."
-      }
-    ],
-    "conclusao": "No cenário atual, não vence quem produz mais. Vence quem organiza melhor. Uma campanha não é sobre o que é criado — é sobre como tudo se conecta. E é essa conexão que transforma conteúdo em impacto, e impacto em crescimento real."
   },
   "editorial-moda-narrativa-visual": {
     "categoria": "Produtora — Editorial",
@@ -1772,10 +1601,9 @@ export const articles = {
     "keywords": ["branding estratégico", "posicionamento de marca", "identidade visual", "agência de branding São Paulo", "estratégia criativa", "House Mazzutti", "identidade de marca", "brand strategy"],
     "data": "Setembro 2026",
     "cover": {
-      "src": "/images/blog/boas-ideias-resultados/branding-estrategia-posicionamento-house-mazzutti.webp",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp",
-      "alt": "Estratégia de branding além da criatividade — Agência House Mazzutti",
-      "caption": "Branding estratégico — Agência HMZT"
+      "src": "/images/blog/capas-2026-12/moodboard-svor-direcao-criativa-house-mazzutti-capa.webp",
+      "alt": "Moodboard da direção criativa do lançamento SVØR 2026, desenvolvido pela House Mazzutti",
+      "caption": "Moodboard SVØR · direção criativa House Mazzutti"
     },
     "interior": [
       {
@@ -1869,9 +1697,9 @@ export const articles = {
     "keywords": "produção executiva, governança criativa, gestão de campanha, fashion film, filme publicitário, brand content, produtora audiovisual São Paulo, House Mazzutti",
     "data": "Fevereiro 2026",
     "cover": {
-      "src": "/images/blog/producao-executiva-sistema/producao-executiva-sistema-governanca-house-mazzutti.webp",
-      "alt": "Produção executiva como sistema invisível — governança criativa House Mazzutti",
-      "caption": "Sistema de governança · Produtora HMZT"
+      "src": "/images/blog/capas-2026-12/producao-executiva-cadeira-diretor-set-house-mazzutti-capa.webp",
+      "alt": "Cadeira de diretor vazia diante de um painel de luz em estúdio escuro",
+      "caption": "Produção executiva · antes do set"
     },
     "interior": [
       {
@@ -2410,10 +2238,9 @@ export const articles = {
     "keywords": "fashion film, o que é fashion film, quanto custa fashion film, produtora de moda São Paulo, vídeo de moda, fashion film Brasil, House Mazzutti produtora, film de moda conceitual",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/fashion-film/fashion-film-producao-moda-house-mazzutti.webp",
-      "alt": "Fashion film produzido pela House Mazzutti — produtora de moda em São Paulo",
-      "caption": "Produção de moda — Produtora HMZT, São Paulo",
-      "fallback": "/images/blog/fashion-film-sao-paulo-guia-de-producao/cover.webp"
+      "src": "/images/blog/capas-2026-12/fashion-film-monitor-set-house-mazzutti-capa.webp",
+      "alt": "Monitor no set de fashion film mostrando casal em close, com equipamento de luz ao lado",
+      "caption": "Fashion film · monitor no set"
     },
     "interior": [
       {
@@ -2498,10 +2325,9 @@ export const articles = {
     "keywords": "vídeo institucional São Paulo, quanto custa vídeo institucional, produtora vídeo institucional SP, como fazer vídeo institucional empresa, vídeo corporativo São Paulo, House Mazzutti produtora",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/video-institucional/video-institucional-producao-sao-paulo-house-mazzutti.webp",
-      "alt": "Produção de vídeo institucional em São Paulo — Produtora House Mazzutti",
-      "caption": "Produção institucional — Produtora HMZT, São Paulo",
-      "fallback": "/images/produtora/institucional/tf/capa.webp"
+      "src": "/images/blog/capas-2026-12/video-institucional-retrato-atelie-house-mazzutti-capa.webp",
+      "alt": "Retrato em preto e branco de mulher de terno claro sentada em ateliê com manequim de costura ao fundo",
+      "caption": "Vídeo institucional · imagem de marca"
     },
     "interior": [
       {
@@ -2578,29 +2404,28 @@ export const articles = {
 
   "casting-set-design-campanha-moda": {
     "categoria": "Produtora — Moda",
-    "cluster": "produtora",
-    "titulo": "Casting e set design numa campanha de moda: o que uma produtora faz antes do set",
-    "metaTitle": "Casting e Set Design em Campanha de Moda",
-    "metaDescription": "O que uma produtora de moda faz antes do set: casting estratégico, set design e produção executiva que protege o conceito da criação à entrega. House Mazzutti, São Paulo.",
+    "titulo": "Set design numa campanha de moda: como o cenário é construído antes do set",
+    "metaTitle": "Set Design em Campanha de Moda: o cenário antes do set | House Mazzutti",
+    "metaDescription": "Como uma produtora de moda constrói o cenário de uma campanha antes do set: set design, cenografia e produção executiva que protegem o conceito. House Mazzutti, São Paulo.",
     "keywords": "casting campanha de moda, set design moda São Paulo, produtora de moda SP, produção executiva campanha, casting modelo São Paulo, House Mazzutti produtora moda, produção de fashion film",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/casting-set-design/casting-set-design-producao-moda-house-mazzutti.webp",
-      "alt": "Casting e set design de campanha de moda — Produtora House Mazzutti São Paulo",
-      "caption": "Pré-produção de campanha · Produtora HMZT",
-      "fallback": "/images/produtora/acessorios/elyah/capa.webp"
+      "src": "/images/blog/capas-2026-12/set-design-cenario-campanha-estudio-house-mazzutti-capa.webp",
+      "alt": "Estúdio visto de cima com dois cenários montados para campanha: palco com luz roxa e sala com sofá chesterfield e painel de madeira",
+      "caption": "Dois cenários, uma diária · set design House Mazzutti"
     },
     "interior": [
       {
-        "src": "/images/produtora/beleza/oceane/capa.webp",
-        "alt": "Campanha de moda com casting e set design — Océane produzida pela House Mazzutti",
-        "caption": "Océane · campanha com direção integrada"
+        "src": "/images/blog/capas-2026-12/set-design-monitor-cena-sofa-house-mazzutti.webp",
+        "alt": "Monitor no set mostrando a cena gravada no cenário com sofá chesterfield",
+        "caption": "O cenário no monitor"
       },
       {
-        "src": "/images/produtora/moda/unique-chic/capa.webp",
-        "alt": "Produção de moda com set design e casting profissional — Unique Chic House Mazzutti",
-        "caption": "Unique Chic · set design autoral"
-      }
+        "src": "/images/blog/capas-2026-12/set-design-cenario-sofa-vista-geral-house-mazzutti.webp",
+        "alt": "Vista geral do estúdio com a equipe e o cenário com sofá, tapete e mesa lateral pronto para gravação",
+        "caption": "Cenário montado · antes e durante a gravação",
+        "fit": "contain"
+      },
     ],
     "respostaDireta": "Casting e set design são dois dos pilares invisíveis de uma campanha de moda bem-sucedida. O casting define quem comunica o produto; o set design define onde e como esse produto existe no imaginário da marca. Na Produtora House Mazzutti, esses dois elementos são tratados como decisões estratégicas — não logísticas — e são desenvolvidos sob a mesma direção criativa do conceito ao set.",
     "intro": "Existe uma distância enorme entre uma campanha pensada e uma campanha realizada. Essa distância tem nome: produção. E dentro da produção, os dois elementos que mais definem o resultado final — antes mesmo de ligar uma câmera — são o casting e o set design. Quando esses dois elementos estão errados, nenhuma câmera e nenhuma edição corrige o problema.",
@@ -2665,10 +2490,9 @@ export const articles = {
     "keywords": "GEO, generative engine optimization, o que é GEO, como aparecer no ChatGPT, visibilidade em inteligência artificial, SEO para IAs, marca no ChatGPT, House Mazzutti agência branding",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/geo-visibilidade-ias/geo-generative-engine-optimization-marca-house-mazzutti.webp",
-      "alt": "GEO — Generative Engine Optimization: estratégia de visibilidade de marca em inteligências artificiais",
-      "caption": "Visibilidade de marca na era das IAs — Agência HMZT",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp"
+      "src": "/images/blog/capas-2026-12/geo-visibilidade-mesa-laptops-equipe-house-mazzutti-capa.webp",
+      "alt": "Vista de cima de uma mesa com laptops, celulares e cadernos durante reunião de equipe",
+      "caption": "GEO · visibilidade da marca nas IAs"
     },
     "interior": [
       {
@@ -2754,10 +2578,9 @@ export const articles = {
     "keywords": "AEO, answer engine optimization, o que é AEO, aparecer no Perplexity, Google AI Overview, como ser citado por IAs, SEO conversacional, visibilidade em IA, House Mazzutti agência",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/aeo-resposta-das-ias/aeo-answer-engine-optimization-marca-house-mazzutti.webp",
-      "alt": "AEO — Answer Engine Optimization: como fazer sua marca ser citada pelas inteligências artificiais",
-      "caption": "Ser a resposta · estratégia AEO — Agência HMZT",
-      "fallback": "/images/blog/assessoria-comunicacao-marcas-premium-sao-paulo/cover.webp"
+      "src": "/images/blog/capas-2026-12/aeo-resposta-ias-set-tablet-house-mazzutti-capa.webp",
+      "alt": "Profissional consulta um tablet em set de gravação com equipe e luzes ao fundo",
+      "caption": "AEO · ser a resposta das IAs"
     },
     "interior": [
       {
@@ -2843,10 +2666,9 @@ export const articles = {
     "keywords": "GEO AEO branding, posicionamento de marca IA, estratégia de marca ChatGPT, visibilidade Gemini Perplexity, branding era das IAs, marca no Google AI Overview, House Mazzutti agência branding SP",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/geo-aeo-branding-ias/geo-aeo-posicionamento-marca-ias-house-mazzutti.webp",
-      "alt": "GEO e AEO no branding: estratégia de posicionamento de marca para inteligências artificiais — House Mazzutti",
-      "caption": "Branding na era das IAs · Agência HMZT",
-      "fallback": "/images/blog/branding-arquitetura-valor/branding-project-arquitetura-valor-house-mazzutti.webp"
+      "src": "/images/blog/capas-2026-12/geo-aeo-posicionamento-reuniao-laptops-house-mazzutti-capa.webp",
+      "alt": "Duas pessoas conversam em reunião com laptops e celulares sobre a mesa em escritório claro",
+      "caption": "GEO e AEO · posicionamento na era das IAs"
     },
     "interior": [
       {
@@ -3185,10 +3007,9 @@ export const articles = {
     'branding estratégico'
   ],
   cover: {
-    "src": "/images/blog/assessoria-imprensa/o-que-e-assessoria-de-imprensa-house-mazzutti.webp",
-    "fallback": "/images/agencia/house-mazzutti/capa.webp",
-    "alt": "Assessoria de imprensa e relações públicas para marcas — Agência House Mazzutti São Paulo",
-    "caption": "RP e presença editorial · Agência HMZT"
+    "src": "/images/blog/capas-2026-12/painel-metro-campanha-larissa-manoela-oceane-house-mazzutti-capa.webp",
+    "alt": "Painel de metrô com a campanha Larissa Manoela by Océane, em preto e branco",
+    "caption": "Campanha em mídia exterior · presença de marca no espaço público"
   },
   interior: [
     {
@@ -3462,10 +3283,9 @@ export const articles = {
     "keywords": "workshop fotografia moda São Paulo, vale a pena fazer workshop fotografia, workshop direção de imagem SP, Inside Out House Mazzutti, formação fotografia de moda, House Mazzutti Academy",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/workshop-fotografia-moda/workshop-fotografia-moda-sao-paulo-house-mazzutti.webp",
-      "alt": "Workshop de fotografia de moda em set real na House Mazzutti em São Paulo",
-      "caption": "Workshop em set real — House Mazzutti Academy",
-      "fallback": "/images/produtora/acessorios/poema-paris/capa.webp"
+      "src": "/images/blog/capas-2026-12/workshop-fotografia-moda-bastidor-set-house-mazzutti-capa.webp",
+      "alt": "Bastidor de workshop de fotografia de moda: alunos fotografam modelo em set com luzes e equipe",
+      "caption": "Workshop de fotografia de moda · bastidor"
     },
     "interior": [
       {"src": "/images/blog/workshop-fotografia-moda/workshop-vs-curso-online-fotografia-house-mazzutti.webp", "fallback": "/images/blog/workshop-inside-out-ita-mazzutti/01.webp", "alt": "Participantes de workshop de fotografia recebendo direção ao vivo em set", "caption": "Direção ao vivo · o que o online não entrega"},
@@ -3528,14 +3348,21 @@ export const articles = {
     "keywords": "Inside Out House Mazzutti, workshop Inside Out, Inside Out Ita Mazzutti, Ângelo Mazzutti workshop, imersão direção de imagem, fotografia de moda São Paulo, House Mazzutti Academy",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/inside-out/inside-out-workshop-house-mazzutti-o-que-e.webp",
-      "alt": "Imersão Inside Out de direção de imagem da House Mazzutti em São Paulo",
-      "caption": "Inside Out — imersão House Mazzutti Academy",
-      "fallback": "/images/about/banner--04-imagem-3nsaio-house-mazzutti.webp"
+      "src": "/images/blog/capas-2026-12/inside-out-workshop-set-fotografo-bolha-house-mazzutti-capa.webp",
+      "alt": "Workshop Inside Out: fotógrafo clica modelo deitada em poltrona inflável transparente no set",
+      "caption": "Inside Out · set do workshop"
     },
     "interior": [
-      {"src": "/images/blog/inside-out/inside-out-angelo-ita-mazzutti-direcao-imagem.webp", "fallback": "/images/blog/workshop-inside-out-ita-mazzutti/01.webp", "alt": "Ângelo e Ita Mazzutti conduzindo imersão de direção de imagem Inside Out", "caption": "Direção conduzida por Ângelo e Ita Mazzutti"},
-      {"src": "/images/blog/inside-out/inside-out-formato-imersao-fotografia-moda-house-mazzutti.webp", "fallback": "/images/blog/workshop-inside-out-ita-mazzutti/02.webp", "alt": "Participantes da imersão Inside Out em set real de fotografia de moda", "caption": "Set real · formato de imersão"}
+      {
+        "src": "/images/blog/capas-2026-12/inside-out-workshop-editorial-plastico-maos-house-mazzutti.webp",
+        "alt": "Editorial do workshop Inside Out: modelo diante de plástico com mãos pressionando por trás",
+        "caption": "Inside Out · editorial"
+      },
+      {
+        "src": "/images/blog/capas-2026-12/inside-out-workshop-styling-acessorios-house-mazzutti.webp",
+        "alt": "Mesa de styling com chapéu, pulseiras, óculos e acessórios no workshop Inside Out",
+        "caption": "Inside Out · styling"
+      },
     ],
     "respostaDireta": "Inside Out é o workshop de imersão da House Mazzutti Academy em direção de imagem e fotografia de moda, conduzido por Ângelo Mazzutti e Ita Mazzutti em São Paulo. O formato leva o participante para dentro do processo real da House — imersão, leitura, conceito, execução e fine art — para formar olhar e capacidade de decisão em set, não apenas técnica de câmera.",
     "intro": "A maior parte da formação em fotografia mostra o resultado e esconde o processo. Você vê a imagem pronta, mas nunca a decisão que a fez existir. A Inside Out inverte isso. O nome é literal: virar a House do avesso e mostrar como a imagem é decidida por dentro. É a diferença entre admirar o resultado e entender a mão que o construiu.",
@@ -3594,10 +3421,9 @@ export const articles = {
     "keywords": "agência de branding ou freelancer, quando contratar agência de branding, diferença agência e freelancer, posicionamento de marca, branding estratégico São Paulo, House Mazzutti",
     "data": "Julho 2026",
     "cover": {
-      "src": "/images/blog/agencia-ou-freelancer/agencia-de-branding-ou-freelancer-quando-contratar-house-mazzutti.webp",
-      "alt": "Reunião de estratégia de branding na agência House Mazzutti em São Paulo",
-      "caption": "Estratégia de marca — Agência House Mazzutti",
-      "fallback": "/images/agencia/house-mazzutti/capa.webp"
+      "src": "/images/blog/capas-2026-12/agencia-ou-freelancer-moodboard-mesa-house-mazzutti-capa.webp",
+      "alt": "Mãos recortando imagens e montando painel de referências sobre a mesa durante processo de branding",
+      "caption": "Processo de branding · referências na mesa"
     },
     "interior": [
       {"src": "/images/blog/agencia-ou-freelancer/quando-contratar-agencia-branding-house-mazzutti.webp", "fallback": "/images/blog/investir-em-branding/quanto-investir-branding-guia-estrategico-house-mazzutti.webp", "alt": "Time de branding construindo posicionamento de marca em São Paulo", "caption": "Posicionamento · trabalho de agência"},
@@ -3985,25 +3811,11 @@ export const articles = {
     'direção criativa',
   ],
   cover: {
-    "src": "/images/blog/gestao-redes-sociais/gestao-redes-sociais-empresas-house-mazzutti.webp",
-    "fallback": "/images/agencia/house-mazzutti/capa.webp",
-    "alt": "Gestão de redes sociais para empresas — Agência House Mazzutti São Paulo",
-    "caption": "Social media estratégico · Agência HMZT"
+    "src": "/images/blog/capas-2026-12/feed-redes-sociais-illustrator-house-mazzutti-capa.webp",
+    "alt": "Feed de redes sociais em criação no Adobe Illustrator, com posts das marcas POUS e onTake",
+    "caption": "Feed em construção · Agência House Mazzutti"
   },
-  interior: [
-    {
-      "src": "/images/blog/gestao-redes-sociais/social-media-estrategia-marca-house-mazzutti.webp",
-      "fallback": "/images/agencia/house-mazzutti/4.webp",
-      "alt": "Estratégia de social media para posicionamento de marca — House Mazzutti Agência São Paulo",
-      "caption": "Estratégia · posicionamento digital"
-    },
-    {
-      "src": "/images/blog/gestao-redes-sociais/conteudo-digital-premium-empresa-house-mazzutti.webp",
-      "fallback": "/images/agencia/house-mazzutti/6.webp",
-      "alt": "Produção de conteúdo digital premium para empresas — House Mazzutti São Paulo",
-      "caption": "Conteúdo com intenção · resultado mensurável"
-    }
-  ],
+  interior: [],
   citacao: 'Quem contrata frequência compra volume. Quem contrata gestão compra percepção — e percepção é a única coisa que continua trabalhando quando você para de postar.',
   respostaDireta: "Gestão de redes sociais para empresas é o serviço que planeja, produz, publica e analisa o conteúdo digital de uma marca de forma estratégica e contínua. Inclui planejamento editorial, criação de conteúdo, gestão de comunidade e análise de performance. A diferença entre uma gestão que gera resultado e uma que apenas mantém presença está no alinhamento com posicionamento de marca, nos objetivos de negócio e na consistência de linguagem ao longo do tempo.",
   intro: 'A maior parte das empresas que contrata gestão de redes sociais não sabe descrever o que está comprando. Sabe quantos posts vai receber por mês. Sabe o valor da mensalidade. Mas não sabe qual percepção de marca está sendo construída, nem como saberia se ela está sendo construída. Este guia existe para corrigir isso: o que a gestão de redes sociais para empresas realmente é, o que precisa estar dentro do escopo, como medir, quanto custa e o que perguntar antes de assinar.',
@@ -4872,90 +4684,6 @@ export const articles = {
     ],
     "conclusao": "Casa criativa não é um modelo de estrutura empresarial — é um modelo de resultado. Quando branding, fotografia e audiovisual são pensados pelo mesmo olhar, o que chega ao mercado não é uma soma de peças: é uma marca coerente, reconhecível e com capacidade de construir percepção ao longo do tempo. Esse é o resultado que o modelo integrado entrega — e é o que diferencia a House Mazzutti de qualquer outra estrutura criativa em São Paulo."
   },
-  "subway-graduacao-sanduiche-newsjacking-com-intencao": {
-    "metaTitle": "Subway e a graduação sanduíche: newsjacking com direção",
-    "metaDescription": "Análise de branding sobre a campanha da Subway com Talita Motta Beneli: o que separa reação oportunista de direção criativa aplicada ao newsjacking.",
-    "keywords": "newsjacking, branding reativo, campanha Subway, graduação sanduíche, direção criativa, posicionamento de marca, marketing de oportunidade, House Mazzutti",
-    "data": "Agosto 2026",
-    "categoria": "Agência — Branding",
-    "cluster": "agencia",
-    "cover": null,
-    "interior": [],
-    "respostaDireta": "O que separou a campanha da Subway de um meme oportunista foi a existência de três camadas que quase nenhuma marca constrói ao mesmo tempo: um trocadilho que pertencia genuinamente à marca, um resultado material na vida de uma pessoa real e uma execução que tratou a protagonista como protagonista, não como cenário. Reagir rápido é logística. Reagir com intenção criativa é direção. A Subway fez a segunda coisa.",
-    "titulo": "Subway e a graduação sanduíche: quando o newsjacking encontra direção criativa",
-    "subtitulo": "A campanha com Talita Motta Beneli não funcionou porque a marca foi rápida. Funcionou porque a marca sabia o que estava dizendo antes de falar.",
-    "intro": "Toda semana uma marca tenta se encaixar em uma conversa que não é dela. Quase sempre o resultado é constrangedor — a marca aparece, é notada por vinte e quatro horas e desaparece sem deixar nada. O caso da Subway com Talita Motta Beneli é interessante justamente porque quebra esse padrão. Não porque a marca foi rápida. Porque ela foi precisa.",
-    "sections": [
-      {
-        "h2": "O trocadilho já pertencia à marca antes de existir a oportunidade",
-        "paragraphs": [
-          "Talita Motta Beneli é uma estudante brasileira que abriu uma arrecadação para financiar sua graduação sanduíche — o nome técnico do intercâmbio acadêmico feito no meio do curso. A expressão ganhou circulação ampla nas redes, e ganhou mais ainda quando ela foi atacada publicamente por uma criadora de conteúdo, o que produziu uma onda de solidariedade em torno de sua história.",
-        "A partir daí, o cálculo de qualquer marca seria óbvio: existe conversa, existe audiência, existe simpatia pública. Encaixar o logotipo. A diferença é que, no caso da Subway, o encaixe não precisava ser fabricado. O termo já continha a marca. Sanduíche não é um assunto que a Subway tenta ocupar — é a categoria que ela nomeia há décadas. Não houve construção de ponte. A ponte já existia.",
-        "Esse é o primeiro filtro que separa oportunismo de direção criativa: a pergunta não é \"posso participar desta conversa?\", mas \"esta conversa fala uma língua que já é minha?\". Quando a resposta é não, o esforço de aproximação sempre aparece no resultado final. O público percebe o encaixe forçado antes de perceber a mensagem."
-        ]
-      },
-      {
-        "h2": "A diferença entre reagir rápido e reagir com intenção",
-        "paragraphs": [
-          "Velocidade virou métrica de orgulho em marketing. Marcas se gabam de ter publicado em duas horas. Mas velocidade sozinha só garante que você chegou — não que você tinha algo a dizer quando chegou.",
-        "Reagir rápido é uma competência operacional: aprovação enxuta, equipe atenta, calendário flexível. Reagir com intenção é outra ordem de coisa. Exige que a marca saiba de antemão qual território ela ocupa, qual tom ela sustenta e qual tipo de história ela pode contar sem parecer estranha. Sem esse trabalho anterior, a velocidade apenas antecipa o erro.",
-        "A Subway não improvisou uma posição. Ela aplicou uma posição que já tinha. Isso muda a natureza da ação: não foi uma resposta ao momento, foi um reconhecimento de que o momento pertencia ao seu campo semântico. É a diferença entre ver uma porta aberta e ter a chave da casa.",
-        "Na House Mazzutti, chamamos isso de trabalho de base — o conjunto de decisões de posicionamento que não aparecem em nenhuma peça, mas determinam se a peça vai funcionar. Marca que não fez esse trabalho não reage bem a oportunidade nenhuma. Ela apenas reage rápido, e rápido é insuficiente."
-        ]
-      },
-      {
-        "h2": "O resultado real como ativo de narrativa",
-        "paragraphs": [
-          "O ponto que mais importa na análise é também o mais fácil de subestimar: a Subway não comprou uma menção. Ela financiou custos de viagem, permanência e estudo. Existe um resultado material — uma pessoa que embarcou, uma formação que aconteceu.",
-        "Isso reposiciona a marca dentro da própria história. Sem o patrocínio efetivo, a Subway seria uma piada sobre o nome do intercâmbio. Com ele, a marca vira parte do desfecho. E desfecho é a única coisa que o público realmente guarda.",
-        "Há uma economia narrativa aqui que vale explicitar. Uma peça publicitária pede permissão para ser lembrada. Um resultado concreto dispensa o pedido — ele se torna referência espontânea, citado por terceiros, reencontrado meses depois quando alguém retomar a história. É reputação construída por prova, não por afirmação.",
-        "O erro clássico de marcas nessa situação é resolver a participação com dinheiro simbólico e execução volumosa: pouco investimento no fato, muito investimento na divulgação do fato. A proporção invertida é o que produz cinismo. Quando o gesto é menor que o barulho, o público entende exatamente o que aconteceu — e o custo reputacional supera o ganho de notoriedade."
-        ]
-      },
-      {
-        "h2": "Execução que respeita a protagonista",
-        "paragraphs": [
-          "O desdobramento da parceria foi um vídeo colaborativo no Instagram e no TikTok, com Talita experimentando itens da linha Subway Brasileiras. Poderia ter sido um comercial disfarçado. Não foi, e a razão é de direção, não de mídia.",
-        "A peça manteve Talita como sujeito da própria história. A marca aparece como quem viabilizou, não como quem protagoniza. Essa hierarquia é sutil na tela e decisiva na percepção. Quando a marca se coloca no centro de uma história alheia, o público lê apropriação. Quando ela aceita a posição de coadjuvante, o público lê generosidade — e, paradoxalmente, presta mais atenção nela.",
-        "Há também uma decisão de formato bem calibrada. Vídeo colaborativo em plataformas onde a audiência da protagonista já estava, em linguagem nativa, sem tentar transportar a conversa para um ambiente controlado pela marca. Isso é respeito ao contexto, e contexto mal lido é onde a maioria das campanhas reativas morre.",
-        "Direção criativa, no fim, é isso: uma sequência de escolhas pequenas que juntas comunicam uma postura. Nenhuma delas é espetacular isoladamente. Somadas, elas dizem que alguém pensou antes de produzir."
-        ]
-      },
-      {
-        "h2": "O que fica quando a conversa acaba",
-        "paragraphs": [
-          "A pergunta útil para qualquer marca que analisa este caso não é \"como faço algo parecido?\". É \"o que restará da minha ação daqui a seis meses?\".",
-        "A maior parte das ações reativas tem prazo de validade idêntico ao da conversa que as originou. Elas nascem dependentes de um contexto que evapora. O caso da Subway tem outra estrutura porque produziu três coisas que sobrevivem ao ciclo: uma associação de linguagem que reforça a categoria da marca, um fato verificável que pode ser recontado, e uma pessoa que tem motivos genuínos para falar bem da empresa pelo resto da vida.",
-        "Isso é construção de autoridade — não a autoridade declarada em manifesto institucional, mas a que se acumula por coerência entre o que a marca diz ser e o que ela faz quando ninguém exigiu que fizesse.",
-        "O trabalho anterior é o que torna esse tipo de decisão possível. Uma marca com posicionamento vago hesita, consulta, dilui e chega tarde com uma peça morna. Uma marca com território definido reconhece a própria oportunidade em segundos, porque já sabe quem é. Estratégia antes de estética não é slogan de agência — é a condição prática para agir bem sob pressão de tempo."
-        ]
-      }
-    ],
-    "citacao": "Reagir rápido é logística. Reagir com intenção criativa é direção. A Subway fez a segunda coisa.",
-    "faq": [
-      {
-        "q": "O que é newsjacking em branding?",
-        "a": "Newsjacking é a prática de inserir a marca em um assunto de alta circulação no momento em que ele acontece. Funciona quando existe conexão legítima entre o assunto e o território da marca. Sem essa conexão, o resultado costuma ser ruído sem retorno reputacional."
-      },
-      {
-        "q": "Como saber se minha marca deve entrar em um assunto do momento?",
-        "a": "Aplique três filtros: o assunto pertence ao campo semântico da sua marca, você consegue contribuir com algo concreto além de uma publicação, e a sua entrada não desloca ninguém do papel de protagonista. Se falhar em um dos três, o silêncio é a decisão mais rentável."
-      },
-      {
-        "q": "Qual o risco de uma marca reagir rápido demais?",
-        "a": "O risco é publicar antes de saber o que está dizendo. Velocidade sem posicionamento definido apenas antecipa uma mensagem inconsistente, e mensagem inconsistente em ambiente de alta atenção custa mais caro do que a ausência."
-      },
-      {
-        "q": "Patrocinar uma pessoa real vale mais que uma campanha publicitária?",
-        "a": "São funções diferentes. Uma campanha constrói alcance planejado; um gesto com resultado material constrói prova. Marcas maduras operam os dois, mas apenas o segundo gera histórias que terceiros recontam sem incentivo."
-      },
-      {
-        "q": "Como preparar uma empresa para agir bem diante de oportunidades assim?",
-        "a": "O preparo não acontece no momento da oportunidade. Ele depende de posicionamento definido, tom de voz documentado e alçada de decisão curta. Empresas que fizeram esse trabalho reconhecem a própria chance de imediato; as demais gastam o prazo debatendo se devem participar."
-      }
-    ],
-    "conclusao": "O caso da Subway com Talita Motta Beneli não deveria ser lido como manual de replicação. Deveria ser lido como evidência de que direção criativa é o que transforma reflexo em decisão. A oportunidade estava disponível para qualquer marca de alimentação do país — só uma tinha a linguagem, o repertório e a clareza de posicionamento para transformá-la em algo que dura. É esse trabalho de base que a House Mazzutti constrói com as marcas que atende: menos tentativa, mais direção. Porque a hora de decidir quem você é nunca é a hora em que o assunto aparece."
-  },
   "live-commerce-beleza-producao-audiovisual-performance": {
     "metaTitle": "Live commerce de beleza é produção audiovisual",
     "metaDescription": "A live da Eudora com Niina Secrets na Shopee fechou três pedidos por minuto. O que separa uma live que vende de uma que apenas transmite é direção.",
@@ -5059,90 +4787,6 @@ export const articles = {
       }
     ],
     "conclusao": "O mercado vai passar os próximos meses discutindo qual criador contratar para a próxima live. É a pergunta errada.\n\nA pergunta certa é quem vai dirigir. Porque a criadora entrega presença — e presença é insumo, não resultado. O que transforma presença em três pedidos por minuto é a estrutura invisível por trás dela: o roteiro que ninguém vê, o ritmo que ninguém percebe, a luz que ninguém comenta.\n\nAo vivo não é sinônimo de sem preparo. É o contrário: ao vivo é onde a falta de direção aparece primeiro."
-  },
-  "manu-gavassi-99compras-co-criacao-direcao-criativa": {
-    "metaTitle": "Casting criativo: a lição da 99Compras com Gavassi",
-    "metaDescription": "Análise da campanha Delírios da Vida Adulta, da 99Compras: por que contratar um criador pela direção criativa que ele traz muda o resultado da campanha.",
-    "keywords": "casting criativo, co-criação, Manu Gavassi, 99Compras, marketing de influência, direção criativa, campanha publicitária, House Mazzutti Agência",
-    "data": "Agosto 2026",
-    "categoria": "Agência — Branding",
-    "cluster": "agencia",
-    "cover": null,
-    "interior": [],
-    "respostaDireta": "Contratar um criador como parceiro criativo significa entregar a ele o briefing, não o roteiro pronto — e aceitar que a peça final carregue a voz dele, não apenas o rosto. Como garota-propaganda, o talento empresta credibilidade emprestada e devolve uma leitura genérica; como parceiro de direção criativa, ele assume risco autoral e devolve uma narrativa que soa verdadeira porque foi escrita por quem fala aquela língua. A diferença aparece na primeira frase da peça.",
-    "titulo": "Quando o criador escreve, a campanha muda de natureza",
-    "subtitulo": "A 99Compras entregou o briefing a Manu Gavassi e recebeu direção criativa de volta. É esse gesto — não o casting — que separa campanha de narrativa de campanha de divulgação.",
-    "intro": "A maioria das marcas ainda trata casting como escolha de rosto. Escolhe-se uma face pela base, pela afinidade demográfica, pelo brilho que ela empresta ao frame — e entrega-se a ela um roteiro pronto para dizer. A 99Compras fez o movimento contrário na sua chegada à Grande São Paulo: entregou o problema a Manu Gavassi e recebeu de volta a solução escrita por ela. Há uma distância estratégica enorme entre essas duas decisões, e ela aparece inteira na peça.",
-    "sections": [
-      {
-        "h2": "O que a 99Compras fez de diferente",
-        "paragraphs": [
-          "Em 2026, a 99Compras — divisão de entrega rápida do superapp 99 — estreou na Grande São Paulo com a campanha \"Delírios da Vida Adulta\". A leitura de partida é simples e precisa: a vida adulta normalizou uma série de pequenos esforços invisíveis. Interromper o domingo porque falta um item. Gastar a folga no supermercado. Atravessar a cidade pela ração do cachorro. O humor observacional entra como método de reconhecimento, não como enfeite.",
-        "A campanha rodou em out of home, mídia programática, streaming, YouTube e social. Nada disso, no entanto, é o dado relevante. O dado relevante é o processo: Manu Gavassi não recebeu um roteiro para interpretar. Ela escreveu o roteiro e produziu o material com a própria equipe, adaptando a mensagem da marca à sua linguagem. A marca definiu o território — desmistificar a percepção de que comprar pelo aplicativo custa mais caro — e abriu mão do controle sobre a forma.",
-        "Esse é um gesto de direção, não de produção. E gestos de direção são os que deixam marca."
-        ]
-      },
-      {
-        "h2": "Rosto emprestado versus voz própria",
-        "paragraphs": [
-          "Quando uma marca contrata um talento pelo que ele parece, compra uma superfície. O criador entrega presença, alcance e uma associação de imagem que dura o tempo da veiculação. É um contrato de empréstimo: a credibilidade volta para o dono assim que a campanha sai do ar.",
-        "Quando a marca contrata o talento pelo que ele pensa, o contrato muda de natureza. Ela passa a comprar leitura — a maneira específica como aquela pessoa observa o mundo e traduz observação em linguagem. Gavassi construiu autoridade justamente sobre humor autoconsciente e ironia sobre performance social. Pedir que ela apenas leia falas sobre a inconveniência da vida adulta seria desperdiçar exatamente o ativo pelo qual se está pagando.",
-        "O público, hoje, distingue as duas situações antes do terceiro segundo. Não porque tenha se tornado mais sofisticado em teoria de comunicação, mas porque acumulou repertório: assistiu a milhares de peças em que o talento claramente não escreveu a frase que está dizendo. A dissonância entre voz e roteiro é audível. E nenhuma qualidade de produção corrige um texto que soa emprestado.",
-        "Autenticidade não é adjetivo de campanha. É consequência de processo."
-        ]
-      },
-      {
-        "h2": "Por que a maioria das marcas não faz isso",
-        "paragraphs": [
-          "Não é ignorância. É medo de perda de controle — e o medo tem fundamento real.",
-        "Entregar direção criativa a um criador significa aceitar que a peça final não passará por sete camadas de aprovação sem cicatriz. Significa abrir mão do roteiro milimetricamente calibrado por jurídico, compliance e comitê de marca. Significa que alguém de fora da estrutura vai escrever a frase que carrega o nome da empresa. Para muitas organizações, esse risco parece maior do que o ganho.",
-        "O cálculo, porém, está invertido. O risco de uma peça soar levemente fora do padrão corporativo é pequeno e reversível. O risco de uma campanha inteira soar falsa é estrutural: consome verba, ocupa o calendário, gasta a paciência do público e não deixa lastro de reputação. Marcas raramente morrem por ousadia. Morrem por irrelevância bem produzida.",
-        "A solução não é abdicar do controle — é deslocá-lo. O controle deve estar no briefing, na definição de território, no que não pode ser dito e no critério de verdade da mensagem. A partir daí, a forma pertence a quem fala. Estratégia antes de estética: a marca dirige a leitura, o criador dirige a linguagem."
-        ]
-      },
-      {
-        "h2": "Squad de criadores não é soma de alcance",
-        "paragraphs": [
-          "Ao lado de Gavassi, a campanha reuniu nomes como Raoni Oliveira, Janaína Taffarel e Ge Ramos, entre outros criadores. A leitura preguiçosa desse arranjo é aritmética: somam-se bases e declara-se cobertura.",
-        "A leitura estratégica é outra. Um conjunto de criadores bem escolhido não amplia alcance — amplia ângulos. Cada voz testa a mesma tese em um contexto diferente de vida adulta: quem tem filho, quem tem animal, quem mora sozinho, quem administra a casa de dois. A mensagem central permanece estável enquanto a interpretação varia. Isso é consistência com pluralidade, que é o oposto de repetir o mesmo roteiro em bocas diferentes.",
-        "Quando a marca distribui o mesmo texto para dez criadores, ela produz eco. Eco cansa rápido e denuncia o mecanismo. Quando distribui a mesma tese e pede dez leituras, produz conversa. Conversa acumula.",
-        "Na House Mazzutti, tratamos casting como decisão de narrativa, não de mídia. A pergunta que abre o processo nunca é \"quem tem a maior base?\". É \"quem pensa esse assunto de um jeito que a marca sozinha não conseguiria pensar?\". A resposta a essa pergunta costuma custar menos e render mais."
-        ]
-      },
-      {
-        "h2": "O critério que separa narrativa de divulgação",
-        "paragraphs": [
-          "Existe um teste simples para saber de que lado uma campanha caiu. Retire o logotipo da peça. Se o material continua interessante — se alguém assistiria por vontade própria, se a frase sobrevive fora do contexto comercial —, é narrativa. Se ele desmonta sem a marca, era divulgação.",
-        "\"Delírios da Vida Adulta\" sobrevive ao teste porque a observação vem antes do serviço. A tese existe independentemente do aplicativo: a vida adulta é feita de tarefas que ninguém escolheu e todo mundo aceitou. O produto entra como resposta a uma tensão já reconhecida, não como pretexto para criá-la. Essa ordem — tensão, depois solução — é o que permite que a peça soe como observação e não como argumento de venda.",
-        "A inversão dessa ordem é o erro mais comum do mercado. Parte-se do atributo do produto, constrói-se uma situação que justifique o atributo e contrata-se um rosto para habitar a situação. O resultado é tecnicamente correto e afetivamente vazio.",
-        "Dirigir uma campanha é decidir o que vem primeiro. Quase tudo depende dessa decisão."
-        ]
-      }
-    ],
-    "citacao": "Contratar um rosto compra atenção por um mês. Contratar um ponto de vista compra reputação por anos.",
-    "faq": [
-      {
-        "q": "O que é casting criativo e como difere do casting tradicional?",
-        "a": "Casting tradicional seleciona um talento por atributos externos: base, imagem, afinidade demográfica, disponibilidade. Casting criativo seleciona por repertório e ponto de vista — escolhe-se quem já pensa sobre aquele território de um jeito próprio. Na prática, o casting tradicional termina no contrato; o casting criativo começa nele, porque o talento entra no processo de construção da narrativa."
-      },
-      {
-        "q": "Como uma marca mantém consistência ao entregar direção criativa a um criador?",
-        "a": "Deslocando o controle para o briefing. A marca define com precisão a tese, o território, o que não pode ser dito e o critério de verdade da mensagem. A forma — linguagem, ritmo, humor, estrutura do roteiro — fica com o criador. Consistência de marca se sustenta em coerência de posicionamento, não em uniformidade de sintaxe."
-      },
-      {
-        "q": "Co-criação com criadores serve para marcas B2B ou só para consumo?",
-        "a": "Serve para ambos, com escala diferente. Em B2B, o criador raramente é um artista de grande base — é um especialista com autoridade reconhecida no setor. O princípio permanece idêntico: contratar pela leitura, não pela audiência."
-      },
-      {
-        "q": "Como medir se a co-criação funcionou melhor do que uma campanha tradicional?",
-        "a": "Além dos indicadores de negócio, três sinais qualitativos importam: se a peça gerou conversa espontânea em vez de reação passiva, se trechos do roteiro circularam recortados do contexto comercial, e se a percepção sobre a marca mudou em pesquisa de recall e atributo."
-      },
-      {
-        "q": "Quando NÃO faz sentido dar direção criativa ao criador?",
-        "a": "Quando a mensagem envolve obrigações regulatórias rígidas, dados sensíveis ou compromissos legais que não admitem paráfrase. Também não faz sentido quando a marca ainda não sabe qual é a própria tese: entregar direção criativa sem posicionamento definido não produz autenticidade, produz ruído."
-      }
-    ],
-    "conclusao": "A campanha da 99Compras não é notável por ter escolhido bem uma face. É notável por ter reconhecido que a face vinha acompanhada de um método — e por ter tido a maturidade de usar o método em vez de descartá-lo.\n\nEsse é o ponto que separa marcas que constroem narrativa de marcas que compram exposição. Uma delega direção criativa e recebe verdade em troca. A outra escreve o roteiro sozinha, contrata alguém para dizê-lo e depois se pergunta por que não soou verdadeiro.\n\nContratar um rosto compra atenção por um mês. Contratar um ponto de vista compra reputação por anos."
   },
   "genuinfluencers-autenticidade-estrategia-de-marca": {
     "metaTitle": "Genuinfluencers: autenticidade como estratégia",
@@ -5757,7 +5401,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'Super Bowl LXI publicidade', 'RD Summit 2027', 'branding estratégico',
       'posicionamento de marca', 'calendário de marketing 2027', 'direção criativa', 'narrativa de marca',
     ],
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/calendario-publicidade-marketing-2027-eventos-house-mazzutti-capa.webp',
+      alt: 'Capa tipográfica Publicidade 2027: calendário com Super Bowl, Digitalks, Cannes Lions, Spikes Asia, Dubai Lynx, Social Media Week, RD Summit e Adobe MAX',
+      caption: 'Calendário de publicidade e marketing 2027 · House Mazzutti',
+    },
     interior: [],
     citacao: 'Calendário não é agenda — é mapa de atenção. Quem lê o mapa antes chega no lugar quando ainda há espaço.',
     intro: 'Todo ano o mercado publica a mesma lista de eventos. Quase ninguém publica a leitura por trás dela. A diferença entre uma marca que aparece em 2027 e uma que apenas assiste não está em quem compra ingresso — está em quem entende, com doze meses de antecedência, onde a atenção do mercado vai se concentrar e o que fazer com isso. 2027 é o ano em que publicidade e branding param de disputar orçamento e passam a operar como a mesma coisa: a performance ficou barata demais para ser diferencial, e a marca voltou a ser o único ativo que não pode ser copiado em uma semana. Os eventos abaixo são os pontos de pressão desse ano. Cada um deles abre uma janela de relevância — e cada janela dura poucos dias.',
@@ -5858,7 +5506,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'Design Weekend São Paulo', 'direção criativa', 'formação em fotografia São Paulo',
       'repertório visual', 'posicionamento de marca', 'narrativa de marca', 'mercado criativo paulistano',
     ],
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/calendario-arte-design-criatividade-2027-eventos-house-mazzutti-capa.webp',
+      alt: 'Capa tipográfica Arte e Design 2027: calendário com SP-Arte, Bienal de São Paulo, Design Weekend, Adobe MAX, MIMO, MASP, IMS e Pinacoteca',
+      caption: 'Calendário de arte e design 2027 · House Mazzutti',
+    },
     interior: [],
     citacao: 'Repertório não se compra em curso rápido. Se constrói em sala escura, em corredor de feira, em conversa que você não entendeu na hora — e entendeu três anos depois.',
     intro: 'Há uma diferença entre estar no mercado criativo e estar dentro dele. A primeira condição se resolve com equipamento e portfólio. A segunda se resolve com repertório — e repertório tem endereço, data e hora. São Paulo concentra, em um raio de poucos quilômetros, o Pavilhão da Bienal, o MASP, a Pinacoteca, o IMS e o eixo Consolação–Jardins que se converte em vitrine de design uma vez por ano. Nenhuma outra cidade da América Latina oferece esse acúmulo. O calendário de 2027 volta a comprovar isso, com um detalhe que muda o peso do ano: a Bienal retorna, e ela reorganiza a agenda inteira ao redor de si. Este é um mapa de leitura — não uma lista de eventos. Para cada data, o que ela significa para quem trabalha com imagem, o que se extrai dela e como transformar presença em posicionamento.',
@@ -5958,7 +5610,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'IA na produção de vídeo', 'NAB Show 2027', 'Cannes Lions 2027',
       'fashion film de marca', 'vídeo vertical para marcas', 'live commerce', 'narrativa de marca em vídeo',
     ],
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/calendario-audiovisual-tech-criativo-2027-eventos-house-mazzutti-capa.webp',
+      alt: 'Capa tipográfica Audiovisual 2027: calendário com CES, SXSW, NAB Show, Cannes Lions, Adobe MAX, CCXP e The Game Awards',
+      caption: 'Calendário de audiovisual 2027 · House Mazzutti',
+    },
     interior: [],
     citacao: 'Vídeo virou o formato mais barato de se produzir e o mais caro de se produzir mal. A diferença entre os dois nunca esteve no equipamento — está na direção.',
     intro: 'Em 2027 nenhuma marca vai discutir se deve produzir vídeo. A pergunta muda de lugar: o que ela está construindo quando produz. Durante uma década, produção audiovisual de marca foi tratada como linha de despesa — verba alocada por campanha, consumida na veiculação, zerada no trimestre seguinte. Esse modelo acabou. O que a barreira técnica derrubada pela inteligência artificial fez não foi baratear o vídeo; foi retirar dele qualquer valor de escassez. Quando todo mundo consegue entregar imagem limpa, imagem limpa deixa de ser entrega. Sobra o que sempre foi difícil de copiar: direção, repertório, consistência de linguagem e um acervo que continua rendendo depois que a campanha sai do ar.',
@@ -6035,121 +5691,6 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     conclusao: 'O calendário de 2027 não é uma agenda de viagem. É um mapa de decisões. CES e NAB dizem o que será possível. SXSW e Cannes Lions dizem o que será relevante. Adobe MAX diz com que ferramentas. CCXP e The Game Awards dizem em que linguagem. Entre esses pontos existe uma escolha que nenhuma feira toma pela marca: produzir vídeo para ocupar o trimestre ou produzir para construir acervo. A Produtora da House Mazzutti trabalha no segundo caso. Começamos pela leitura — território, público, posição, o que a marca pode dizer com autoridade. Só então definimos a matriz visual e as derivações. Não porque o processo seja mais elegante, mas porque é o único que produz material que ainda funciona quando a campanha termina.',
   },
 
-  'semana-moda-milao-2026-tendencias-brasil': {
-    slug: 'semana-moda-milao-2026-tendencias-brasil',
-    titulo: 'Milão SS27: o que o Brasil vai copiar tarde demais',
-    metaTitle: 'Semana de Moda de Milão 2026: leitura para marcas brasileiras',
-    metaDescription: 'Milão SS27 acontece de 22 a 28 de setembro de 2026. Uma leitura estratégica de ofício, material e ritmo de coleção — e como isso chega ao briefing brasileiro.',
-    data: 'Setembro 2026',
-    categoria: 'Produtora — Publicidade',
-    cluster: 'produtora',
-    respostaDireta: 'A Semana de Moda de Milão aconteceu de 22 a 28 de setembro de 2026, apresentando a temporada Primavera-Verão 2027 com cerca de sessenta desfiles, abertura da Prada e o segundo desfile de Demna à frente da Gucci. Para marcas brasileiras, o que importa não é a tendência da passarela — é o ciclo de defasagem com que Milão chega ao Brasil e o que se faz com essa leitura na segunda-feira seguinte: ofício, material e ritmo de coleção viram briefing antes de virarem cópia tardia.',
-    keywords: [
-      'semana de moda de milão 2026', 'milão SS27', 'campanha de moda', 'direção criativa',
-      'narrativa de marca', 'produtora audiovisual de moda', 'posicionamento de marca',
-      'referência visual internacional', 'fashion film', 'briefing de campanha',
-    ],
-    cover: null,
-    interior: [],
-    citacao: 'Milão não exporta roupa. Exporta critério. Quem importa só a roupa chega atrasado e caro.',
-    intro: 'De 22 a 28 de setembro de 2026, Milão apresenta a temporada Primavera-Verão 2027 — sessenta desfiles, uma abertura da Prada, o segundo capítulo de Demna na Gucci e um Vogue World dedicado ao toque humano na era da tecnologia. O Brasil vai assistir. A pergunta não é o que estará nas passarelas. É o que a sua marca faz com isso na segunda-feira seguinte.',
-    sections: [
-      {
-        h2: 'Por que Milão importa para marcas brasileiras',
-        paragraphs: [
-          'Milão nunca foi a semana mais barulhenta do calendário. Paris tem o teatro. Nova York tem o mercado. Londres tem o risco. Milão tem a fábrica. É a única das quatro capitais em que a passarela está a menos de duas horas de carro de quem tece, curte, borda e monta a peça. Essa proximidade define tudo — inclusive o que a semana italiana consegue defender quando o resto do sistema oscila.',
-          'Para uma marca brasileira, isso muda a natureza da leitura. Uma coleção de Milão não é apenas uma proposta estética; é a demonstração de uma cadeia produtiva se posicionando. Quando um ateliê italiano decide mostrar costura aparente, tingimento irregular ou acabamento manual, está dizendo ao mercado onde acredita que o valor será percebido nos próximos dezoito meses. É uma aposta industrial travestida de desfile.',
-          'O Brasil tem cadeia produtiva. Tem couro, tem malharia, tem denim, tem bordado, tem uma tradição de artesania que a maior parte das marcas nacionais trata como custo, não como argumento. Milão trata a mesma coisa como patrimônio narrativo. A diferença entre as duas leituras não está no produto — está na direção criativa que decide o que merece ser mostrado.',
-          'Existe ainda um ponto de reputação. Milão é onde a imprensa internacional calibra o que vai chamar de sofisticação pelos próximos dois ciclos. Marcas brasileiras que operam no segmento premium — moda, joalheria, beleza, hotelaria, imobiliário de alto padrão — competem por essa mesma percepção. Ignorar a semana italiana é aceitar operar com o vocabulário visual defasado de quem ainda vai receber a informação por terceiros.',
-        ],
-      },
-      {
-        h2: 'SS27: as trocas de direção e o que elas anunciam',
-        paragraphs: [
-          'A temporada abre com a Prada em 22 de setembro, no primeiro CNMI Fashion Hub, no Palazzo Morando. No mesmo dia, o Vogue World desembarca em Milão com o tema "O toque humano na era da tecnologia". Não é coincidência de calendário. É posicionamento coletivo: a cidade decidiu que sua resposta à saturação de imagem sintética será o gesto humano documentado.',
-          'Em 25 de setembro, Demna apresenta sua segunda coleção de prêt-à-porter para a Gucci. Segundas coleções são mais reveladoras que estreias. A estreia é declaração de intenção — feita para render manchete. A segunda é onde o diretor criativo mostra o que pretende sustentar, o que já abandonou e quais códigos da casa decidiu preservar. Quem quer entender uma direção criativa observa o segundo movimento, não o primeiro.',
-          'A semana também traz Loris Messina e Simone Rizzo assumindo a Moschino em 25 de setembro. Dupla vinda de uma marca independente italiana, agora responsável por um arquivo construído sobre ironia e excesso. A leitura interessante não é se eles vão manter o humor da casa — é como uma sensibilidade formada fora do sistema de grandes grupos reescreve um código herdado. Esse é exatamente o problema que a maior parte das marcas brasileiras enfrenta ao trocar de agência ou de direção.',
-          'Somam-se a isso duas estreias portuguesas no calendário oficial, em 27 de setembro: Marques’Almeida e Miguel Vieira. Milão abrindo espaço para marcas ibéricas de porte médio é sinal de um calendário que precisa de renovação e sabe disso. Para o Brasil, é um dado concreto: a barreira de entrada no calendário europeu está mais permeável do que a narrativa de inacessibilidade sugere.',
-        ],
-      },
-      {
-        h2: 'Ofício e material como linguagem',
-        paragraphs: [
-          'A tese que Milão defende há décadas — e que a SS27 explicita ao escolher o tema do toque humano — é que material é argumento. Não decoração. Quando uma casa italiana investe em um tecido desenvolvido exclusivamente para a temporada, ela está construindo uma barreira competitiva que nenhuma campanha consegue fabricar depois.',
-          'Isso tem consequência direta na produção audiovisual. Uma campanha que precisa comunicar ofício não pode ser filmada como uma campanha que precisa comunicar velocidade. Muda a lente, muda a distância, muda o tempo de plano. Ofício exige proximidade e duração — o olho precisa de tempo para reconhecer a irregularidade que prova a mão humana.',
-          'Há um paradoxo produtivo aqui que vale nomear. Quanto mais a imagem sintética se torna acessível, mais valor a imagem comprovadamente física acumula. O gesto real — o fio puxado, a costura torta de propósito, a pele com textura — vira ativo escasso. Milão percebeu isso antes e está construindo posicionamento em cima disso.',
-          'Para marcas brasileiras, a oportunidade é desconfortavelmente óbvia. O Brasil tem material que a Europa não tem. Tem fibras, tem cor natural, tem técnicas de comunidades produtoras que não existem em nenhum outro lugar. O que falta não é matéria-prima. Falta a decisão editorial de tratar isso como centro da narrativa em vez de nota de rodapé no release de sustentabilidade.',
-        ],
-      },
-      {
-        h2: 'O ciclo de defasagem: como Milão chega ao Brasil',
-        paragraphs: [
-          'A defasagem tem etapas previsíveis. Semanas 1 a 4 após o desfile: circulação em imprensa especializada e nos perfis de criadores que acompanham o calendário. Meses 2 a 5: a informação entra nos moodboards de estúdios de criação e agências brasileiras, geralmente já filtrada por dois ou três intermediários. Meses 6 a 12: chega ao varejo premium nacional como produto. Meses 12 a 24: chega ao varejo de massa como interpretação.',
-          'O problema não é a defasagem em si — todo mercado periférico ao eixo europeu opera com atraso. O problema é o que se perde no caminho. O que atravessa o oceano com facilidade é a superfície: a cor, o corte, o volume. O que não atravessa é o raciocínio. E o raciocínio é a parte reutilizável.',
-          'Uma marca que copia o resultado compra uma peça com prazo de validade curto e nenhuma defensabilidade. Uma marca que entende o raciocínio — por que aquela casa decidiu mostrar ofício naquele momento, contra qual pressão de mercado, para qual público — consegue construir uma resposta própria, com material próprio, e chegar antes de todo mundo que estava esperando a tendência descer.',
-          'A defasagem só é problema para quem opera na lógica da cópia. Para quem opera na lógica da tradução, os doze meses de atraso são exatamente o tempo necessário para desenvolver material, testar produção e chegar ao mercado com algo que parece contemporâneo e é, na verdade, autoral.',
-        ],
-      },
-      {
-        h2: 'Da inspiração ao briefing: como a leitura vira campanha',
-        paragraphs: [
-          'Existe uma diferença técnica entre referência e argumento. Referência é uma imagem colada num moodboard. Argumento é uma frase que sobrevive à pergunta "por quê?" três vezes seguidas. A maior parte dos briefings de campanha de moda no Brasil é feita de referência. Poucos são feitos de argumento.',
-          'A tradução começa por uma pergunta simples aplicada a cada movimento observado em Milão: qual problema de percepção essa marca estava tentando resolver? Uma casa que volta a mostrar alfaiataria estruturada depois de três temporadas de fluidez não está mudando de gosto. Está corrigindo um posicionamento que ficou macio demais.',
-          'O segundo movimento é separar o que é código de casa do que é leitura de época. Código de casa não se copia: pertence ao arquivo daquela marca e usá-lo é confissão de ausência de identidade. Leitura de época se traduz: é a percepção compartilhada sobre o que o público está pronto para valorizar.',
-          'O terceiro movimento é converter isso em decisões de produção concretas. Se a leitura é ofício, o briefing precisa determinar duração de plano, tipo de lente, tratamento de textura, direção de elenco e — principalmente — o que não será feito. Campanha de moda com argumento tem lista de proibições. Campanha sem argumento tem lista de desejos.',
-          'Na Produtora da House Mazzutti, esse percurso tem nome interno: leitura, tese, tratamento, produção. Nenhuma câmera é ligada antes da tese estar escrita em uma frase. Quando a frase não sobrevive à leitura em voz alta, a campanha não sobreviveria ao mercado.',
-        ],
-      },
-      {
-        h2: 'Como uma produtora extrai valor da semana sem estar lá',
-        paragraphs: [
-          'Estar em Milão dá acesso a três coisas: o material real na mão, a reação da sala e as conversas de corredor. Todo o resto — imagem, escala, cor, corte, ritmo de coleção — está disponível a distância, em alta resolução, no mesmo dia. Reconhecer isso com honestidade é o primeiro passo para montar um método que funciona do Brasil.',
-          'O método começa por restrição. Sessenta desfiles são ruído. Escolha de cinco a sete casas que dialogam com o território da sua marca e acompanhe apenas essas, por três temporadas consecutivas. Leitura de uma temporada isolada produz tendência. Leitura de três temporadas seguidas produz direção. É a série que revela a intenção, nunca o ponto único.',
-          'O segundo passo é assistir ao desfile duas vezes com objetivos diferentes. A primeira passagem é sensorial: o que a coleção provoca, qual é o clima, o que fica na memória depois de fechar a tela. A segunda é analítica: quantas silhuetas, qual proporção entre peças estruturadas e fluidas, onde estão os materiais caros, o que abre e o que fecha o desfile.',
-          'O terceiro passo é documentar em formato reutilizável. Não moodboard. Um documento de três blocos: o que foi visto, o que isso resolve para aquela marca, o que disso é traduzível para o nosso contexto. Ao fim de três temporadas, o arquivo vale mais que qualquer viagem, porque contém raciocínio acumulado em vez de imagens soltas.',
-          'E há um quinto passo, que quase ninguém executa: revisitar as próprias previsões seis meses depois. O que a leitura acertou, o que errou, por quê. É esse retorno que transforma acompanhamento de calendário em competência instalada.',
-        ],
-      },
-      {
-        h2: 'O que separa quem traduz de quem copia',
-        paragraphs: [
-          'Cópia é rápida, barata e verificável. Por isso é tão popular. O diretor de marketing mostra a referência, o estúdio replica, todo mundo reconhece o resultado e ninguém é demitido. É um sistema desenhado para minimizar risco de carreira, não para construir marca.',
-          'Tradução é lenta, exige repertório e produz resultado que ninguém consegue comparar de imediato. Por isso é rara. Ela pede que alguém na mesa assuma uma posição e a defenda antes de ter prova.',
-          'A prova prática é simples. Coloque a campanha da sua marca ao lado da campanha da referência que a inspirou. Se a sua parece uma versão com menos orçamento, foi cópia. Se as duas parecem responder à mesma pergunta de maneiras diferentes, foi tradução.',
-          'A pergunta de fundo não é estética, é de reputação. Marca que copia constrói percepção de seguidora, e percepção de seguidora rebaixa preço. Marca que traduz constrói percepção de autoridade, e autoridade sustenta margem.',
-        ],
-      },
-      {
-        h2: 'A janela brasileira: setembro de 2026 em diante',
-        paragraphs: [
-          'O calendário brasileiro de campanhas de verão fecha entre outubro e dezembro. Isso significa que a leitura de Milão SS27 chega no momento exato em que decisões de investimento estão sendo tomadas para o ciclo seguinte.',
-          'Marcas premium nacionais que operam com produção própria têm uma vantagem que raramente exploram: ciclo curto de desenvolvimento. Enquanto a casa europeia leva de seis a nove meses entre passarela e loja, uma operação brasileira média consegue prototipar em semanas.',
-          'O tema escolhido para a abertura de Milão — o toque humano diante da tecnologia — não é uma frase decorativa. É o enquadramento sob o qual o luxo europeu vai se defender nos próximos anos. Marcas brasileiras que ainda estão discutindo se devem ou não usar imagem gerada por máquina estão respondendo à pergunta errada.',
-          'Em 28 de setembro, quando a semana fechar, o feed vai estar cheio das mesmas quinze imagens. Em outubro, elas terão sumido. O que vai sobrar é o que alguém teve o trabalho de escrever, comparar e transformar em decisão. Sobra pouco. E é no pouco que sobra que a diferença competitiva se instala.',
-        ],
-      },
-    ],
-    faq: [
-      {
-        q: 'Quando as leituras de Milão chegam ao mercado brasileiro?',
-        a: 'Em quatro ondas previsíveis. Nas primeiras quatro semanas, a informação circula em imprensa especializada e entre criadores. Entre o segundo e o quinto mês, entra nos moodboards de estúdios e agências brasileiras. Entre seis e doze meses, aparece no varejo premium como produto. Entre doze e vinte e quatro meses, chega ao varejo de massa como interpretação. Marcas que trabalham a leitura na primeira onda chegam ao mercado com proposta autoral antes que a referência esteja saturada.',
-      },
-      {
-        q: 'Como usar uma semana de moda para melhorar o briefing de campanha?',
-        a: 'Comece separando código de casa de leitura de época. Código de casa pertence ao arquivo de uma marca específica. Leitura de época é traduzível. Depois, converta em decisões concretas: duração de plano, tipo de lente, tratamento de textura e uma lista do que não será feito. Briefing com argumento tem restrições declaradas; briefing sem argumento tem apenas uma lista de desejos.',
-      },
-      {
-        q: 'Vale ir a Milão pessoalmente ou acompanhar à distância resolve?',
-        a: 'A presença física dá acesso a três coisas: o material real na mão, a reação da sala e as conversas de corredor. Escala, cor e ritmo de coleção estão disponíveis a distância no mesmo dia. Para a maioria das marcas brasileiras, o retorno de investir em disciplina de leitura — cinco a sete casas por três temporadas seguidas, com documento analítico por casa — supera o retorno de uma viagem isolada.',
-      },
-      {
-        q: 'Qual é o erro mais comum de marcas brasileiras diante de referências internacionais?',
-        a: 'Importar o resultado sem importar o raciocínio. O que atravessa o oceano com facilidade é a superfície: a cor, o corte, o volume. O raciocínio é a parte reutilizável, porque funciona com material brasileiro e público brasileiro. O teste é direto: coloque sua campanha ao lado da referência. Se a sua parece uma versão com menos orçamento, houve cópia. Se as duas parecem responder à mesma pergunta por caminhos distintos, houve tradução.',
-      },
-    ],
-    conclusao: 'Milão SS27 vai durar sete dias e produzir alguns milhares de imagens. Quase todas terão desaparecido até novembro. O que permanece nunca é a imagem — é o critério de quem soube olhar. Marca não se constrói assistindo ao que os outros mostram. Constrói-se decidindo o que você tem a mostrar, e por quê. A Produtora da House Mazzutti trabalha exatamente nessa passagem: da leitura ao argumento, do argumento à campanha. Se a sua marca está montando o ciclo de verão e ainda não tem a tese escrita em uma frase, essa é a conversa. Conheça o trabalho da Produtora em housemazzutti.com.',
-  },
-
   'ai-producao-audiovisual-o-que-mudou': {
     slug: 'ai-producao-audiovisual-o-que-mudou',
     titulo: 'IA na produção audiovisual: o que realmente mudou',
@@ -6162,7 +5703,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'direção criativa', 'produtora de vídeo publicitário', 'pré-produção virtual',
       'custo de produção audiovisual', 'narrativa de marca', 'estratégia antes de estética',
     ],
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/pous-campanha-imagem-ia-house-mazzutti-capa.webp',
+      alt: 'Imagem de campanha da marca POUS: modelo de conjunto claro caminhando na rua',
+      caption: 'POUS · imagem de campanha House Mazzutti'
+    },
     interior: [],
     citacao: 'A IA não tornou a produção mais barata. Ela tornou a mediocridade mais rápida — e a direção, mais cara.',
     respostaDireta: 'A inteligência artificial na produção audiovisual deslocou o custo, não reduziu: tarefas técnicas de alta repetição ficaram acessíveis, mas a direção criativa ficou mais cara porque virou o único lugar onde ainda existe diferença entre uma marca e outra. Ferramentas de IA cobrem pré-produção assistida, rotoscopia, finalização básica e geração de referência visual — mas não substituem a decisão sobre o que filmar, para quem e com qual tese. A Produtora House Mazzutti usa IA como acelerador de operação, nunca como substituto de direção.',
@@ -6365,8 +5910,8 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
 
   'marcas-brasileiras-ponto-de-vista-proprio': {
     slug: 'marcas-brasileiras-ponto-de-vista-proprio',
-    titulo: 'Marcas brasileiras precisam de ponto de vista',
-    metaTitle: 'Marcas brasileiras precisam de ponto de vista | House Mazzutti',
+    titulo: 'Posicionamento das marcas brasileiras: por que ter ponto de vista é o que diferencia',
+    metaTitle: 'Posicionamento de marcas brasileiras: o valor do ponto de vista | House Mazzutti',
     metaDescription: 'Ângelo Mazzutti sobre o maior problema das marcas brasileiras: a recusa de ter opinião. O custo real de não ter ponto de vista próprio.',
     data: 'Setembro 2026',
     categoria: 'Agência — Branding',
@@ -6375,7 +5920,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'branding estratégico', 'estrategista de marcas', 'direção criativa',
       'narrativa de marca', 'construção de autoridade', 'Ângelo Mazzutti',
     ],
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/posicionamento-marcas-brasileiras-lupa-agulha-house-mazzutti-capa.webp',
+      alt: 'Olho ampliado por uma lupa observando uma agulha sobre tecido metálico',
+      caption: 'Ponto de vista é detalhe · House Mazzutti',
+    },
     interior: [],
     citacao: 'Marca sem opinião não é neutra. É invisível com boa apresentação.',
     respostaDireta: 'Ponto de vista de marca é a resposta que ela dá a uma pergunta não dita: como as coisas deveriam ser no seu território? Não é slogan nem missão — é uma posição sobre o mundo, sustentada por decisões visíveis de produto, comunicação e parceria. Marcas brasileiras que não têm ponto de vista dependem de padrão externo para existir; quando esse padrão muda, elas somem. Ter opinião não é ser polêmico: é ser coerente o suficiente para que metade das decisões de marca se resolvam sozinhas, sem reunião.',
@@ -7411,8 +6960,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'book fotográfico São Paulo', 'book de modelo', 'direção de fotografia para book',
     ],
     data: 'Agosto 2026',
-    cover: null,
-    interior: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/book-preparacao-maquiagem-monitor-house-mazzutti-capa.webp',
+      alt: 'Bastidor de book fotográfico: maquiagem antes do clique e modelo vista no monitor da câmera',
+      caption: 'Preparação de book · Studio House Mazzutti',
+    },
+    interior: [
+      {
+        src: '/images/blog/capas-2026-12/book-preparacao-direcao-pose-house-mazzutti.webp',
+        alt: 'Direção de pose durante book fotográfico em estúdio',
+        caption: 'Direção de pose no set',
+      },
+      {
+        src: '/images/blog/capas-2026-12/book-preparacao-cabelo-camarim-house-mazzutti.webp',
+        alt: 'Modelo no camarim durante a preparação de cabelo para o book',
+        caption: 'Camarim · cabelo antes do set',
+      },
+    ],
     respostaDireta: 'Preparar-se para um book fotográfico profissional envolve seis frentes: definir o objetivo do book e o mercado que ele precisa atender, montar de três a cinco looks com variação de silhueta e paleta, cuidar de pele e cabelo na semana anterior (sem procedimentos novos), dormir bem e chegar hidratado, levar um kit de apoio com peças extras e documentos, e entender que a direção durante a sessão conduz pose, olhar e ritmo. A seleção e o retoque vêm depois, com curadoria feita a quatro mãos.',
     intro: 'Quase todo book que não funciona falha antes da primeira foto. Não por falta de câmera, luz ou talento diante da lente, mas por falta de decisão: ninguém definiu para que aquele material existe. Um book é uma peça de comunicação — tem destinatário, contexto de leitura e objetivo. Quando isso está claro, a sessão vira execução tranquila. Quando não está, o dia inteiro é gasto tentando descobrir no set o que deveria ter sido resolvido numa conversa de vinte minutos. Este guia percorre tudo que precisa acontecer antes, durante e depois da sua sessão.',
     sections: [
@@ -7507,8 +7071,23 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'ensaio fotográfico São Paulo', 'direção criativa em ensaio', 'como se preparar para um ensaio',
     ],
     data: 'Agosto 2026',
-    cover: null,
-    interior: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/ensaio-feminino-bastidor-sessao-house-mazzutti-capa.webp',
+      alt: 'Bastidores de ensaio fotográfico feminino: modelo de rosa com faixa de aniversário e modelo de óculos escuros diante da câmera',
+      caption: 'Ensaio feminino · Studio House Mazzutti',
+    },
+    interior: [
+      {
+        src: '/images/blog/capas-2026-12/ensaio-feminino-equipe-set-house-mazzutti.webp',
+        alt: 'Equipe ajusta cabelo e figurino da modelo durante ensaio fotográfico feminino',
+        caption: 'Equipe em set · ajustes antes do clique',
+      },
+      {
+        src: '/images/blog/capas-2026-12/ensaio-feminino-bastidor-estudio-house-mazzutti.webp',
+        alt: 'Bastidor de ensaio fotográfico feminino em estúdio com fundo branco',
+        caption: 'Bastidor no estúdio',
+      },
+    ],
     respostaDireta: 'Um ensaio fotográfico feminino é uma sessão de propósito expressivo — existe para registrar um momento, uma fase ou uma forma de se ver — enquanto o book tem função profissional e de mercado. Os formatos mais procurados são o artístico, o sensual, o de gestante e o de debutante. A sessão dura em média de duas a quatro horas, começa por uma conversa de intenção, é conduzida por direção ativa em blocos de look, e termina com curadoria e retoque que preservam identidade. A entrega costuma reunir de vinte a quarenta imagens tratadas.',
     intro: 'Existe um momento na maior parte dos ensaios em que a mulher diante da câmera para de checar se está bonita e começa a se ver. Costuma acontecer entre o segundo e o terceiro bloco de fotos, depois que o corpo entendeu o ritmo e antes que o cansaço chegue. Todo o resto do trabalho — luz, roupa, locação, direção — existe para que esse momento aconteça e seja registrado. Este texto explica o que acontece antes, durante e depois de um ensaio feminino, para que você chegue sabendo o que esperar e possa usar o tempo da sessão no que ele tem de melhor.',
     sections: [
@@ -7710,7 +7289,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'assessoria de imprensa São Paulo', 'quanto custa assessoria de imprensa', 'RP para founders',
     ],
     data: 'Agosto 2026',
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/assessoria-de-imprensa-o-que-e-capa-tipografica-house-mazzutti.webp',
+      alt: 'Capa tipográfica: assessoria de imprensa, o que é, o que faz e que resultado entrega',
+      caption: 'Guia de RP · House Mazzutti',
+    },
     interior: null,
     respostaDireta: 'Assessoria de imprensa é o trabalho de construir e administrar a relação entre uma marca e a imprensa, para que ela apareça em veículos jornalísticos por mérito editorial, não por compra de espaço. Na prática, uma agência de RP constrói narrativa, produz releases, sugere pautas a jornalistas, articula entrevistas e presença em eventos, prepara porta-vozes e gerencia crise. O resultado não é alcance imediato: é autoridade, prova social verificável, presença em buscas e percepção de marca que a mídia paga não consegue comprar.',
     intro: 'Existe uma diferença silenciosa entre uma marca que aparece e uma marca que é citada. A primeira paga por espaço, controla a mensagem e some quando o orçamento acaba. A segunda é procurada por um jornalista porque tem algo a dizer, e aquilo que ela diz fica registrado, indexado e disponível para quem pesquisar o nome dela daqui a três anos. Assessoria de imprensa é o ofício de fazer a segunda coisa acontecer com método, não por sorte. Vale entender o que ela é de fato, o que ela faz no dia a dia e em que momento contratar deixa de ser vaidade e passa a ser decisão de negócio.',
@@ -7909,7 +7492,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'estratégia de marketing para marcas de luxo', 'autoridade de marca', 'custo de aquisição de cliente',
     ],
     data: 'Agosto 2026',
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/rp-vs-trafego-pago-capa-tipografica-house-mazzutti.webp',
+      alt: 'Capa tipográfica: RP vs tráfego pago, qual investir primeiro',
+      caption: 'Guia de RP · House Mazzutti',
+    },
     interior: null,
     respostaDireta: 'Não existe resposta única: RP e tráfego pago resolvem problemas diferentes. Tráfego pago entrega alcance imediato, previsível e mensurável, e faz sentido quando a marca já tem oferta clara, página que converte e algo verificável a dizer sobre si. RP entrega autoridade, validação de terceiros e presença duradoura em buscas, e faz sentido quando a marca é desconhecida, vende ticket alto ou depende de percepção para sustentar preço. Na prática, marcas de ticket alto começam por RP e depois amplificam com mídia; marcas de conversão direta e ticket baixo fazem o inverso.',
     intro: 'A pergunta chega quase sempre no mesmo formato: tenho uma verba limitada, coloco em anúncio ou em assessoria de imprensa? Quem responde rápido está vendendo alguma coisa. A resposta honesta depende de três variáveis — o estágio da marca, o ticket do que ela vende e o quanto a decisão de compra depende de confiança. Vale entender o que cada frente realmente entrega, por que os prazos delas são incompatíveis por natureza e como decidir sem apostar tudo no lado errado.',
@@ -8273,7 +7860,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'criação de site profissional', 'autoridade de marca no digital', 'arquitetura de site',
     ],
     data: 'Agosto 2026',
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/site-institucional-ou-landing-page-capa-tipografica-house-mazzutti.webp',
+      alt: 'Capa tipográfica: site institucional ou landing page, qual escolher',
+      caption: 'Guia de web · House Mazzutti',
+    },
     interior: null,
     respostaDireta: 'Site institucional e landing page resolvem problemas diferentes. O site institucional é a casa da marca: sustenta autoridade, organiza serviços, alimenta busca orgânica e responde a quem pesquisa o nome da empresa antes de decidir. A landing page é uma página única, sem distração, desenhada para uma conversão específica dentro de uma campanha com prazo. Marca que vende ticket alto ou depende de percepção precisa de site institucional como base e usa landing pages como extensões táticas. Ter apenas landing page funciona no começo e vira teto quando a marca cresce.',
     intro: 'A pergunta aparece quase sempre no momento errado: a campanha já foi aprovada, a verba de mídia já está reservada e alguém pergunta se vale fazer um site inteiro ou só uma página de conversão. A escolha, nesse ponto, já não é técnica — é a consequência de uma decisão de posicionamento que ninguém tomou antes. Vale entender o que cada estrutura faz, o que ela não faz e por que a maioria das marcas descobre a diferença tarde demais.',
@@ -8366,7 +7957,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'meta description SEO', 'schema markup', 'Search Console indexação',
     ],
     data: 'Agosto 2026',
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/site-nao-aparece-no-google-capa-tipografica-house-mazzutti.webp',
+      alt: 'Capa tipográfica: por que seu site não aparece no Google e como resolver',
+      caption: 'Guia de SEO · House Mazzutti',
+    },
     interior: null,
     respostaDireta: 'Um site não aparece no Google por seis causas principais: não foi indexado (o Google não encontrou ou foi bloqueado por robots.txt ou noindex), carrega devagar demais e falha em Core Web Vitals, não funciona bem no celular, tem conteúdo raso ou duplicado, não recebe nenhum link externo, ou está sem meta tags e dados estruturados. O primeiro passo é sempre verificar a indexação no Google Search Console: sem indexação, nenhuma otimização de conteúdo produz efeito.',
     intro: 'A frase chega quase sempre no mesmo tom de indignação: o site ficou pronto há três meses e não aparece em lugar nenhum. Na maioria dos casos, o problema não é de conteúdo nem de concorrência — é que o Google literalmente nunca leu aquele site, ou leu e concluiu que não havia nada que valesse mostrar. As causas são poucas, conhecidas e quase todas verificáveis em uma tarde. O que costuma faltar é ordem de diagnóstico.',
@@ -8461,7 +8056,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
       'desenvolvimento web moderno', 'React para sites institucionais', 'performance de site',
     ],
     data: 'Agosto 2026',
-    cover: null,
+    cover: {
+      src: '/images/blog/capas-2026-12/next-js-marcas-modernas-capa-tipografica-house-mazzutti.webp',
+      alt: 'Capa tipográfica: o que é Next.js e por que marcas modernas estão migrando',
+      caption: 'Guia de web · House Mazzutti',
+    },
     interior: null,
     respostaDireta: 'Next.js é uma tecnologia de construção de sites que entrega páginas já prontas ao navegador, em vez de montá-las no dispositivo do visitante. Na prática, isso significa carregamento mais rápido, melhor leitura pelo Google e capacidade de escalar sem travar. Supera plataformas tradicionais como WordPress em velocidade, segurança e controle técnico, mas exige equipe de desenvolvimento — não é editável por arrastar blocos. Faz sentido para marcas que dependem de performance, busca orgânica ou de uma experiência sob medida.',
     intro: 'Toda vez que uma marca pede um site novo, alguém menciona Next.js — em geral com um entusiasmo técnico que não explica nada a quem vai pagar a conta. A pergunta legítima do dono da marca não é como a tecnologia funciona por dentro, mas o que ela muda: o site carrega mais rápido, aparece melhor no Google, custa mais para manter? Vale responder isso em português, sem vocabulário de bastidor.',
@@ -8556,7 +8155,11 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     'marca de moda brasileira',
     'estrategista de marcas',
   ],
-  cover: null,
+  cover: {
+    src: '/images/blog/capas-2026-12/reserva-spfw-branding-territorio-house-mazzutti-capa.webp',
+    alt: 'Capa tipográfica Reserva no SPFW: quando a marca deixa de vender produto e passa a declarar território',
+    caption: 'Análise de branding · House Mazzutti'
+  },
   interior: [],
   citacao: 'Marca de moda não se prova na vitrine. Se prova no lugar que ela ocupa quando ninguém está comprando.',
   intro: 'A Reserva não foi ao São Paulo Fashion Week para vender roupa. Foi para declarar território. E essa diferença — entre vender e declarar — é o que separa uma marca de moda que cresce de uma marca de moda que apenas gira estoque. O caso merece leitura estratégica, não aplauso.',
@@ -8784,277 +8387,6 @@ Marca bonita chama atenção. Marca dirigida constrói memória. Só uma das dua
     }
   ],
   conclusao: 'São Paulo não é o melhor lugar do Brasil por decreto. É o lugar onde a cadeia inteira cabe em um raio curto — talento, cliente, execução, distribuição e crítica. Para marcas com ambição nacional, isso deixa de ser preferência e passa a ser variável de projeto. A House Mazzutti nasceu dentro desse eixo, entre Consolação, Jardins e Pinheiros, reunindo agência, studio, produtora, academy e comunidade sob a mesma direção estratégica. Se a sua marca precisa decidir onde estar — ou o que fazer com o fato de já estar aqui —, essa é uma conversa que vale ter pessoalmente.'
-},
-
-  'dupes-masstige-o-que-editorial-moda-espera': {
-  slug: 'dupes-masstige-o-que-editorial-moda-espera',
-  titulo: 'Dupes e masstige mudaram o editorial de moda',
-  metaTitle: 'Dupes e masstige no editorial de moda | House Mazzutti',
-  metaDescription: 'Dupes e masstige democratizaram a estética de luxo. O que separa premium de acessível hoje não é imagem — é narrativa de marca. Uma leitura estratégica.',
-  data: 'Outubro 2026',
-  categoria: 'Agência — Branding',
-  cluster: 'agencia',
-  respostaDireta: 'Dupes e masstige democratizaram a estética de luxo: a consumidora aprendeu a reconhecer a superfície do premium sem precisar comprá-la. O efeito é que imagem bonita deixou de ser vantagem competitiva — e o que diferencia uma marca premium hoje é narrativa, não visual. Para o editorial de moda, isso muda o briefing: a campanha precisa carregar ponto de vista, origem e critério, não apenas produção caprichada. Marcas premium respondem ao movimento aprofundando história e coerência de marca, não se rebaixando ao preço nem subindo o acabamento.',
-  keywords: [
-    'dupes',
-    'masstige',
-    'branding estratégico',
-    'posicionamento de marca',
-    'editorial de moda',
-    'narrativa de marca',
-    'direção criativa',
-    'construção de autoridade',
-    'estrategista de marcas',
-    'percepção de luxo',
-    'produção de campanha de moda',
-    'marca premium'
-  ],
-  cover: null,
-  interior: [],
-  citacao: 'Quando todo mundo consegue a mesma imagem, a imagem para de decidir. O que decide é a história que sobra depois que a foto passa.',
-  intro: 'A consumidora de moda aprendeu a reconhecer a estética de luxo sem precisar comprá-la. Dupes e masstige entregaram a superfície — e devolveram ao mercado uma pergunta que o editorial vinha evitando: se a imagem não diferencia mais, o que diferencia? Esta é uma leitura sobre o que muda no posicionamento de marca, na direção criativa e no briefing de campanha quando o visual deixa de ser vantagem competitiva.',
-  sections: [
-    {
-      h2: 'O que são dupes e masstige — e por que cresceram tanto',
-      paragraphs: [
-        'Dupe é o produto que reproduz deliberadamente a experiência sensorial de um item de referência sem reproduzir sua marca. Não é falsificação. Não carrega logo alheio, não simula etiqueta, não mente sobre origem. Ele copia a fórmula, o acabamento, a silhueta, a nota olfativa, a paleta — e assume, com naturalidade, que a pessoa que compra sabe exatamente o que está comprando.',
-        'Masstige é o degrau acima: marcas que operam na faixa média-alta com códigos estéticos emprestados do luxo. Embalagem sóbria, tipografia serifada, campanha em filme, casting editorial, direção de arte contida. O produto custa uma fração do premium e se apresenta com a mesma gramática visual.',
-        'Os números pararam de ser marginais. O mercado global de dupes de beleza foi avaliado em cerca de 4,1 bilhões de dólares em 2025, com projeção próxima de 4,6 bilhões em 2026 e crescimento composto de dois dígitos até a próxima década. No varejo americano, 58% das consumidoras declaram já ter comprado um dupe em vestuário, beleza ou calçado.',
-        'O dado que reorganiza a leitura é outro. Cerca de 70% das compradoras de beleza escolhem o dupe mesmo tendo condição de comprar o original. Isso encerra a explicação fácil. Não é restrição orçamentária. É escolha informada.',
-        'O que sustenta esse comportamento é uma competência nova: a consumidora desenvolveu leitura técnica de produto. Ela compara listas de ingredientes, identifica o fornecedor comum, reconhece a mesma fábrica em duas etiquetas diferentes, sabe qual porcentagem do preço final é matéria-prima e qual é posicionamento. Comprar o dupe virou demonstração de inteligência de consumo, não confissão de limite.',
-        'E há um segundo motor, cultural. A descoberta do dupe é prazerosa. Encontrar, comparar, provar e contar tem estrutura de caça — e a caça é socialmente compartilhável de um jeito que a compra do original não é. O original é resultado. O dupe é história.',
-        'Nenhuma dessas observações carrega juízo. Não existe consumo mais nobre que outro nesta leitura. Existe um mercado que mudou de forma e marcas que ainda operam com o mapa antigo.'
-      ]
-    },
-    {
-      h2: 'O que aconteceu com a percepção de luxo quando o visual se democratizou',
-      paragraphs: [
-        'Durante décadas, a estética funcionou como barreira de entrada. Produzir uma imagem de luxo custava caro — equipe, locação, luz, revelação, veiculação, espaço editorial pago em revista de circulação restrita. O custo da imagem protegia o território simbólico da marca premium tanto quanto o preço do produto protegia o território comercial.',
-        'Essa barreira caiu por três frentes ao mesmo tempo. A produção ficou acessível: câmera, tratamento e direção de arte de nível editorial hoje cabem em orçamentos que antes comprariam uma diária de assistente. A distribuição ficou gratuita: qualquer marca alcança a mesma retina que a maison alcança, no mesmo formato vertical, na mesma rolagem. E o repertório visual do luxo foi documentado, catalogado e ensinado publicamente — a linguagem virou domínio comum.',
-        'O efeito é direto. A marca de mil e a marca de cem publicam imagens visualmente indistinguíveis. Mesmo enquadramento, mesma temperatura de cor, mesma modelo de perfil contra parede de concreto, mesma tipografia. A superfície convergiu.',
-        'Quando a superfície converge, o sinal que ela emitia perde valor. O signo visual de luxo deixou de comprovar luxo — ele passou a comprovar apenas competência de direção de arte. E competência de direção de arte é contratável por qualquer um.',
-        'A consequência estratégica costuma ser mal interpretada. Marcas premium concluem que precisam produzir imagem ainda mais elaborada para reconquistar distância. É a resposta errada, e é cara. Elevar a produção dentro de uma linguagem saturada gera diferença marginal percebida — a consumidora já viu aquela sofisticação e já sabe que ela é replicável.',
-        'O luxo não perdeu valor. Perdeu o monopólio de um conjunto específico de códigos. Isso é diferente, e é reversível — mas não por meio de imagem.',
-        'A pergunta que reorganiza o posicionamento de marca não é "como parecer mais caro". É "o que continua verdadeiro sobre esta marca depois que qualquer pessoa consegue reproduzir sua aparência".'
-      ]
-    },
-    {
-      h2: 'O que a nova consumidora espera do editorial de moda agora',
-      paragraphs: [
-        'A primeira mudança é de contrato. O editorial de moda funcionava por revelação: mostrava algo que a leitora não teria visto de outro modo. Esse valor evaporou. Ela já viu. Viu antes, viu de vários ângulos, viu no corpo de gente parecida com ela, viu o preço e viu a alternativa.',
-        'O que ela espera agora é leitura, não exibição. Ela quer entender por que aquela peça existe naquele momento, o que ela resolve, de onde vem a forma, quem decidiu aquilo e com base em quê. Editorial que apenas apresenta produto bonito compete diretamente com a rolagem gratuita — e perde.',
-        'A segunda expectativa é honestidade material. A consumidora que compara fórmula e fornecedor não aceita mais adjetivo como prova. "Sofisticado" não sustenta preço. Gramatura sustenta. Origem do fio sustenta. Tempo de curtimento sustenta. Nome do ateliê sustenta. O editorial que se recusa a entrar no concreto soa como defesa, e defesa lê como fraqueza.',
-        'A terceira é reconhecimento do contexto. Fingir que o mercado de dupes não existe produz uma peça que parece deslocada no tempo. A leitora sabe que a alternativa está a dois toques de distância. Uma narrativa de marca construída como se essa alternativa não existisse perde credibilidade antes do terceiro parágrafo.',
-        'A quarta expectativa é a mais exigente: posição. Editorial neutro virou ruído. Em um ambiente onde a imagem é abundante e a informação é abundante, o que escasseia é critério — alguém disposto a dizer o que vale, o que não vale, e por quê. Autoridade hoje se constrói assumindo risco de opinião, não acumulando produção.',
-        'Há uma quinta, silenciosa: coerência ao longo do tempo. A consumidora não avalia uma peça isolada. Ela avalia o histórico. Uma marca que muda de discurso a cada estação lê como oportunista, mesmo com direção criativa impecável em cada estação individualmente.',
-        'Somadas, essas expectativas descrevem uma leitora mais sofisticada do que o editorial de moda tem tratado. Ela não quer ser convencida. Quer material para decidir.'
-      ]
-    },
-    {
-      h2: 'Como marcas premium respondem ao movimento sem se rebaixar',
-      paragraphs: [
-        'A primeira reação comum é ignorar. Manter a comunicação como sempre foi, apostar que o público de topo não se move. Funciona por um tempo e falha por baixo: a base de entrada da marca — a cliente que compra a primeira peça e talvez se torne cliente de longo prazo — migra primeiro, e essa migração só aparece no relatório dois anos depois.',
-        'A segunda reação é atacar. Campanha institucional sobre autenticidade, textos sobre o valor do original, insinuação moral sobre quem compra alternativa. Essa resposta tem um problema estrutural: ela transforma a própria consumidora em antagonista. Nenhuma marca ganha posicionamento acusando quem compra.',
-        'A terceira é diluir. Lançar linha de entrada, comprimir preço, aproximar-se do masstige por conta própria. Às vezes é decisão comercial legítima. Quase sempre é decisão de posicionamento perigosa, porque colapsa a distância simbólica que justificava o preço da linha principal.',
-        'A resposta que sustenta é outra, e é menos confortável: deslocar o eixo da disputa. Se a comparação acontece no terreno visual, a marca premium empata — e empate, no premium, é derrota, porque a diferença de preço fica sem justificativa. A tarefa estratégica é mover a comparação para um terreno onde o dupe estruturalmente não compete.',
-        'Esses terrenos existem e são concretos. Tempo — trajetória, arquivo, continuidade de forma ao longo de décadas. Autoria — nome, mão, decisão criativa rastreável a uma pessoa. Processo — o que acontece entre matéria-prima e produto, e quanto disso é irredutível. Consequência — o que a marca faz com o dinheiro que cobra a mais, e quem depende disso.',
-        'Nenhum desses eixos é replicável por preço. Um dupe pode reproduzir a silhueta em três meses. Não pode reproduzir trinta anos de arquivo, nem um nome que assinou a decisão, nem uma cadeia produtiva construída em relação.',
-        'A execução disso não é campanha institucional. É reconstrução do que a marca fala em toda superfície — do release ao texto de e-commerce, da legenda ao vídeo de bastidor. Posicionamento de marca não se anuncia. Se demonstra, repetidamente, até virar leitura consolidada.'
-      ]
-    },
-    {
-      h2: 'Narrativa como diferencial quando a estética não diferencia',
-      paragraphs: [
-        'Há uma confusão útil de desfazer. Narrativa não é o texto que acompanha a imagem. Narrativa é a estrutura de sentido que organiza por que a marca existe, o que ela recusa, o que ela escolhe e o que ela sustenta ao longo do tempo. A imagem é uma das evidências dessa estrutura — não a estrutura.',
-        'Marcas que operam só na estética têm um teto previsível: chegam até onde a produção alcança e param. Marcas que operam em narrativa acumulam. Cada peça deposita significado sobre a anterior, e o conjunto vale mais que a soma — porque cria expectativa, e expectativa é a matéria da reputação.',
-        'A diferença aparece com clareza em um teste simples. Retire o logo de uma campanha. Se ainda dá para identificar a marca pela leitura de mundo que a peça carrega, existe narrativa. Se não dá, existe produção — e produção é a única coisa que o masstige já consegue igualar.',
-        'Narrativa forte tem quatro componentes verificáveis. Uma tese sobre o mundo, que a marca defende mesmo quando é impopular. Um conjunto de recusas explícitas, porque marca sem recusa não tem contorno. Uma origem concreta, com nome, lugar e data. E uma consequência visível, algo que muda no mundo porque aquela marca opera.',
-        'O masstige raramente constrói os quatro. Ele constrói o terceiro por empréstimo e o primeiro por eco. Isso não é fraqueza dele — é a natureza do modelo, que compete em acesso e velocidade, não em profundidade simbólica. Reconhecer isso é o que permite competir sem desprezar.',
-        'A implicação prática para direção criativa é significativa. O trabalho deixa de começar no moodboard e passa a começar na tese. Referência visual sem tese produz peça bonita e substituível. Tese sem referência visual produz manifesto que ninguém lê. As duas juntas produzem território.',
-        'Construção de autoridade, aqui, não é volume de publicação. É densidade de posição sustentada no tempo, em superfícies coerentes entre si.'
-      ]
-    },
-    {
-      h2: 'O impacto na produção de campanha: o que muda no briefing',
-      paragraphs: [
-        'O briefing de campanha de moda tradicional pergunta: qual o produto, qual a estação, qual a referência visual, qual o casting, qual a locação. Todas essas perguntas continuam válidas e nenhuma delas é mais suficiente, porque todas são respondíveis por qualquer concorrente com o mesmo orçamento.',
-        'A primeira pergunta que passa a ser obrigatória é: o que nesta campanha não pode ser reproduzido por alguém que copie a imagem? Se a resposta for "nada", a campanha está pronta para ser duplicada em quatro semanas e o investimento vira patrimônio de outro.',
-        'A segunda: qual é o argumento? Não o conceito criativo — o argumento. O que a peça afirma sobre moda, sobre corpo, sobre tempo, sobre trabalho. Campanhas sem argumento envelhecem em uma estação. Campanhas com argumento permanecem citáveis.',
-        'A terceira: onde está o concreto? Toda campanha premium precisa carregar ao menos um elemento verificável — um processo mostrado, uma pessoa nomeada, um número real, um material com origem declarada. O concreto é o que sobrevive ao ceticismo de uma consumidora treinada em comparar fichas técnicas.',
-        'A quarta muda a economia da produção: qual o valor de arquivo desta imagem? Uma campanha que só serve à estação atual tem custo integral. Uma campanha construída como acervo — fotografia que continua utilizável em três anos, que documenta processo, que constrói repertório proprietário — tem custo amortizado e função de reputação.',
-        'Muda também a estrutura de entrega. Em vez de uma peça-mãe e recortes, o modelo que sustenta narrativa é um sistema: a peça principal, os documentos de processo, o texto autoral de quem assina, o registro de bastidor, a leitura de mercado que contextualiza a decisão criativa. Cinco superfícies com a mesma tese, não cinco formatos da mesma foto.',
-        'E muda quem senta na mesa de abertura. Briefing que começa em produção produz imagem. Briefing que começa em estratégia produz posição — e imagem como consequência. A ordem não é detalhe operacional. É o que separa marca premium de marca cara.',
-        'Nada disso encarece necessariamente a produção. Redistribui o orçamento: menos volume de peças, mais densidade por peça, mais horas de leitura antes da primeira diária.'
-      ]
-    },
-    {
-      h2: 'O que o masstige ensina a quem vende premium',
-      paragraphs: [
-        'Vale inverter a leitura. O masstige não é apenas um problema competitivo — é um laboratório de comportamento com informação valiosa para quem opera no topo.',
-        'Ele ensina primeiro sobre clareza. Marcas masstige comunicam benefício com precisão quase industrial: o que a peça faz, com que material, por que aquele preço. O premium frequentemente comunica atmosfera e assume que a cliente completa o raciocínio sozinha. Ela não completa mais — ela compara.',
-        'Ensina sobre velocidade de leitura de mercado. O masstige identifica um padrão emergente e responde em semanas. O premium responde em temporadas. Não se trata de acelerar a criação — se trata de acelerar a conversa. A marca pode ter ciclo de produto longo e ciclo de narrativa curto.',
-        'Ensina sobre relação com a base. O masstige trata a compradora como interlocutora inteligente: mostra fórmula, admite limite, explica escolha. Esse tom construiu confiança rápido. Premium que mantém distância cerimonial sem entregar informação lê como opacidade, não como exclusividade.',
-        'E ensina sobre porta de entrada. Grande parte da cliente premium de amanhã está comprando masstige hoje e formando repertório com ele. Quem ignora essa formação perde o direito de disputar a próxima década de percepção.',
-        'A leitura que fica: o dupe não ameaça o luxo. Ameaça a versão do luxo que se sustentava apenas em aparência. Essa versão já vinha frágil — o dupe só acelerou a conta.'
-      ]
-    }
-  ],
-  faq: [
-    {
-      q: 'Uma marca premium deve ignorar o mercado de dupes?',
-      a: 'Ignorar é a resposta mais cara. Com 58% das compradoras já tendo adquirido um dupe e a maioria fazendo isso mesmo podendo pagar o original, a alternativa é parte permanente do repertório de decisão. A marca premium não precisa citar o dupe na comunicação — mas precisa construir posicionamento que responda à comparação que a consumidora já faz sozinha. Isso significa deslocar o argumento para terrenos não replicáveis: trajetória, autoria, processo e consequência. Silêncio estratégico funciona; desconhecimento, não.'
-    },
-    {
-      q: 'Como o editorial de moda se diferencia num mercado saturado de imagem?',
-      a: 'Deixando de competir por imagem. Quando qualquer marca produz visual de nível editorial, a diferenciação migra para leitura — a capacidade de explicar por que aquela peça existe, de onde vem a forma e o que a decisão criativa afirma sobre o momento. Editorial que apresenta produto compete com a rolagem gratuita e perde. Editorial que entrega critério, informação material verificável e posição assumida ocupa um espaço que a produção sozinha não alcança. O teste é direto: retire o logo e veja se a peça ainda identifica a marca.'
-    },
-    {
-      q: 'O que o masstige ensina sobre branding de luxo?',
-      a: 'Três coisas. Que clareza de benefício não rebaixa marca — a consumidora treinada em comparar fichas técnicas lê ambiguidade como fragilidade. Que ciclo de narrativa pode ser mais rápido que ciclo de produto, permitindo à marca participar da conversa de mercado sem acelerar a criação. E que a cliente premium de amanhã está formando repertório em masstige hoje, o que torna a construção de autoridade um trabalho de longo prazo, não de campanha. O masstige compete em acesso e velocidade; o luxo compete em profundidade simbólica — desde que a construa de fato.'
-    },
-    {
-      q: 'Investir mais em produção resolve a perda de diferenciação?',
-      a: 'Raramente. Elevar a produção dentro de uma linguagem visual já saturada gera diferença marginal percebida, porque a consumidora reconhece a sofisticação e sabe que ela é contratável. O ganho real vem da redistribuição do orçamento: menos peças, mais densidade por peça, mais horas de estratégia antes da primeira diária, e construção de acervo com valor de uso plurianual em vez de material descartado ao fim da estação.'
-    }
-  ],
-  conclusao: 'O mercado não ficou mais raso. Ficou mais informado — e público informado não se convence por aparência. A marca que continuar apostando que a imagem decide vai gastar cada vez mais para diferenciar cada vez menos. A que reconstruir a narrativa antes da produção descobre que a imagem volta a funcionar, porque passa a significar alguma coisa. Na Agência House Mazzutti, esse é o trabalho: posicionamento de marca antes de direção criativa, leitura antes de execução, território antes de campanha. Se a sua marca está competindo por estética num mercado onde a estética empatou, existe uma conversa a ter. Conheça o trabalho da House.'
-},
-
-  'sabrina-sato-marca-pessoal-posicionamento': {
-  slug: 'sabrina-sato-marca-pessoal-posicionamento',
-  titulo: 'Sabrina Sato: anatomia de uma marca pessoal',
-  metaTitle: 'Sabrina Sato e a construção de marca pessoal | House Mazzutti',
-  metaDescription: 'Análise estratégica do posicionamento de marca de Sabrina Sato: consistência, expansão de mercado e as lições para fundadores e executivos.',
-  data: 'Outubro 2026',
-  categoria: 'Agência — Branding',
-  cluster: 'agencia',
-  respostaDireta: 'Sabrina Sato costuma ser lida como fenômeno de popularidade quando deveria ser lida como arquitetura de marca. Três décadas de exposição sustentadas por decisões repetidas, território defendido e expansão sem diluição: há um núcleo de percepção que ela nunca muda, e é ele que permite transitar entre plataformas e mercados sem perder identidade. Para fundadores e executivos, a lição é que marca pessoal não se constrói com volume de aparições, e sim com consistência como sistema — o que se recusa a fazer define a marca tanto quanto o que se faz.',
-  keywords: [
-    'marca pessoal',
-    'posicionamento de marca',
-    'branding estratégico',
-    'Sabrina Sato marca pessoal',
-    'construção de autoridade',
-    'narrativa de marca',
-    'reputação executiva',
-    'estrategista de marcas',
-  ],
-  cover: null,
-  interior: [],
-  citacao: 'Marca pessoal não é o que você mostra. É o que continua verdadeiro quando ninguém está olhando.',
-  intro: 'Sabrina Sato é estudada como fenômeno de popularidade quando deveria ser estudada como arquitetura. Por trás de três décadas de exposição existe uma estrutura de percepção coerente — decisões repetidas, território defendido, expansão sem diluição. Este é o tipo de caso que fundadores e executivos deveriam ler com caderno aberto.',
-  sections: [
-    {
-      h2: 'O que Sabrina Sato construiu — além da fama',
-      paragraphs: [
-        'Fama é consequência. Marca é estrutura. A confusão entre as duas coisas é o erro mais caro do mercado brasileiro de reputação, e o caso Sabrina Sato existe justamente para desfazê-lo.',
-        'O Brasil produz notoriedade em volume industrial. Todo ano surgem nomes que ocupam o centro da conversa pública por seis, doze, dezoito meses. Quase nenhum deles atravessa a década seguinte com o mesmo capital de atenção. A diferença entre quem atravessa e quem evapora não é sorte nem talento isolado: é a existência ou ausência de um sistema de percepção.',
-        'Um sistema de percepção é o conjunto de decisões repetidas que ensinam o público a prever você. Não a prever o que você vai fazer — a prever quem você é enquanto faz. É isso que Sabrina construiu. Ao longo de mais de vinte anos de vida pública, os formatos mudaram, os canais mudaram, o país mudou, e a leitura que se faz dela permaneceu estável.',
-        'Essa estabilidade é o ativo. Ela é o que permite que uma marca de cosméticos, uma emissora, uma editora de moda e uma plataforma digital contratem a mesma pessoa esperando resultados diferentes e recebendo, em todos os casos, algo reconhecível. O contratante não está comprando alcance. Está comprando previsibilidade de percepção — o bem mais escasso do mercado de imagem.',
-        'Vale nomear o que está sendo construído: autoridade. Não a autoridade técnica de quem detém conhecimento especializado, mas a autoridade de território — a posição de quem se tornou a referência natural de uma categoria de percepção. Quando o mercado precisa de determinada energia, determinada leveza operada com profissionalismo, existe um nome que aparece primeiro. Isso não acontece por acaso, e não acontece rápido.',
-        'A leitura estratégica começa aqui: Sabrina Sato não é famosa por ser famosa. Ela é reconhecida porque construiu, com disciplina, um conjunto de sinais que o público aprendeu a decodificar sem esforço. Marca é economia cognitiva. Quem exige menos esforço de interpretação vence.',
-      ],
-    },
-    {
-      h2: 'A consistência como sistema: o que ela nunca muda',
-      paragraphs: [
-        'Toda marca forte tem um núcleo inegociável e uma periferia flexível. A força está exatamente na clareza dessa fronteira — saber o que pode mudar e o que jamais muda.',
-        'No caso analisado, o núcleo é composto por poucos elementos e todos eles são comportamentais, não estéticos. O primeiro é o registro emocional: alta energia, humor de si mesma, ausência de solenidade. Esse registro está presente em um programa de auditório, em uma capa de revista de moda e em uma entrevista corporativa. O contexto muda o volume; nunca muda a frequência.',
-        'O segundo elemento é a autoironia como mecanismo de defesa e de aproximação. Quem ri de si primeiro retira do outro a arma da crítica. Estrategicamente, isso funciona como um amortecedor reputacional: reduz a superfície de ataque e, ao mesmo tempo, cria intimidade com o público. É uma decisão de posicionamento, ainda que raramente descrita nesses termos.',
-        'O terceiro é o profissionalismo silencioso. O comportamento leve nunca foi confundido com descompromisso operacional. Ao longo de décadas, o histórico é de entrega, pontualidade de carreira e ausência de crises autoinfligidas relevantes. Esse é o pilar que sustenta a expansão para categorias premium — nenhuma marca de luxo assina com quem representa risco de execução.',
-        'O quarto é a herança pessoal tratada como território, não como enfeite. A ascendência nipo-brasileira e a trajetória de origem nunca foram apagadas nem transformadas em caricatura. Foram integradas. Marca que nega a própria origem passa a vida gastando energia para sustentar uma ficção.',
-        'Em torno desse núcleo, a periferia é amplamente flexível. Estética, cabelo, guarda-roupa, tom de campanha, formato de programa, plataforma de estreia — tudo isso muda com frequência e sem custo reputacional. Essa é a definição operacional de uma marca madura: ela consegue variar muito na superfície porque o centro não se move.',
-        'A pergunta que qualquer executivo deveria se fazer ao ler isso é simples e desconfortável. Você sabe nomear os quatro comportamentos que a sua marca pessoal nunca vai negociar? Se a resposta demora, o problema não é de comunicação. É de posicionamento.',
-      ],
-    },
-    {
-      h2: 'Como ela gerencia expansão de mercado sem diluir identidade',
-      paragraphs: [
-        'Expansão é o momento em que a maioria das marcas pessoais morre. O convite chega, o valor é atraente, o alcance é grande — e a decisão é tomada pela oportunidade, não pelo território. Três anos depois, ninguém mais sabe dizer o que aquela pessoa representa.',
-        'O caso em análise mostra o oposto: uma expansão ampla e, ainda assim, legível. Televisão aberta, moda, beleza, maternidade, empreendedorismo, digital, publicidade de alto padrão. Categorias distintas, públicos distintos, códigos distintos. E mesmo assim a leitura permanece coerente.',
-        'O mecanismo por trás disso é o que chamamos de teste de coerência de território. Antes de aceitar uma nova frente, a marca precisa responder se aquela categoria permite operar o núcleo sem traduzi-lo. Se a resposta exige que você se comporte como outra pessoa para caber, aquela expansão é diluição disfarçada de crescimento.',
-        'Observe o que não acontece. Não há adoção de uma persona sisuda quando o ambiente é sofisticado. Não há abandono da leveza quando o assunto é sério. O que existe é calibragem de intensidade dentro do mesmo registro. A marca entra na moda de alto padrão sem virar solene, e entra no humor popular sem virar vulgar. É o mesmo instrumento tocado em volumes diferentes.',
-        'Há também uma gestão de sequência que merece atenção. A expansão para categorias de maior exigência simbólica aconteceu depois de anos de construção de credibilidade operacional, não antes. Marca pessoal que tenta saltar direto para o território premium sem histórico de entrega compra rejeição, não autoridade. O tempo aqui não é obstáculo — é insumo.',
-        'O terceiro movimento é a apropriação da própria transformação. Maternidade, empreendedorismo, novas fases de vida não foram tratadas como rupturas de marca, mas como capítulos da mesma narrativa. Isso é raro. A maioria trata cada mudança pessoal como necessidade de reposicionamento total, e reposiciona-se para lugar nenhum.',
-        'Para um fundador, a tradução é direta. Sua empresa pode entrar em novas categorias, novos mercados, novos públicos. A pergunta nunca é se o mercado é atraente. A pergunta é se você consegue entrar nele sendo exatamente quem você já é.',
-      ],
-    },
-    {
-      h2: 'Presença multiplataforma e coerência de marca',
-      paragraphs: [
-        'Multiplataforma é a palavra que o mercado usa para justificar dispersão. Estar em todo lugar não é estratégia. Ser reconhecível em todo lugar é.',
-        'Cada plataforma tem gramática própria. A televisão pede performance e tempo dilatado. O vídeo curto pede densidade e corte. A fotografia editorial pede silêncio e direção. O texto pede posição. Uma marca frágil se comporta como plataforma diferente em cada ambiente e, ao fim, não é ninguém em lugar algum.',
-        'A operação analisada resolve isso com uma regra que raramente é dita em voz alta: a plataforma define o formato, nunca a identidade. O corte muda, o ritmo muda, o enquadramento muda. A pessoa que aparece é a mesma. Alguém que assiste a um programa de auditório, depois vê uma campanha de beleza e depois abre um vídeo curto está recebendo três formatos e uma só leitura.',
-        'Existe ainda um trabalho consistente de direção criativa que o mercado subestima. Escolhas de imagem, de parceria fotográfica, de estética visual e de curadoria de aparições públicas formam um repertório visual reconhecível. Marca pessoal madura não terceiriza direção criativa para o acaso do algoritmo — ela decide como quer ser vista e sustenta essa decisão ao longo do tempo.',
-        'Há também disciplina de ausência. Nem toda conversa pública merece participação. Nem toda categoria merece presença. O silêncio seletivo é uma ferramenta de posicionamento tão potente quanto a fala, e é a que menos gente usa. Quem responde a tudo perde a autoridade de responder a algo.',
-        'Vale registrar o efeito acumulativo. Vinte anos de sinais coerentes constroem um ativo que nenhuma campanha compra: previsibilidade. Quando o público sabe o que esperar de você, cada nova aparição custa menos energia de convencimento. Essa é a economia real por trás da consistência.',
-      ],
-    },
-    {
-      h2: 'O que fundadores e executivos podem aprender com o caso',
-      paragraphs: [
-        'A objeção previsível é que celebridade tem escala de atenção que executivo não tem. Verdade. Mas o mecanismo estrutural é o mesmo, e o mecanismo é o que interessa.',
-        'A primeira lição é sobre núcleo. Antes de decidir onde aparecer, decida o que nunca vai mudar. Três a cinco comportamentos, escritos, defensáveis, verificáveis por quem trabalha com você. Sem esse documento, qualquer estratégia de presença vira improviso caro.',
-        'A segunda é sobre coerência acima de volume. A maior parte dos executivos que tenta construir autoridade produz muito e varia demais. Publicam sobre gestão, cultura, política, tecnologia, vida pessoal e mercado na mesma semana, todos com profundidade média. O resultado é presença sem posição. Menos território, mais profundidade — sempre.',
-        'A terceira é sobre tempo. Autoridade não se lança, se acumula. O caso analisado tem mais de duas décadas de sinais consistentes. Nenhum executivo constrói reputação de referência em dois trimestres, e quem promete isso está vendendo alcance, não posicionamento.',
-        'A quarta é sobre a relação entre leveza e credibilidade. Existe uma crença corporativa de que seriedade é sinônimo de autoridade. Não é. O que sustenta autoridade é entrega comprovada. A partir daí, o registro emocional é escolha estratégica — e um registro mais humano tende a construir conexão mais durável do que a formalidade defensiva.',
-        'A quinta é sobre expansão. Antes de aceitar um palco, uma parceria, uma nova frente de negócio, aplique o teste de coerência de território. Se para caber você precisa deixar de ser quem é, o custo daquela oportunidade é maior que o retorno.',
-        'A sexta, e talvez a mais difícil, é sobre origem. Marca pessoal que apaga a própria trajetória para parecer mais sofisticada gasta a vida inteira sustentando uma versão frágil de si. A origem integrada é diferencial. A origem negada é passivo.',
-      ],
-    },
-    {
-      h2: 'Marca pessoal de celebridade e marca pessoal de profissional',
-      paragraphs: [
-        'É preciso separar as duas coisas com honestidade, porque a confusão entre elas produz executivos comportando-se como artistas e artistas comportando-se como consultores. Ambos perdem.',
-        'A marca pessoal de celebridade opera por afeto e escala. O ativo é a atenção do público amplo, e a monetização acontece por associação: marcas pagam para emprestar percepção. O risco é a volatilidade — a atenção migra, os formatos envelhecem, o ciclo é curto para quem não construiu núcleo.',
-        'A marca pessoal de profissional opera por competência e confiança. O ativo é a percepção de domínio dentro de um recorte específico, e a monetização acontece por decisão de compra: alguém contrata sua empresa, seu serviço, sua consultoria porque confia na sua leitura. O público não precisa ser amplo. Precisa ser exato.',
-        'A implicação prática é grande. Um executivo não precisa de milhões de pessoas prestando atenção. Precisa de trezentas pessoas certas convencidas de que ele é a leitura mais confiável daquele assunto. Escala de atenção e escala de decisão são coisas diferentes, e confundir as duas é o motivo pelo qual tanta gente com base grande vende pouco.',
-        'O que as duas modalidades compartilham — e é aqui que o caso se torna útil para o mercado B2B — é a estrutura. Núcleo definido, periferia flexível, expansão testada por coerência, presença calibrada por plataforma, tempo tratado como insumo. A mecânica não muda quando a escala muda.',
-        'A diferença de execução está no repertório. Celebridade constrói com imagem, presença e afeto. Profissional constrói com posição, leitura e prova. Quando um profissional tenta construir apenas com imagem, produz vaidade. Quando tenta construir apenas com prova técnica, produz irrelevância. A construção séria combina os dois — narrativa sustentada por entrega.',
-      ],
-    },
-    {
-      h2: 'Como aplicar essa estrutura na sua própria marca',
-      paragraphs: [
-        'Análise sem tradução operacional é entretenimento intelectual. Então vamos ao método.',
-        'Comece pelo inventário de percepção. Pergunte a dez pessoas que convivem com você profissionalmente qual palavra elas usariam para descrever seu trabalho. Se as respostas divergem, você ainda não tem marca — tem presença. Convergência é o primeiro indicador de posicionamento.',
-        'Em seguida, defina o território. Território não é seu cargo nem seu setor. É o recorte de assunto em que você quer ser a referência natural. Quanto mais estreito no início, mais rápido o reconhecimento. Territórios amplos são consequência de territórios estreitos bem defendidos.',
-        'Escreva o núcleo. Entre três e cinco comportamentos inegociáveis, formulados de modo verificável. Não vale valor abstrato. Vale comportamento observável — como você responde a erro, como você trata desacordo, o que você recusa, o que você defende publicamente mesmo quando custa.',
-        'Depois, defina a periferia. O que pode variar: estética, formato, canal, ritmo de publicação, tipo de parceria. Ter isso explícito impede que decisões de superfície sejam tratadas como crises de identidade.',
-        'Estabeleça o filtro de expansão. Uma pergunta única, aplicada a toda oportunidade nova: consigo entrar nisso operando meu núcleo sem tradução? Se a resposta for não, recuse. As recusas constroem a marca tanto quanto as aceitações — e costumam construir mais.',
-        'Por fim, aceite o horizonte. Construção de autoridade é medida em anos. O primeiro ano organiza, o segundo consolida, o terceiro começa a devolver. Quem não tem paciência para esse ciclo deveria comprar mídia, não construir reputação. São produtos diferentes com preços diferentes.',
-      ],
-    },
-    {
-      h2: 'O erro que quase todo mundo comete',
-      paragraphs: [
-        'Existe um padrão que se repete em praticamente todos os diagnósticos de marca pessoal que passam pela nossa mesa: as pessoas começam pela produção.',
-        'Elas decidem publicar. Definem frequência, escolhem plataforma, contratam edição, montam calendário. E só depois, quando os resultados não chegam, começam a perguntar qual é a posição que estão defendendo. A ordem invertida é o problema — não o esforço.',
-        'Produção sem posicionamento gera acúmulo, não autoridade. Você publica cem peças e o mercado continua sem saber o que você representa, porque cem peças sobre assuntos diferentes ensinam apenas que você fala muito.',
-        'O caso analisado neste artigo funciona pelo motivo oposto. Décadas de aparições em formatos amplamente distintos ensinaram uma coisa só — e é justamente porque ensinaram uma coisa só que a lição pegou.',
-        'A pergunta certa nunca foi quanto publicar. A pergunta certa é: se o mercado pudesse guardar uma única frase sobre você, qual seria? Quem responde isso com clareza produz menos e constrói mais.',
-      ],
-    },
-  ],
-  faq: [
-    {
-      q: 'Marca pessoal funciona para quem não é famoso?',
-      a: 'Funciona melhor, inclusive. Marca pessoal de profissional não depende de escala de atenção, e sim de precisão de percepção dentro de um recorte específico. Um executivo com base pequena e posição clara converte mais do que um nome conhecido sem território definido. O que importa não é quantas pessoas ouvem você, e sim se as pessoas certas sabem exatamente o que você representa. Autoridade se constrói por consistência de leitura, não por volume de audiência.',
-    },
-    {
-      q: 'Como construir marca pessoal sem abrir mão de privacidade?',
-      a: 'Separando exposição de intimidade. Marca pessoal exige que o mercado conheça sua leitura, seu método e seu padrão de decisão — não sua vida doméstica. O que constrói autoridade é a repetição de posições e de critérios, não a abertura de bastidores pessoais. Defina antes de começar o que é território público, o que é território profissional e o que permanece fora. Marcas maduras são reconhecíveis e reservadas ao mesmo tempo. Discrição, quando deliberada, é ativo de posicionamento.',
-    },
-    {
-      q: 'Quanto tempo leva para construir autoridade de marca pessoal?',
-      a: 'Entre 18 e 36 meses para reconhecimento consistente dentro de um recorte específico, e vários anos para autoridade de território amplo. O primeiro ano organiza posição e repertório. O segundo consolida reconhecimento entre pares e clientes. A partir do terceiro, o ativo começa a devolver em oportunidade qualificada. Qualquer promessa de autoridade em poucos meses está descrevendo alcance, que é outro produto.',
-    },
-    {
-      q: 'Qual a diferença entre marca pessoal e marketing pessoal?',
-      a: 'Marketing pessoal é a divulgação de si. Marca pessoal é a estrutura de percepção que sustenta essa divulgação. Sem estrutura, a divulgação produz visibilidade instável e pouca conversão. Com estrutura, cada aparição reforça a anterior e o esforço de convencimento diminui ao longo do tempo. Estratégia antes de execução — sempre nessa ordem.',
-    },
-  ],
-  conclusao: 'O caso Sabrina Sato interessa menos pela biografia e mais pela engenharia. Núcleo firme, periferia flexível, expansão testada, tempo respeitado. É a mesma estrutura que sustenta marcas corporativas duradouras, aplicada a uma pessoa. Na Agência House Mazzutti, esse é o trabalho: transformar trajetória em posição, e posição em autoridade sustentada. Se você é fundador, executivo ou profissional construindo reputação em um mercado que confunde presença com relevância, comece pela pergunta que ninguém quer responder — o que na sua marca é inegociável? Conheça o trabalho da House e continue a conversa.',
 },
 
   'como-house-mazzutti-estrutura-campanha-moda': {

@@ -181,8 +181,7 @@ export default function ProdutoraPublicidadePage() {
             <BlogSection
                 slugs={[
                     'campanha-lancamento-arquitetura-invisivel',
-                    'campanha-larissa-manoela-jequiti',
-                    'live-commerce-beleza-producao-audiovisual-performance',
+                    'fashion-film-o-que-e-quanto-custa',
                     'por-que-campanhas-caras-falham',
                 ]}
                 allLabel="Ver todos →"

@@ -168,7 +168,7 @@ export default function ProdutoraEventosPage() {
             <BlogSection
                 slugs={[
                     'cobertura-externa-presenca-alto-valor',
-                    'cobertura-externa-narrativa-visual',
+                    'video-institucional-sao-paulo-como-produzir',
                     'editorial-moda-narrativa-visual',
                     'producao-executiva-sistema-campanhas',
                 ]}

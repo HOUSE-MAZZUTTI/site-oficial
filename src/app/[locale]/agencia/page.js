@@ -409,9 +409,9 @@ export default function AgenciaPage() {
                 <BlogSection
                     slugs={[
                         'branding-project-arquitetura-valor',
+                        'campanha-lancamento-arquitetura-invisivel',
+                        'quanto-investir-em-branding',
                         'naming-de-marca-como-escolher-um-nome-que-vende',
-                        'o-que-e-brandbook-e-por-que-sua-marca-precisa',
-                        'custo-de-branding',
                     ]}
                     allLabel={t('blog_see_all')}
                     readLabel={t('blog_read')}

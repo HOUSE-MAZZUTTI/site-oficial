@@ -77,7 +77,7 @@ export default function GabCruzPage() {
                 .info-col { position: relative; transition: transform 0.15s ease-out; will-change: transform; padding-top: 80px; }
             `}} />
 
-            <Header />
+            <Header variant="light" />
             <style>{`
               header { background: #fff !important; border-bottom: 0.5px solid #e0e0e0 !important; }
               header a, header div, header span { color: #000 !important; }

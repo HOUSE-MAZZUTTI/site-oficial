@@ -178,7 +178,7 @@ export default function AgenciaComunicacaoPage() {
                 slugs={[
                     'genuinfluencers-autenticidade-estrategia-de-marca',
                     'campanha-lancamento-arquitetura-invisivel',
-                    'subway-graduacao-sanduiche-newsjacking-com-intencao',
+                    'o-que-e-assessoria-de-imprensa',
                     'geo-aeo-posicionamento-era-das-ias',
                 ]}
                 allLabel="Ver todos →"

@@ -160,7 +160,7 @@ export default function StudioCoberturaPage() {
             <BlogSection
                 slugs={[
                     'cobertura-externa-presenca-alto-valor',
-                    'cobertura-externa-narrativa-visual',
+                    'diferenca-book-ensaio-fotografico',
                     'ensaio-pessoal-imagem-autoridade',
                     'book-para-modelos-quem-e-escolhido',
                 ]}

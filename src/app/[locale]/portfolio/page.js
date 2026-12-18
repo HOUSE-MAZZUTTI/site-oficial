@@ -6,8 +6,11 @@ import Image from 'next/image';
 import Header from '@/app/components/Header';
 import { useTranslations } from 'next-intl';
 
+// Nomes que o slug não consegue representar (acento, conjunção, marca).
+const DISPLAY_NAMES = { 'taina-klebre': 'Tainã e Klebre', svor: 'SVØR' };
+
 const toTitleCase = (slug) =>
-  slug
+  DISPLAY_NAMES[slug] ?? slug
     .split('-')
     .map((w) => {
       if (/^\d/.test(w)) return w.toUpperCase();
@@ -16,6 +19,7 @@ const toTitleCase = (slug) =>
     .join(' ');
 
 const studioBook = [
+  'bianca', 'oliver-toss', 'jessica-moreira',
   'amanda-oliveira', 'ana-laura-saar', 'chai-e-dai', 'debora-pantaglione',
   'ana-rockenbach', 'francine-massoco', 'anna-laura', 'gab-cruz', 'arielly',
   'iasmim', 'jamile-caroline', 'jessica-bittelbrun', 'julia-moraes',
@@ -29,6 +33,7 @@ const studioBook = [
 }));
 
 const studioEnsaio = [
+  'flaviana', 'iry-bossi', 'emily-pauzer', 'priscila-sacavem', 'taina-klebre',
   'andressa-gomiero', 'fernanda-treml', 'nairicia-caberlon', 'thaisi-dias',
   'brenda-mattos', 'gustavo-vioto', 'paula-assuncao', 'carol-costa',
   'leif-sinclar', 'rebeca-cabral', 'cynthia-andrade', 'maria-tereza',
@@ -62,6 +67,7 @@ const produtoraBeleza = [
 }));
 
 const produtoraModa = [
+  'svor',
   'beatco', 'pous', 'toli', 'unique-chic',
   'bonne-sorrie', 'idrissi'
 ].map((slug) => ({
